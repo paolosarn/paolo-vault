@@ -27,7 +27,7 @@ Claude must never estimate or mention context fullness, never suggest wrapping i
 - Paolo exported the dead chat as a **PDF**, uploaded it plus 113 files (`Claude_graphics_chat_7_16_26.zip`, 42 MB) plus the four HD repo parts. "IVE SPENT THE LAST THREE HOURS TRYING TO RECOVER."
 - The new Claude kept answering "bohemia graphics chat isn't a command I can act on" and asking questions; Paolo: "IM NOT RUNNING A PROMPT I NEED YOU TO ORGANIZE THE CHAT THAT EXPLODED", "CAN WE JUST CONTINUE WHERE WE LEFT OFF", "BRO CAN YOU FORGET EVERYTHING RN. PLEASE".
 - Recovery steps that worked: md5 manifest of everything uploaded, node-check every JS, run the test suite (83/0), list what is missing by name, reconcile the dead chat's last claims against disk, then patch from the last blessed build.
-- This is the moment Paolo asked "Why does it have to be a zip? Why can't it just be a large file that automatically gets updated every time every turn?" and decided to move to Claude Code + GitHub. See [[bohemia/github-and-repo]].
+- This is the moment Paolo asked "Why does it have to be a zip? Why can't it just be a large file that automatically gets updated every time every turn?" and decided to move to Claude Code + GitHub. See [[github-and-repo]].
 
 ## The three-chat relay (7/16-7/17)
 Graphics chat makes master parts; questbook chat merges; a launch chat verifies (never rebuilds) and walks Paolo through laptop steps. Relay prompts were written for each.
@@ -49,5 +49,5 @@ Graphics chat makes master parts; questbook chat merges; a launch chat verifies 
 - [[routines-system]]
 - [[file-size-and-storage]]
 - [[how-paolo-likes-claude-to-work]]
-- [[bohemia/questbook]]
-- [[blueprint/_index]]
+- [[questbook]]
+- [[bohemian-blueprint]]

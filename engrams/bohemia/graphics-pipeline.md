@@ -60,4 +60,4 @@ By Nov 2026 graphics work ran as COOK lanes in the [[routines-system]] ("analog 
 - [[art-style]]
 - [[github-and-repo]]
 - [[chat-handoff-protocol]]
-- [[bohemia/world-and-map]]
+- [[bohemia-overmap-and-world-scale]]

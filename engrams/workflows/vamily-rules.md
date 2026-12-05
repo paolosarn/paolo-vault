@@ -9,8 +9,8 @@ updated: 2026-12-05
 > A single growing rules page ("the VAMILY front page") with numbered rules (seen from 9 up to 512 by Dec 2026); every lane prompt opens with the word VAMILY and cites rules by number and letter.
 
 ## What "VAMILY" is
-- Vamily is Paolo's own brand (Vamily Network Studio, "Viral Family"; see [[work/vamily-and-cloutbox]]). Paolo reused the name as the one-word trigger: type VAMILY into any session and it reads the shared rules page, finds its own section and its `handoffs/` file, and works. "One word starts a round... The decider never pastes context and never explains."
-- Rules are born from Paolo's words: each new thing Paolo says becomes a new numbered rule (with lettered amendments like 413(c), 429(h), 461(c) amended), his exact words recorded verbatim in `records/` the same turn.
+- Vamily is Paolo's own brand (Vamily Network Studio, "Viral Family"; see [[vamily-and-cloutbox]]). Paolo reused the name as the one-word trigger: type VAMILY into any session and it reads the shared rules page, finds its own section and its `handoffs/` file, and works. "One word starts a round... The decider never pastes context and never explains."
+- Rules are born from Paolo's words: each new thing Paolo says becomes a new numbered rule (with lettered amendments like 413(c), 429(h), 461(c) amended), Paolo's exact words recorded verbatim in `records/` the same turn.
 - Newest date wins; old ruling marked dead the same turn. Contradiction between live rules is a bug.
 
 ## Rules that show up constantly
@@ -20,7 +20,7 @@ updated: 2026-12-05
 - **154**: no row waits on Paolo's vote.
 - **160**: reopen the lane of every line not SEEN; one session per lane; never archive a running chat with unpushed work.
 - **178**: talk about everything as "better now", never "fixed for good".
-- **179**: done means he can see it. `records/BOHEMIA_EVERYTHING_HE_ASKED_10_24_26.md` counts a line DONE only when EYES marks it SEEN in the live game.
+- **179**: "done means he can see it" (Paolo must see it). `records/BOHEMIA_EVERYTHING_HE_ASKED_10_24_26.md` counts a line DONE only when EYES marks it SEEN in the live game.
 - **181**: new music goes to the VOTE tab first.
 - **188**: TUNING's stupid-move watch every round; EYES watches five AUTO fights by eye.
 - **243**: the Valheim half of the map. **343**: Stardew's feel only.

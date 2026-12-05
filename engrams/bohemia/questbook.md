@@ -54,7 +54,7 @@ Every quest file carries: CAST + WHAT EACH WANTS; CONVERSATIONS as node trees wi
 - Relationship-gating of the three arcs; the Amalgamation mindscape-therapy centerpiece; the Emil/Halua origin.
 
 ## Related
-- [[bohemia/lore-and-factions]]
+- [[bohemia-lore-world]]
 - [[github-and-repo]]
 - [[chat-handoff-protocol]]
-- [[blueprint/_index]]
+- [[bohemian-blueprint]]

@@ -55,5 +55,5 @@ From the Judge Queue playbook distilled out of Bohemia. Paolo: "People can look 
 - [[graphics-pipeline]]
 - [[tile-pipeline]]
 - [[judge-queue-voting]]
-- [[bohemia/combat]]
+- [[bohemia-combat-dead-eye-dial]]
 - [[how-paolo-likes-claude-to-work]]

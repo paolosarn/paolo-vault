@@ -50,7 +50,7 @@ Bohemia had shifted toward a **Battle Brothers-style** company game: a crew of k
 
 ## Pain points
 - Crashes: 11/27 "combat keeps crashing"; 12/1 crash rule 507 with a two-fights-ten-towns iPhone-budget gate.
-- Lanes that measured and never made things; fixed by "every round ships a real thing he can see".
+- Lanes that measured and never made things; fixed by "every round ships a real thing Paolo can see".
 - Shared-file clobbering (bots overwriting handoffs); fixed by one file per lane.
 
 ## Related

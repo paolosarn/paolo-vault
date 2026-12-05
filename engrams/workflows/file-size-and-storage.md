@@ -30,7 +30,7 @@ updated: 2026-12-05
 - Never rechunk or rebuild when the existing way works.
 
 ## Related
-- [[bohemia/tile-pipeline]]
-- [[bohemia/github-and-repo]]
+- [[tile-pipeline]]
+- [[github-and-repo]]
 - [[chat-handoff-protocol]]
 - [[tools-stack]]

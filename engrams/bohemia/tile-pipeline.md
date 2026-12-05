@@ -44,7 +44,7 @@ updated: 2026-12-05
 - Engine rule: spawn eligibility = usable OR (no flag AND family rule allows).
 
 ## Same day, other domains (7/7/26)
-- Music batch 7 and 8 (see [[music/bohemia-soundtrack]]): THE LAST DEALER FOLDS and WHAT THE MIRRORS KEPT canonized; batch 8 THE PIT BOSS IS GONE, SALT ON THE HIGHWAY, WHAT GROWS IN THE VAULT, THE LAST TABLE STANDING; new voices rouletteghost, windpsaltery, moldorgan, emberharp.
+- Music batch 7 and 8 (see [[bohemia-music-laws]]): THE LAST DEALER FOLDS and WHAT THE MIRRORS KEPT canonized; batch 8 THE PIT BOSS IS GONE, SALT ON THE HIGHWAY, WHAT GROWS IN THE VAULT, THE LAST TABLE STANDING; new voices rouletteghost, windpsaltery, moldorgan, emberharp.
 - Master game loop wired: bootFactions / bootEconomy / bootEntities poured; loop gate 31/31; engine self-test 80/80.
 - Quest research thread opened (Witcher 3, New Vegas, Planescape, Disco Elysium) which became the [[questbook]].
 

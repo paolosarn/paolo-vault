@@ -1,0 +1,30 @@
+---
+title: Middleman Enterprises (and Veri Pure)
+bubble: work
+tags: [client, peptide, media-buying]
+sources: [archive/claude-memory.md (middleman), claude-ad-bible.md, claude-ads-status-checklist.md]
+updated: 2026-12-05
+---
+# Middleman Enterprises
+
+> Contact Ross. Runs a real email program. Wants UTMs on everything and no "pep" in the URL.
+
+## Who
+- Peptide media-buying client, biweekly call. Veri Pure Peptides is an extension (like Lumineris to Grey Axis); calls cover both.
+- Originally Matheus's; now Paolo's (media buying) with Oscar on the Dec board.
+- Jessica posts call recaps; Paolo writes the in-house social notes.
+
+## Rules
+- Meta links must not contain "pep": use middlemanresearch.com (not the other two domains).
+- UTM tags on every ad link (Ross). Dec: that setup wasn't in place; team switching to a QR code approach.
+- Ross sends welcome emails personally; every Meta lead goes on Ross's list. Don't offer an intro email.
+- Future creatives: ask Ross for ideas first; if none, the team takes creative control.
+
+## History
+- X: MiddlemanEntp, best CTR on the roster (0.32%) but on the banned keyword list; fix first. Then X ended Nov 6.
+- Meta lead ad drafted on the Lumineris structure, creative matched the best X creative. Open items were landing URL, privacy page, visual kit, lead vs traffic.
+- Nov 25: Oscar wanted Middleman pushed immediately.
+
+## Related
+- [[meta-ads/ad-bible]]
+- [[peptide-marketing]]

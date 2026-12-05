@@ -8,7 +8,7 @@ This repo is Paolo's permanent brain. Every Claude chat Paolo ever had is in `ar
 - **Self-image:** bohemian (mom's word, and where BOHEMIA comes from), "stoic alien," "a rebellious nerd when no one is around," "a jewel in the middle of all the trash." Prefers respected over understood. Anti-label, post-partisan.
 - **Family:** mom Magalie (Paris fashion background, 25 yrs at Paris Line, now Neiman Marcus, ALIVE). Dad (b. Nov 8 1951, Valparaíso, ex Santiago Wanderers player). Sister Andrea ("twin," one year younger). Half-brother Marcelo (b. 1990). Grandmother Monique Orrico (mom's mom) died around Oct 4 2026 in Réunion; Paolo handled the French paperwork and the eulogy and kept working.
 - **Love:** fiancée Kyra Lundquist (about 5 years together, diabetic, a cat at home). Paolo says "my wife" but formal writing says fiancée. Proposal idea: Mount Charleston at Christmas with the whole family.
-- **Chosen brother:** Anthony Aguirre (Toxic / Talksick / Leslaflame).
+- **Chosen brother:** Anthony Aguirre (raps as Toxic, crew "Talksick VAMILY"; Level Zero). Lesla Flame may be Anthony or a separate collaborator, unconfirmed.
 - **Past:** suicidal periods and self-harm, gaming addiction since 13, the LA years, the "cheap validation" era that ended around 23 to 24. Claims ~30M views, 200K+ streams, 30+ shows (biggest: Catch One LA, Vegas First Friday). Ex Nevada Dems regional organizer. Played keeper at CSN.
 
 ## What Paolo does

@@ -1,0 +1,38 @@
+---
+title: Phase 2 content strategy
+bubble: me
+tags: [content, phase-2, social, strategy]
+updated: 2026-12-05
+---
+# Phase 2 content strategy (set with Paolo, Dec 5 2026)
+> The aura guy who makes games and music. Face, fits, vibe. Barely talks.
+
+## Paolo's direction, in Paolo's words
+- "I really am an attractive, handsome male like I wanna play into that... not overly"
+- "I don't wanna be an actor... I really don't wanna be speaking in all my videos, maybe like once every two weeks like I got some crazy knowledge bomb to drop"
+- "motherfucker just be speaking speaking and speaking into the camera like bro no one gives a fuck"
+- "some clavicular... made video games, made music, that's my vibe for real"
+- Comedy is the main weapon. Comedy can carry a philosophical/spiritual truth. Switch it up so it never gets boring.
+- Wants daily content with Kyra (fiancée).
+- Does NOT care about a Las Vegas theme. Don't force themes.
+- Hates setup friction. Wants support and autonomy; Paolo has final creative say.
+
+## Formats
+- **Desk reaction (main weapon):** Trelltro format. ~10s. One line of text on top, Paolo's face, punchline cutaway image, Paolo's face. Silent.
+- **Aura posts:** slow-mo walks, mirror fits, car/night shots, Paolo's own songs as audio (every aura post = music ad). One-line cocky or deep text.
+- **Paolo + Kyra:** silent couple bits, text sets it up, faces deliver.
+- **BOHEMIA DAY X devlog:** halfbraindev format (big yellow "DAY X" center, one absurd close-up, one joke per day). Claude makes these autonomously from the bohemia repo.
+- **Knowledge bomb:** the only talking format, every ~2 weeks, so it lands like an event.
+
+## Weekly rotation
+Mon desk reaction · Tue aura + music · Wed desk reaction · Thu Paolo + Kyra · Fri aura + music · Sat BOHEMIA DAY X · Sun free / knowledge bomb every other week
+
+## Reference creators studied
+- @trelltro_official: desk reaction, 9-11s, same room every time, no caption, original audio, 2M+ views per hit. Paolo loves him. (Many of his biggest jokes are race jokes; Claude doesn't write those.)
+- @halfbraindev: "Sumalia" satirical piracy game devlog, 57K followers off 21 posts, DAY X covers.
+- Clavicular: clipping machine + aura; the lesson is volume and clips, not the stunts.
+
+## Tools connected (Dec 5 2026)
+- Full internet on the vault environment.
+- Apify connector + custom "Apify Social" (instagram-scraper, tiktok-scraper) for studying creators.
+- BOHEMIA repo readable; Claude can run the game locally and record clips.

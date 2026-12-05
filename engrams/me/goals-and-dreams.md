@@ -1,11 +1,11 @@
 ---
-title: Goals and Legacy
+title: Goals and Dreams
 bubble: me
 tags: [goals, legacy, ai-immortality, phase-2, perfect-day]
 sources: [archive/chats/2026-06-09_the-bohemian-blueprint-6-8-26.md, archive/claude-memory.md, archive/chats/2026-09-08_bohemian-blueprint-9-8-26.md, archive/chats/2026-09-19_magalie-sarnataro.md]
 updated: 2026-12-05
 ---
-# Goals and Legacy
+# Goals and Dreams
 > Build a financial pillar, drop art that lasts, and leave an AI version of Paolo for the grandchildren.
 
 ## The legacy goal (why this vault exists)
@@ -54,3 +54,8 @@ updated: 2026-12-05
 - [[values-and-beliefs]]
 - [[living-forever-vault]]
 - [[career-path]]
+
+## Short term vs long term (summary)
+- **Now to New Year 2027:** finish WW3 release checklist, hit 5,000 Spotify monthly listeners, drop CSL Plasma, keep climbing as ATL, keep BOHEMIA moving daily, anniversary + proposal, archive the father's phone.
+- **2027 (Phase 2):** "constantly dropping content (music, the game) at all times."
+- **Decades:** generational wealth, kids raised with straight A's, an AI Paolo for grandchildren.

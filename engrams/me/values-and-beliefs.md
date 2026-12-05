@@ -54,7 +54,7 @@ updated: 2026-12-05
 
 ## Related
 - [[identity]]
-- [[goals-and-legacy]]
+- [[goals-and-dreams]]
 - [[kyra-lundquist]]
 - [[father-sarnataro]]
 - [[trials-and-tribulations]]

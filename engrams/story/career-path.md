@@ -25,5 +25,5 @@ updated: 2026-12-05
 
 ## Related
 - [[ad-leaf-overview]]
-- [[goals-and-legacy]]
+- [[goals-and-dreams]]
 - [[identity]]

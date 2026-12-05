@@ -35,4 +35,4 @@ updated: 2026-12-05
 ## Related
 - [[kyra-lundquist]]
 - [[the-march-discovery]]
-- [[goals-and-legacy]]
+- [[goals-and-dreams]]

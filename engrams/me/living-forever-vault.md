@@ -22,6 +22,6 @@ updated: 2026-12-05
 - Reflection (June 2026, Claude): "Most of your month went into building the container, not filling it."
 
 ## Related
-- [[goals-and-legacy]]
+- [[goals-and-dreams]]
 - [[preferences-for-claude]]
 - [[handoff-system]]

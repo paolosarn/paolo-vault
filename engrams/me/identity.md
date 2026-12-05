@@ -30,7 +30,7 @@ updated: 2026-12-05
 - **Recording artist** as Babypunk; album **##WW3** in rollout. See [[ww3]] (music bubble).
 - **Solo developer of BOHEMIA**, roguelite RPG city-builder set in post-economic-apocalypse Las Vegas. Paolo said (Dec 2026) they've worked on it "every day for about 56 months." See [[bohemia-overview]].
 - **Founder of Vamily Network Studio** (vamily.net, "Viral Family Marketing") and creator of **Cloutbox / Clout Box** (macro-based, no-AI social growth laptop, v1.0 alpha). See [[cloutbox]].
-- Writing a book (started Nov 2026); planning a book about the father built from the father's phone data. See [[goals-and-legacy]].
+- Writing a book (started Nov 2026); planning a book about the father built from the father's phone data. See [[goals-and-dreams]].
 - Past: regional organizer for the Nevada Dems; digital strategist / volunteer for Nevada Free Taxes Coalition (NFTC) via Nevada Volunteers; sales rep jobs in LA; weekend brand ambassador for Big Bully Turf (June 2026, working 7 days a week then).
 
 ## Education (as stated, slightly inconsistent)
@@ -50,7 +50,7 @@ updated: 2026-12-05
 ## Related
 - [[personality-and-voice]]
 - [[values-and-beliefs]]
-- [[goals-and-legacy]]
+- [[goals-and-dreams]]
 - [[timeline]]
 - [[childhood-and-family-origins]]
 - [[kyra-lundquist]]

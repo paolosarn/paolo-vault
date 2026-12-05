@@ -11,7 +11,7 @@ updated: 2026-12-05
 - [[identity]]: names, birth, heritage, roles, education, self-descriptions.
 - [[personality-and-voice]]: speech patterns, temperament, contradictions, social style.
 - [[values-and-beliefs]]: staircase law, family, money, religion, politics, gender views.
-- [[goals-and-legacy]]: AI-afterlife goal, Phase 2 (2027), career/art goals, perfect day, proposal plan.
+- [[goals-and-dreams]]: AI-afterlife goal, Phase 2 (2027), career/art goals, perfect day, proposal plan.
 - [[preferences-for-claude]]: every standing rule for how Claude talks and works with Paolo.
 - [[habits-and-health]]: mental health history, therapy, sleep, substances, gaming habit, work rhythm.
 - [[living-forever-vault]]: Grok to Lore Machine to paolo-vault lineage.

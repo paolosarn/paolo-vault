@@ -1,0 +1,112 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<!doctype html>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Peptide client status</title>
+<style>
+/* Layout: two stacked matrices, clients across the top, platforms down the side. */
+:root{
+  --bg:#f6f5f2; --fg:#1d1d1b; --muted:#6b6a65; --line:#dcdad3; --surface:#ffffff;
+  --g-bg:#dcf2e1; --g-fg:#14532d;
+  --r-bg:#fbe0de; --r-fg:#7f1d1d;
+  --o-bg:#fde7cc; --o-fg:#7c3d05;
+  --a-bg:#fdf1c4; --a-fg:#6b5000;
+  --n-bg:#ffffff; --n-fg:#7a7870;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#161614; --fg:#f2f1ec; --muted:#a3a197; --line:#34332f; --surface:#1f1f1c;
+    --g-bg:#17391f; --g-fg:#a7e9b8;
+    --r-bg:#4a1d1b; --r-fg:#fbc7c3;
+    --o-bg:#4a2d10; --o-fg:#fdd3a4;
+    --a-bg:#413709; --a-fg:#f7e08a;
+    --n-bg:#1f1f1c; --n-fg:#8d8b82;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#161614; --fg:#f2f1ec; --muted:#a3a197; --line:#34332f; --surface:#1f1f1c;
+  --g-bg:#17391f; --g-fg:#a7e9b8;
+  --r-bg:#4a1d1b; --r-fg:#fbc7c3;
+  --o-bg:#4a2d10; --o-fg:#fdd3a4;
+  --a-bg:#413709; --a-fg:#f7e08a;
+  --n-bg:#1f1f1c; --n-fg:#8d8b82;
+  color-scheme: dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:14px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;
+  padding-left:max(16px, env(safe-area-inset-left,0px));padding-right:max(16px, env(safe-area-inset-right,0px));padding-block:20px}
+h1{font-size:22px;font-weight:500;margin:0 0 4px}
+h2{font-size:16px;font-weight:500;margin:28px 0 10px}
+.sub{color:var(--muted);margin:0 0 16px}
+.wrap{overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:var(--surface)}
+table{border-collapse:collapse;width:100%;min-width:640px}
+th,td{padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top;text-align:left}
+th{font-size:13px;font-weight:500;color:var(--muted)}
+tr:last-child td{border-bottom:none}
+td.row{font-size:13px;font-weight:500;color:var(--muted);width:80px}
+.pill{display:inline-block;font-size:12px;font-weight:500;padding:3px 10px;border-radius:999px}
+.g{background:var(--g-bg);color:var(--g-fg)}
+.r{background:var(--r-bg);color:var(--r-fg)}
+.o{background:var(--o-bg);color:var(--o-fg)}
+.a{background:var(--a-bg);color:var(--a-fg)}
+.n{background:var(--n-bg);color:var(--n-fg);border:1px solid var(--line)}
+.note{font-size:12px;color:var(--muted);margin-top:4px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 14px;margin-top:18px;font-size:12px;color:var(--muted)}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.legend i{width:12px;height:12px;border-radius:4px;display:inline-block}
+</style>
+
+<h1>Peptide client status</h1>
+<p class="sub">X, TikTok, and Meta for each peptide client. Phase 2 is X and TikTok. Phase 4 is Meta.</p>
+
+<h2>Clients 1 to 7</h2>
+<div class="wrap">
+<table>
+<tr><th></th><th>Ascend</th><th>Lumineris / Grey Axis</th><th>PexRit Labs</th><th>Pretty Peptique</th><th>Kinotype</th><th>Middleman</th><th>ProBio</th></tr>
+<tr><td class="row">X</td>
+<td><span class="pill a">1 of 3</span><div class="note">AscendLabs_corp</div></td>
+<td><span class="pill r">Halted</span><div class="note">lumineris_co, 2 others</div></td>
+<td><span class="pill a">1 of 3</span><div class="note">pexritlab</div></td>
+<td><span class="pill a">2 of 3</span><div class="note">Prettypep_lab, PrettyPep_co</div></td>
+<td><span class="pill a">Verify</span><div class="note">Kinotypepeps or Campaignpeps</div></td>
+<td><span class="pill a">1 of 3</span><div class="note">MiddlemanEntp</div></td>
+<td><span class="pill n">Not launched</span></td></tr>
+<tr><td class="row">TikTok</td>
+<td><span class="pill r">Rejected</span><div class="note">medicine, supplements</div></td>
+<td><span class="pill g">Recorded</span><div class="note">lumineris.labs</div></td>
+<td><span class="pill g">Recorded</span><div class="note">pexrit.labs</div></td>
+<td><span class="pill o">Incoming</span></td>
+<td><span class="pill o">Incoming</span></td>
+<td><span class="pill o">Incoming</span></td>
+<td><span class="pill n">Not launched</span></td></tr>
+<tr><td class="row">Meta</td>
+<td><span class="pill g">Running</span><div class="note">Oct Leads PS</div></td>
+<td><span class="pill g">Running</span><div class="note">Live as of today</div></td>
+<td><span class="pill a">Not confirmed</span><div class="note">Ad account set</div></td>
+<td><span class="pill a">Launching</span><div class="note">About to go live</div></td>
+<td><span class="pill g">Running</span><div class="note">Oct 26 campaign</div></td>
+<td><span class="pill a">Not confirmed</span><div class="note">Ad account set</div></td>
+<td><span class="pill a">Not confirmed</span><div class="note">Campaign recorded</div></td></tr>
+</table>
+</div>
+
+<h2>Clients 8 to 11</h2>
+<div class="wrap">
+<table>
+<tr><th></th><th>NuPeps</th><th>Vitas Research</th><th>Pure Aminos</th><th>Highlander Labs</th></tr>
+<tr><td class="row">X</td><td><span class="pill n">Not started</span></td><td><span class="pill n">Not started</span></td><td><span class="pill n">Not started</span></td><td><span class="pill n">Not started</span></td></tr>
+<tr><td class="row">TikTok</td><td><span class="pill n">Not started</span></td><td><span class="pill n">Not started</span></td><td><span class="pill n">Not started</span></td><td><span class="pill n">Not started</span></td></tr>
+<tr><td class="row">Meta</td><td><span class="pill n">Not started</span></td><td><span class="pill n">Not started</span></td><td><span class="pill n">Not started</span></td><td><span class="pill n">Not started</span></td></tr>
+</table>
+</div>
+
+<div class="legend">
+<span><i style="background:var(--g-bg)"></i>Live or recorded</span>
+<span><i style="background:var(--o-bg)"></i>Incoming</span>
+<span><i style="background:var(--a-bg)"></i>Not confirmed or in progress</span>
+<span><i style="background:var(--r-bg)"></i>Rejected, halted, or blocked</span>
+<span><i style="background:var(--n-bg);border:1px solid var(--line)"></i>Not started</span>
+</div>
+
+</body></html>

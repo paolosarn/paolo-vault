@@ -1,0 +1,183 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<meta name="claude:viewport-fit-sides" content="cover">
+<title>Team Calendars Oct 26</title>
+<style>
+/* Layout: four stacked person cards, each a Mon to Fri grid that collapses to one column on phones. */
+:root {
+  --bg: #f6f5f1; --fg: #1d1f24; --muted: #6b6f78; --line: #dcdad2;
+  --card: #ffffff; --accent: #1f6f5c; --add: #1f6f5c; --move: #b7791f; --verify: #6b6f78;
+  --display: "Fraunces", Georgia, serif; --body: "Inter", system-ui, sans-serif;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #15171b; --fg: #eceae4; --muted: #9aa0aa; --line: #2c3038;
+    --card: #1d2026; --accent: #5fc2a6; --add: #5fc2a6; --move: #e2a85a; --verify: #9aa0aa;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #15171b; --fg: #eceae4; --muted: #9aa0aa; --line: #2c3038;
+  --card: #1d2026; --accent: #5fc2a6; --add: #5fc2a6; --move: #e2a85a; --verify: #9aa0aa;
+  color-scheme: dark;
+}
+body { margin: 0; background: var(--bg); color: var(--fg); font: 14px/1.5 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-top: 24px; padding-bottom: 48px; }
+h1 { font: 600 28px/1.15 var(--display); margin: 0 0 4px; text-wrap: balance; }
+h2 { font: 600 20px/1.2 var(--display); margin: 0; }
+.sub { color: var(--muted); margin: 0 0 20px; }
+.legend { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-bottom: 24px; font-size: 13px; color: var(--muted); }
+.tag { display: inline-block; font: 600 11px/1 var(--body); letter-spacing: .06em; text-transform: uppercase; padding: 4px 6px; border-radius: 4px; margin-right: 6px; }
+.tag.add { background: var(--add); color: #fff; }
+.tag.move { background: var(--move); color: #1a1a1a; }
+.tag.verify { border: 1px solid var(--verify); color: var(--verify); }
+.person { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 18px; margin-bottom: 20px; min-width: 0; }
+.person header { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: baseline; justify-content: space-between; margin-bottom: 14px; }
+.person .role { color: var(--muted); font-size: 13px; }
+.days { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 10px; }
+@media (max-width: 760px) { .days { grid-template-columns: 1fr; } }
+.day { border-top: 2px solid var(--line); padding-top: 8px; min-width: 0; }
+.day h3 { font: 600 13px/1.2 var(--body); margin: 0 0 8px; text-transform: uppercase; letter-spacing: .06em; color: var(--muted); }
+.day ul { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 6px; }
+.day li { font-size: 13px; line-height: 1.4; padding: 6px 8px; border-radius: 6px; background: color-mix(in srgb, var(--fg) 4%, transparent); overflow-wrap: anywhere; }
+.day li .t { font-variant-numeric: tabular-nums; color: var(--muted); display: block; font-size: 12px; }
+.day li.add { box-shadow: inset 3px 0 0 var(--add); }
+.day li.move { box-shadow: inset 3px 0 0 var(--move); }
+.day li.verify { box-shadow: inset 3px 0 0 var(--verify); }
+.notes { margin-top: 28px; }
+.notes h2 { margin-bottom: 10px; }
+.notes ol, .notes ul { padding-left: 20px; margin: 0; }
+.notes li { margin-bottom: 8px; }
+.notes code { font-size: 12px; background: color-mix(in srgb, var(--fg) 8%, transparent); padding: 1px 4px; border-radius: 4px; }
+.warn { border-left: 3px solid var(--move); padding: 10px 14px; background: color-mix(in srgb, var(--move) 10%, transparent); border-radius: 6px; margin: 16px 0; }
+</style>
+
+<h1>Team Calendars, Week of Oct 26 to 31</h1>
+<p class="sub">Built from the PDFs you sent (Paolo, Maria, Paola, Kayla). Times are Pacific, so Eastern specialists subtract 3 hours. Draft for Oscar and Paolo to approve.</p>
+
+<div class="legend">
+  <span><span class="tag add">Add</span> new event to put on the calendar</span>
+  <span><span class="tag move">Move</span> existing event to change</span>
+  <span><span class="tag verify">Verify</span> could not confirm from the PDF, check before changing</span>
+</div>
+
+<section class="person">
+  <header><h2>Paolo Sarnataro</h2><span class="role">Social Media Assistant Team Leader · Pacific time</span></header>
+  <div class="days">
+    <div class="day"><h3>Mon 26</h3><ul>
+      <li class="move"><span class="t">9:30 to 10:00 am → 9:45 to 10:00 am</span><span class="tag move">Move</span>Middleman pre-call (15 min max)</li>
+      <li><span class="t">10:00 to 10:45 am</span>Middleman bi-weekly call</li>
+      <li><span class="t">11:00 am</span>WPE Paola</li>
+    </ul></div>
+    <div class="day"><h3>Tue 27</h3><ul>
+      <li><span class="t">Recurring</span>Team Leader meeting and Calendars block</li>
+    </ul></div>
+    <div class="day"><h3>Wed 28</h3><ul>
+      <li class="move"><span class="t">8:15 to 9:00 am → 8:45 to 9:00 am</span><span class="tag move">Move</span>Lumineris pre-call (15 min max)</li>
+      <li><span class="t">9:00 to 10:00 am</span>Lumineris recurring call</li>
+      <li class="verify"><span class="t">10:45 am</span><span class="tag verify">Verify</span>Grey Axis/Lumineris block. Not found in the PDF, so do not delete until confirmed</li>
+    </ul></div>
+    <div class="day"><h3>Thu 29</h3><ul>
+      <li class="add"><span class="t">Time TBD, before the call</span><span class="tag add">Add</span>[Pure Aminos Pre Call Check In], 15 min</li>
+      <li class="add"><span class="t">Time TBD</span><span class="tag add">Add</span>Pure Aminos bi-weekly call (Danny)</li>
+    </ul></div>
+    <div class="day"><h3>Fri 30</h3><ul>
+      <li><span class="t">8:00 to 9:00 am</span>Ascend recurring call (weekly, Fri)</li>
+      <li><span class="t">Fixed</span>Friday tasks, spend tracker, peptide analytics and recaps</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="person">
+  <header><h2>Kayla Marrero</h2><span class="role">Social Media Specialist · Pacific time</span></header>
+  <div class="days">
+    <div class="day"><h3>Mon 26</h3><ul>
+      <li><span class="t">11:45 am to 12:15 pm</span>Peptide training</li>
+      <li><span class="t">9:00 to 10:00 am</span>Monthly analytics reports (NVHS, TAL Orlando)</li>
+    </ul></div>
+    <div class="day"><h3>Tue 27</h3><ul>
+      <li><span class="t">9:45 to 10:30 am</span>TAL Orlando analytics and blog due</li>
+      <li class="add"><span class="t">Before client call</span><span class="tag add">Add</span>Pre Call Check In for each client call</li>
+    </ul></div>
+    <div class="day"><h3>Wed 28</h3><ul>
+      <li class="add"><span class="t">Before 8:00 am</span><span class="tag add">Add</span>Pre Call Check In before the 8:00 client call</li>
+      <li class="add"><span class="t">Before 9:00 am</span><span class="tag add">Add</span>Pre Call Check In before the 9:00 client call</li>
+      <li class="verify"><span class="t">Evergreen blocks</span><span class="tag verify">Verify</span>Confirm each is 15 min max, with no more than one a day</li>
+    </ul></div>
+    <div class="day"><h3>Thu 29</h3><ul>
+      <li><span class="t">9:00 to 10:00 am</span>Client strategy</li>
+      <li><span class="t">10:00 to 10:30 am</span>Ad revision</li>
+    </ul></div>
+    <div class="day"><h3>Fri 30</h3><ul>
+      <li><span class="t">10:15 to 11:15 am</span>Engagement recaps (60 min)</li>
+      <li><span class="t">Fixed</span>Friday tasks and spend tracker</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="person">
+  <header><h2>Maria Moura</h2><span class="role">Social Media Specialist · Pacific time</span></header>
+  <div class="days">
+    <div class="day"><h3>Mon 26</h3><ul>
+      <li class="verify"><span class="t">Full day</span><span class="tag verify">Verify</span>Not read in detail. Check against the PDF before changing anything</li>
+    </ul></div>
+    <div class="day"><h3>Tue 27</h3><ul>
+      <li class="verify"><span class="t">Handoff review</span><span class="tag verify">Verify</span>Confirm handoff review blocks are 15 min max</li>
+    </ul></div>
+    <div class="day"><h3>Wed 28</h3><ul>
+      <li><span class="t">7:15 to 7:45 am</span>Benchmarking (15 min max per rule, verify length)</li>
+    </ul></div>
+    <div class="day"><h3>Thu 29</h3><ul>
+      <li class="verify"><span class="t">Full day</span><span class="tag verify">Verify</span>Not read in detail. Check against the PDF before changing anything</li>
+    </ul></div>
+    <div class="day"><h3>Fri 30</h3><ul>
+      <li><span class="t">10:00 to 11:30 am</span>Peptide ad analytics and engagement recaps (90 min)</li>
+      <li><span class="t">Fixed</span>Friday tasks and spend tracker</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="person">
+  <header><h2>Paola Malpica</h2><span class="role">Social Media Specialist · Pacific time</span></header>
+  <div class="days">
+    <div class="day"><h3>Mon 26</h3><ul>
+      <li><span class="t">11:00 am</span>Peptide training with Oscar, 45 min</li>
+      <li><span class="t">10:00 to 10:45 am</span>Monthly analytics (Explorations NJ)</li>
+    </ul></div>
+    <div class="day"><h3>Tue 27</h3><ul>
+      <li><span class="t">11:00 am</span>Certified Plumbing engagement</li>
+    </ul></div>
+    <div class="day"><h3>Wed 28</h3><ul>
+      <li><span class="t">9:30 to 10:00 am</span>Graphic/Video Creation, Pretty Peptides (description required)</li>
+    </ul></div>
+    <div class="day"><h3>Thu 29</h3><ul>
+      <li class="verify"><span class="t">Full day</span><span class="tag verify">Verify</span>Not read in detail. Check against the PDF before changing anything</li>
+    </ul></div>
+    <div class="day"><h3>Fri 30</h3><ul>
+      <li><span class="t">10:30 to 11:30 am</span>Engagement recaps</li>
+      <li><span class="t">Fixed</span>Friday tasks and spend tracker</li>
+    </ul></div>
+  </div>
+</section>
+
+<section class="notes">
+  <h2>How to edit by hand</h2>
+  <div class="warn"><strong>Check the time zone first.</strong> Specialists see Eastern, so a change made in Pacific must be subtracted by 3 hours on their side. Paolo sees Pacific.</div>
+  <ol>
+    <li><strong>Remove a single occurrence:</strong> open the recurring event, choose <em>Edit</em>, then <em>Only this event</em> (or the equivalent option in your calendar app), then <em>Delete</em>. Pick <em>This and following</em> only if the change applies to every future week.</li>
+    <li><strong>Move a single occurrence:</strong> open that occurrence, change the start and end time, and choose <em>Only this event</em> when asked. Do not change the whole series.</li>
+    <li><strong>Add an event:</strong> click the day and time slot, enter the name (use the client name in the title, for example <code>Pure Aminos Pre Call Check In</code>), set the time zone, and save. Set the event to Eastern for specialists.</li>
+    <li><strong>Pre-calls:</strong> every client video call gets a 15 minute pre-call directly before it, named <code>[Client] Pre Call Check In</code>. Move another block if you need room.</li>
+    <li><strong>Check one event after you finish.</strong> Open it and confirm the time came in correctly in the right zone.</li>
+  </ol>
+  <h2 style="margin-top:20px">Still open</h2>
+  <ul>
+    <li>Pure Aminos call time on Thu Oct 29 (not in the PDFs).</li>
+    <li>Whether the Grey Axis/Lumineris block on Wed 10:45 exists.</li>
+    <li>Kayla's evergreen block lengths and her exact pre-call slots.</li>
+    <li>Maria's handoff review and benchmarking lengths.</li>
+  </ul>
+</section>
+
+</body></html>

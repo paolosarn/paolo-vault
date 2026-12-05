@@ -26,7 +26,7 @@ updated: 2026-12-05
 - Father's approval: wanted, "but it wasn't an emotional burden on me." Until 2026 the father framed Paolo as "a college dropout wasted soccer talent gremlin who hangs out with... low quality people"; in 2026 the father said he was proud of Paolo's bank account, "jumping over the first hard mountain."
 
 ## After school
-- CSN goalkeeper; Associate of Arts; then UNLV (stated). Soccer talent the father considered wasted.
+- CSN goalkeeper; "barely got my 2 years at CSN"; started UNLV and did not finish (confirmed Dec 5 2026). Soccer talent the father considered wasted.
 - Left Vegas for LA ~2020-2021. See [[la-years]].
 
 ## Related

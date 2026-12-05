@@ -11,7 +11,7 @@ updated: 2026-12-05
 
 - Catch One LA: 200+ crowd.
 - Las Vegas First Friday: 200+ crowd.
-- NXT Summer Festival, Las Vegas (July 2026, a Friday): performed with Leslaflame/Anthony; first shared stage in their own city.
+- NXT Summer Festival, Las Vegas (July 2026, a Friday): performed with Lesla Flame (a separate artist, not Anthony; confirmed by Paolo Dec 5 2026); first shared stage in their own city.
 - Why Paolo stopped: bookings never scaled; time went to the album and three jobs.
 
 ## Related

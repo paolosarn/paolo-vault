@@ -20,7 +20,7 @@ updated: 2026-12-05
 - Oct 22: Magalie asked about feet hurting after 8-hour shifts (new Neiman Marcus job), two weeks after her mother died.
 
 ## Earlier grandmothers
-- June 2026 Paolo: Andrea's decline began ~8 months earlier "ever since both of our grandmas died within a week apart." Identity of these grandmothers unrecorded; possibly conflicts with Monique's Oct 2026 death. Open thread.
+- June 2026 Paolo: Andrea's decline began ~8 months earlier "ever since both of our grandmas died within a week apart." Confirmed by Paolo (Dec 5 2026): Mémé Teresa and Ines, family grandmas, not blood. Paolo's blood grandmother on the mother's side is Mémé Monique Orrico (died Oct 3 2026). The paternal grandmother died peacefully in the backyard around 2000, when Marcelo was about 4 and Paolo about 1.
 
 ## The father aging
 - June 2026: "I saw a picture of my dad with his grandson and man he just looks slightly older, it made me tear up a lil. Most humans don't make it to 76 historically speaking... my heart is heavy for my dad, my family."

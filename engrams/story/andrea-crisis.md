@@ -9,7 +9,7 @@ updated: 2026-12-05
 > "My own twin, my best friend, my sister losing her marbles." The most drama the family ever went through.
 
 ## Decline (~Oct 2025 to Jun 2026)
-- Started ~8 months before June 2026, after "both of our grandmas died within a week apart."
+- Started ~8 months before June 2026, after "both of our grandmas died within a week apart." (confirmed by Paolo Dec 5 2026: these were Mémé Teresa and Ines, family grandmas, not blood. Paolo's blood grandmother on the mother's side is Mémé Monique Orrico, who died Oct 3 2026. The paternal grandmother died peacefully in the backyard around 2000, when Marcelo was about 4 and Paolo about 1.)
 - Alcohol, marijuana, cocaine (Paolo drug-tested Andrea "a couple months ago"); a boyfriend Paolo considers bad for her ("I don't know who is good for her").
 - Quit her job by just not showing up; stayed in with the boyfriend drinking.
 - Would not share location with family (a family norm). Talked of rehab, of "taking a bus to go east."

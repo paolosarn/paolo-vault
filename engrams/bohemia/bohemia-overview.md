@@ -23,7 +23,7 @@ updated: 2026-12-05
 - Philosophical backbone: Paolo's WW3 book, *Where We're From, Where We Are, Where We're Going*. The three generations map to those three questions: Gen 1 = **Animal**, Gen 2 = **Human**, Gen 3 = **Angel**. Same three words name the three camera zooms (street / city / planetary).
 - "Simultaneously a warning and a love letter": a warning about unchecked data compilation, economic hubris, custodial power; a love letter to the tight family.
 - Closing line of GDD v2: "Bohemia is not a game about the end of the world. It is a game about what people build when the world they knew is gone. Three generations. One valley. One family. One entity that has been watching all of it for longer than any dynasty has been alive."
-- Paolo is also a musician (Talksick / BABYPUNK); the game was planned partly as a promotional vehicle for an album release. See [[babypunk]] (music bubble) and [[bohemia-music-laws]].
+- Paolo is also a musician (Babypunk; Talksick is Anthony/Toxic's crew); the game was planned partly as a promotional vehicle for an album release. See [[babypunk]] (music bubble) and [[bohemia-music-laws]].
 
 ## Paolo's own pitch, in his words (7/24/26, written for text-to-speech playback)
 - "So the game's called Bohemia. It's a roguelite RPG city-builder, but set in Las Vegas after some kind of economic collapse — like the city's still standing, but broke and dying, and you're living in it. Whole thing runs on your phone, single web page, no app store."

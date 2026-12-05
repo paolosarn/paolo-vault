@@ -11,7 +11,7 @@ updated: 2026-12-05
 ## Before Paolo
 - **1948-06-02**: maternal grandmother Monique Orrico born, Le Port, Réunion.
 - **1951**: father born in Valparaíso, Chile (other agents report Nov 8 1951); Italian descent, Campania roots; played for Santiago Wanderers.
-- **~1971-1973**: father comes to the US / Las Vegas around the Chilean coup era (Paolo said 1971 arrival; another source ~1973).
+- **~1971-1973**: father comes to the US / Las Vegas around the Chilean coup era (confirmed by Paolo: **1971**, to Las Vegas).
 - **1970-07-27**: mother Magalie born, Saint-Denis, Réunion (Paolo once said 1971; the legal procuration says 1970).
 - **1990**: half-brother Marcelo born (father's earlier marriage).
 - Mother, a Paris fashion designer, saw the father in a friend's wedding video at ~26; love at first sight; moved to Vegas.
@@ -22,7 +22,7 @@ updated: 2026-12-05
 - **~2012 (age 13)**: video game addiction begins.
 - Straight A's under a strict father; soccer; prom court.
 - **2017**: high school graduation. Senior year = "when I started to wake up as an individual."
-- College of Southern Nevada (AA, soccer goalkeeper); later UNLV (stated).
+- College of Southern Nevada (barely got the 2 years, soccer goalkeeper), then UNLV, not finished (confirmed by Paolo Dec 5 2026: "long story short").
 
 ## Young adult / artist era
 - **~2016-2021**: first relationship, Veronica, ~5-6 years total with a one-year break; mutual cheating. See [[veronica]].

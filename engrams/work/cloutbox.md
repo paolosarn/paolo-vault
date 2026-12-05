@@ -21,7 +21,7 @@ updated: 2026-12-05
 
 ## Business
 - Pricing (lore machine): $200 onboarding + $49/month, mass production only. Build takes 8-15 hrs per client.
-- Waitlist site pricing (May 2026 build): $499 + $49/month. An earlier deck said $333-350. Pricing is not settled; flag it.
+- Waitlist site pricing (May 2026 build): $499 + $49/month. An earlier deck said $333-350. Pricing is not settled. Paolo (Dec 5 2026): "I still don't know the price of Cloutbox yet."
 - Cloud infra ~$50-100/month. 10 subs ~$400/mo profit; 50 subs = $2,250/mo; 100 = ~$4,700/mo.
 - Brand: lime green + black. Domain cloutbox.io.
 - Onboarding video: 12-slide Synthesia format, "like talking to a friend who's about to win."

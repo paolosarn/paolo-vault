@@ -17,7 +17,7 @@ updated: 2026-12-05
 | - | ANTISOCIAL | ft. Zodiak |
 | - | "Soulmate" by talksick | Babypunk feature |
 | 2026-08-14 | **WW3** | 14 tracks, 38 min. See [[music/ww3-tracklist]] |
-| Unreleased | CSL Plasma | ft. Zy the Prophet & Lesla Flame. See [[music/csl-plasma]] |
+| Unreleased single | CSL Plasma | ft. Zy the Prophet & Lesla Flame. See [[music/csl-plasma]] |
 
 ## Related
 - [[music/ww3-release]]

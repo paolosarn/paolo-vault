@@ -36,7 +36,7 @@ updated: 2026-12-05
 ## Education (as stated, slightly inconsistent)
 - Associate of Arts, Humanities and Social Science, **College of Southern Nevada**; goalkeeper on the CSN men's soccer team.
 - Aug 2026 bio note: "i played soccer for the college of southern nevada then completed my four year at unlv."
-- Paolo also said that until 2026 the father saw Paolo as "a college dropout wasted soccer talent." Open thread: the exact degree status.
+- Confirmed by Paolo (Dec 5 2026): "I barely got my 2 years at CSN, and then I did not finish at UNLV. Long story short." So the 2026 bio line overstated it.
 
 ## Self-descriptions in Paolo's words
 - "My mother calls me bohemian and I think that's the perfect word."

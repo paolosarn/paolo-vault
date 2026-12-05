@@ -7,7 +7,7 @@ updated: 2026-12-05
 ---
 # CSL Plasma
 
-> Unreleased Babypunk project with Zy the Prophet and Lesla Flame. Called a single in memory and an album in the Sep 28 handoff; confirm which.
+> Unreleased Babypunk project with Zy the Prophet and Lesla Flame. A single (confirmed by Paolo Dec 5 2026).
 
 ## Cover art
 Fan-made by an international fan: stylized 3D render, toxic green grade, three figures in a flooded concrete basement, extended to 9:16.

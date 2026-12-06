@@ -8,3 +8,10 @@ Episode 1 script delivered in chat Dec 6.
 - ChatGPT export: Settings > Data controls > Export data > Confirm. Can take up to 7 days. Link expires 24h. Not self-service on Business/Enterprise. Source: help.openai.com/en/articles/7260999
 - Grok export: UNCONFIRMED. Third-party guides point to accounts.x.ai/data; Grok chats inside X may only be in X's archive. Verify on Paolo's own account before saying it on camera.
 - Trend context: Karpathy posted Apr 2026 about LLM "wiki" personal knowledge bases from plain text (per IIT blog). Delphi, Personal.ai sell clones. Paolo's angle: you own it, it's free, it's on GitHub.
+
+## Visual system (Dec 6 2026)
+- Paolo: "cinematic animated awesome forever sauce." 22s per video. Outro: "Everything I just showed you, I used to build my game. BOHEMIA. Demo's in my bio." Get Bohemian tagline is DEAD.
+- Grok Imagine Video 1.5 (xAI docs): up to 15s clips, image-to-video 1080p, up to 14 reference images, pins first/last/mid frames. App features may lag the API; check in app.
+- Chain trick: end frame of clip A = start frame of clip B = one continuous camera move.
+- Show flyers were made by the BOHEMIA game chat (marketing role via master coordinator), not in vault.
+- Game art refs: slices/wrongness/*.png (flyer_the_face_slid, host_poster_the_smile, poster_someone_else), reference/art_bank_index/sheets/Banners_and_posters.jpg.

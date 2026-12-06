@@ -22,3 +22,8 @@ Episode 1 script delivered in chat Dec 6.
 - Buffer MCP on every plan incl Free, mcp.buffer.com/mcp, posts land in the Buffer queue for review. buffer.com/mcp
 - Hootsuite Social OS + Wisdom agent + MCP connectors for Claude/ChatGPT (June 2026, vendor-reported).
 - Grok Imagine Video 1.5: 15s clips, 1080p, first/last frame pinning, 14 reference images.
+
+## EP2: the iPhone voice capture shortcut (Dec 6 2026)
+Paolo's real pipeline: tap, talk, it lands in his GitHub repo inbox/ as YYYY-MM-DD_HH-MM-SS.md, commit message "catch". (Exact Paolo build not documented in the vault; the guide below is the verified way to build one.)
+Verified build: Dictate Text > Text (wrap) > Base64 Encode (line breaks OFF, Apple forum: default wraps at 76 chars) > Dictionary {message: catch, content: <base64>} > Get Contents of URL, method PUT, https://api.github.com/repos/USER/REPO/contents/inbox/<date>.md, headers Authorization: Bearer <fine-grained token, contents write, that repo only>, Content-Type application/json. Trigger: Back Tap (Settings > Accessibility > Touch > Back Tap) or Action Button (iPhone 15 Pro+).
+Sources: docs.github.com/en/rest/repos/contents ; support.apple.com/guide/shortcuts/apd58d46713f/ios ; support.apple.com/guide/shortcuts/apd897693606/ios ; dev.to/chatgptnexus/2025011023-28-50-article-3734

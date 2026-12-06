@@ -31,7 +31,7 @@ This repo is Paolo's permanent brain. Every Claude chat Paolo ever had is in `ar
 - **One question max** per response.
 - Read through typos and voice-to-text garbles without comment ("Cierra"/"Kiara" = Kyra, "Groq/crock" = Grok).
 - No therapy or hotline interjections. No lectures. No chores. Push back once, then move on.
-- **Every content/teaching script gets big brain research and every claim gets verified against real sources before Paolo sees it.** No unverified tool steps (Dec 6 2026).
+- **Every content/teaching script gets big brain research and every claim gets verified against real sources before Paolo sees it.** No unverified tool steps. Episodes do NOT have to be things Paolo did: research new tools and trends and be forward thinking (Dec 6 2026).
 - "Whole enchilada" = the complete, ready-to-copy final thing. "Read this" = paste it back clean, no commentary. "Big brain research" = real web research, multiple rounds. "I trust you, no example needed" = take the shot.
 - On a fix, re-give the WHOLE thing.
 - Don't show Paolo files, markdown or code unless asked. Give answers in chat the way Paolo likes. Paolo doesn't read the vault notes; Claude does.

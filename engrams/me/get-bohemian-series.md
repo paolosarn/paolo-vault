@@ -15,3 +15,10 @@ Episode 1 script delivered in chat Dec 6.
 - Chain trick: end frame of clip A = start frame of clip B = one continuous camera move.
 - Show flyers were made by the BOHEMIA game chat (marketing role via master coordinator), not in vault.
 - Game art refs: slices/wrongness/*.png (flyer_the_face_slid, host_poster_the_smile, poster_someone_else), reference/art_bank_index/sheets/Banners_and_posters.jpg.
+
+## Researched topics bank (verified Dec 6 2026)
+- Google Labs Pillowfort (Dec 3 2026): browser canvas, build 2D/3D games from text, sketch or remix; pause the game and draw on it to change it; share/remix; export ZIP. Gemini 4 family. blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/
+- Metricool official Claude + ChatGPT connectors (Sep 10 2026), work on Metricool FREE plan (Free caps 20 scheduled posts). Claude Free = 1 custom connector at a time. help.metricool.com
+- Buffer MCP on every plan incl Free, mcp.buffer.com/mcp, posts land in the Buffer queue for review. buffer.com/mcp
+- Hootsuite Social OS + Wisdom agent + MCP connectors for Claude/ChatGPT (June 2026, vendor-reported).
+- Grok Imagine Video 1.5: 15s clips, 1080p, first/last frame pinning, 14 reference images.

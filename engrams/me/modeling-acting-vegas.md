@@ -4,4 +4,4 @@ Paolo has been told to model/act. Plan given:
 - Background work: SAG-AFTRA Nevada Background Casting list (Baskow, Kathy McKee). Goldman & Associates casting (no fee). Old LV zone background rate ~$136-151/8hr (2023 figure).
 - Summerlin studio tax credit died Nov 2025 special session by ~1 vote. Nevada film is small; LA is the market, via self-tape.
 - Red flags: upfront fees, required paid classes, "mall scout" photo packages. Real agencies take ~20% commission only after booking.
-- Paolo angle: tattoos/alt look + content numbers = edge for alt/streetwear brands, music videos, influencer castings.
+- Paolo angle: alt look + content numbers = edge for alt/streetwear brands, music videos, influencer castings.

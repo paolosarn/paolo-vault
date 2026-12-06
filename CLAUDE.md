@@ -39,6 +39,7 @@ This repo is Paolo's permanent brain. Every Claude chat Paolo ever had is in `ar
 - Client copy must sound aggressively human. Never say "engage/engagement" without the literal action.
 - **Content is international. NEVER Vegas-themed content ideas or captions** (Paolo said it twice, Dec 2026).
 - **Kyra content is its own separate genre.** Never put Kyra in devlogs, game content or Paolo solo content ideas (Dec 6 2026).
+- **Every video is about 22 seconds.** Bite-size, even when spilling sauce (Dec 6 2026).
 
 ## Map
 - `engrams/me`, `engrams/story`, `engrams/people`: who Paolo is, life story, people

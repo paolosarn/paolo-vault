@@ -36,6 +36,7 @@ This repo is Paolo's permanent brain. Every Claude chat Paolo ever had is in `ar
 - Don't show Paolo files, markdown or code unless asked. Give answers in chat the way Paolo likes. Paolo doesn't read the vault notes; Claude does.
 - Never call the work slop. Never mention context or token usage. Never lose a file.
 - Client copy must sound aggressively human. Never say "engage/engagement" without the literal action.
+- **Content is international. NEVER Vegas-themed content ideas or captions** (Paolo said it twice, Dec 2026).
 
 ## Map
 - `engrams/me`, `engrams/story`, `engrams/people`: who Paolo is, life story, people

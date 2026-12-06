@@ -2,3 +2,9 @@
 Paolo's "real shit I wanted to push out." Pixel Babypunk (BOHEMIA locked look) teaches AI tools + marketing sauce, Paolo voiceover, no face, no lip sync. Game assets + Grok Imagine animation. Every episode is a real thing Paolo does. Outro always "Get Bohemian." + BOHEMIA logo. Pushes the game passively. Feeds TAL / Vamily credibility.
 Episode list: 1 digital clone (vault) / 2 game without code / 3 spy on creators' top posts / 4 one upload every platform / 5 Meta ads for 10 clients / 6 video from one image / 7 AI that remembers you / 8 content calendar in 10 min / 9 voice memos into a system / 10 phone = whole studio.
 Episode 1 script delivered in chat Dec 6.
+
+## EP1 fact check (Dec 6 2026)
+- Claude export: web or desktop only (NOT the iOS/Android app). Settings > Privacy > Export data. Link expires 24h. Doesn't include uploaded files. Free/Pro/Max. Source: support.claude.com/en/articles/9450526
+- ChatGPT export: Settings > Data controls > Export data > Confirm. Can take up to 7 days. Link expires 24h. Not self-service on Business/Enterprise. Source: help.openai.com/en/articles/7260999
+- Grok export: UNCONFIRMED. Third-party guides point to accounts.x.ai/data; Grok chats inside X may only be in X's archive. Verify on Paolo's own account before saying it on camera.
+- Trend context: Karpathy posted Apr 2026 about LLM "wiki" personal knowledge bases from plain text (per IIT blog). Delphi, Personal.ai sell clones. Paolo's angle: you own it, it's free, it's on GitHub.

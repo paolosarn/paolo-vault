@@ -36,3 +36,7 @@ Mon desk reaction · Tue aura + music · Wed desk reaction · Thu Paolo + Kyra �
 - Full internet on the vault environment.
 - Apify connector + custom "Apify Social" (instagram-scraper, tiktok-scraper) for studying creators.
 - BOHEMIA repo readable; Claude can run the game locally and record clips.
+
+## Devlog lesson (Dec 6 2026)
+Paolo hated: lore jokes, skits about game mechanics, "I added X to my game" bits, cute Kyra/cat bits. All "so bad."
+Paolo said "Fr" to: dark, TRUE, self-referential lines tying his real life to the game (therapist + healthy hobby; put myself in the game so I could die more times than I almost did in real life; building a digital clone of myself while the final boss is a clone of the dead, "it's not fiction it's a rehearsal"). Analog horror look, VHS static, silence then the WW3 beat. Real life > written jokes.

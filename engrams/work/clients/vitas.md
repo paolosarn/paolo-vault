@@ -17,3 +17,10 @@ updated: 2026-12-05
 ## Related
 - [[meta-ads/launch-guide-end-to-end]]
 - [[peptide-marketing]]
+
+## Site facts verified Dec 7 2026 (vitasresearch.com)
+- Every batch tested by an unaffiliated accredited lab, no in-house tests; COA on every batch (batch number, test date, method, purity) available before ordering.
+- US domestic, temperature-controlled shipping. Institutional Orders page at /institutional. Lab testing page at /lab-testing. Privacy policy at /legal/privacy-policy.
+- Homepage says "99%+ minimum purity," but product cards show ≥98%, so don't claim 99%+ in ads.
+- Homepage names retatrutide and tirzepatide: Meta risk, so send traffic to /lab-testing.
+- Dec 7: Meta turn-on build, $8/day.

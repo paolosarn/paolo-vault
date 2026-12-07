@@ -1,0 +1,28 @@
+---
+title: Peptide Visualizer (Dec 4 2026 snapshot, from Paolo)
+bubble: work
+tags: [peptide, visualizer, status]
+updated: 2026-12-07
+---
+# Peptide Visualizer, Dec 4 2026
+All campaigns on Connie Tent (changes if campaignleaf returns). Meta/day = Meta monthly / 31.
+Meta: green live, yellow passed review waiting on card, white not live. Zapier: green firing, blue set up not live, white no zap.
+
+| Client | Meta/day | Meta | Zapier | Notes |
+|---|---|---|---|---|
+| PinWRX | $124 | yellow, 98 leads | blue | $3,851/mo Meta. Happy with creative |
+| Ascend | $108 | green Live, 170 leads | green | Leads into GoHighLevel. Revenue up 952% in 30 days |
+| Lumineris | $108 | yellow, 75 leads | none | No zap (Matt). Login gate loses visitors in ~5 sec |
+| Highlander | $92 | yellow, 131 leads | blue | Call Dec 3. QR + landing page next, warrior reel next. Next call Dec 15 |
+| PexRit | $98 | yellow, 78 leads | blue | Oscar said stop work. Confirm before posting |
+| Middleman | $27 | yellow, 53 leads | blue | New Meta creative coming. Google Ads waiting on clean landing page |
+| Pure Aminos | $27 | yellow, 93 leads | blue | Moving into SEO. Budget to Meta + ChatGPT ads. Next call Dec 16 |
+| Pretty Peptique | $32 | yellow, 44 leads | blue | GTA still needs Bobby. SEO budget to ads pending approval |
+| Agape | $32 | not live | none | Maria's client. Leads not tracked here |
+| ProBio | $16 | yellow, 0 leads | blue | Khristopher handles media buying. Waiting on web team emails for BLK300 |
+| Vitas | $8 | yellow, 32 leads | blue | Missed Dec 1 call. GA tag needed. OpenAI ads next |
+| Kinotype | none | yellow, 39 leads | blue | $0 Meta on budget sheet. Quiet ~1 month |
+| Grey Axis | none | not live | none | Leads come through Lumineris |
+| Wolf | none | not live | none | No budget yet. Needs a build |
+
+Dec 7: Paolo turning Middleman on. middlemanresearch.com verified Dec 7: independent lab test on every product, COA per lot via QR, photo before shipping, WELCOME = 20% off first order, $15 flat shipping, free over $100, RUO footer.

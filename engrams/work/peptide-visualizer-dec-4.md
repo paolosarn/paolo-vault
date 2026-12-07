@@ -26,3 +26,6 @@ Meta: green live, yellow passed review waiting on card, white not live. Zapier: 
 | Wolf | none | not live | none | No budget yet. Needs a build |
 
 Dec 7: Paolo turning Middleman on. middlemanresearch.com verified Dec 7: independent lab test on every product, COA per lot via QR, photo before shipping, WELCOME = 20% off first order, $15 flat shipping, free over $100, RUO footer.
+
+## Dec 7 update (Paolo)
+Working card now. Live: Ascend, Lumineris, Middleman. Everyone else stays yellow: Paolo isn't allowed to turn them all on yet.

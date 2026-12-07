@@ -20,3 +20,10 @@ updated: 2026-12-05
 ## Related
 - [[meta-ads/ad-bible]]
 - [[peptide-marketing]]
+
+## Site facts verified Dec 7 2026 (kinotypelabs.com)
+- RED FLAG: "currently between testing suppliers, no certificates are published"; old supplier's COAs were withdrawn. Featured products show "Notify me" (likely out of stock).
+- Safe claims: free shipping on every order, no minimum, ships same or next business day from Texas, nationwide US shipping, batch control with the batch number on each label, 21+ RUO.
+- Don't claim: COAs, third-party testing (Accumark mention conflicts with the "no certificates" notice), crypto discount (Meta risk).
+- Privacy: https://kinotypelabs.com/privacy-policy/. Contact kinotype1@protonmail.com. Mission, TX.
+- Still $0 Meta on the budget sheet as of Dec 4.

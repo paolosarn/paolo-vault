@@ -15,3 +15,11 @@ updated: 2026-12-05
 
 ## Related
 - [[meta-ads/cinematic-commercial-rubric]]
+
+## Site facts verified Dec 7 2026 (pinwrx.com)
+- Pinworks LLC, New York. Site: "Premium Research Products."
+- Trust bar: 99%+ Purity, Fast Shipping, Secure Checkout, Discreet Packaging, Member Pricing.
+- Private member shop: register + email verification before viewing or buying.
+- COAs: "available through the relevant product page, may vary by product and batch" (do NOT claim a COA for every lot).
+- No dosing advice. RUO + FDA disclaimers in footer. Apple Pay, Google Pay, cards.
+- Dec 7: turned on Meta per Oscar's go-ahead, $124/day.

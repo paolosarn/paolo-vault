@@ -29,3 +29,8 @@ Dec 7: Paolo turning Middleman on. middlemanresearch.com verified Dec 7: indepen
 
 ## Dec 7 update (Paolo)
 Working card now. Live: Ascend, Lumineris, Middleman. Everyone else stays yellow: Paolo isn't allowed to turn them all on yet.
+
+## Dec 7 later (Paolo)
+- Told to turn on the rest of the peptide clients. Builds given for PinWRX, PexRit, Pure Aminos (Leads), Vitas.
+- NOT doing Kinotype or NuPeps. Drop them from the visualizer.
+- Ads Manager showed Highlander, ProBio and Pretty Pep already Active (Highlander spending $63/day vs $92 on the sheet). Middleman showed "Ad sets inactive."

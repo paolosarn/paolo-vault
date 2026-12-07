@@ -14,3 +14,9 @@ updated: 2026-12-05
 
 ## Related
 - [[meta-ads/ad-bible]]
+
+## Site facts verified Dec 7 2026 (pexritlabs.com)
+- Public lab reports, current-lot labeling matched to report lot numbers, fast shipping from the USA, RUO.
+- QR-linked verification and batch IDs are "may include" on the site, so don't promise them on every product.
+- FIRST25 = 25% off first order for new research customers.
+- Dec 7: Meta build prepped for turn-on; Oscar had said stop work Dec 4, confirm before flipping.

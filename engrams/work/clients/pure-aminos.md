@@ -31,3 +31,8 @@ Missed invites cost trust fast. Confirm call invites went out.
 - [[peptide-marketing]]
 - [[peptide-client-calls]]
 - [[clients/_index]]
+
+## Site facts verified Dec 7 2026 (pureaminos.org)
+- Third-party tested, "99%+ purity target" (a TARGET, not a guarantee), fast U.S. shipping, free shipping over $150, "200k+ served", COAs page at /coas/, referral program.
+- Homepage shows product names (BPC-157, Tesamorelin) and "Buy Research Peptides" title: Meta risk, so send ads to /coas/.
+- Dec 7: Meta turn-on build is a TRAFFIC campaign per the Dec 2 call (not leads); zap not needed.

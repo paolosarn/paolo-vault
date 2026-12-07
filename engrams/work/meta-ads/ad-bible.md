@@ -44,6 +44,7 @@ Legend used: green live, orange incoming, amber in progress, red rejected/halted
 - **Nov 6 2026:** all peptide X campaigns halted for good, not driving sales. Budget left after Vendor Marketplace and ChatGPT ads (and any Reddit) goes to Meta. Reddit hasn't worked well.
 - Nov 2026 visualizer (chat table): Budget / X / Meta / Zapier + one-sentence "where they're at". Only the Meta lead count goes next to a green Meta circle. Meta/day = monthly / 31.
 - Dec 2026 visualizer: Budget star column removed, Meta circle yellow "Passed review" while waiting on the card.
+- Dec 7 2026 (Paolo): visualizer rows are ALWAYS sorted by Meta / day budget, biggest first; no-budget clients at the bottom.
 - Dec 2026: every peptide client has a lead zap except Lumineris.
 
 ## Lumineris ad copy (the template others copy)

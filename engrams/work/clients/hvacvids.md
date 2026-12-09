@@ -14,3 +14,4 @@ updated: 2026-12-09
 - hvacvids.com (checked Dec 9) is a one-line placeholder: "Fully managed video testimonials for HVAC companies." No real site, so native lead forms first; SOW allows a TAL landing page.
 - TAL builds the FB, IG and TikTok accounts and pays for ads on TAL's card.
 - SOW: client warrants rights to everything they give us (hold harmless). Still verify rights on every video.
+- Dec 9 2026 (Paolo): NO timelines in call recap notes. No weeks, days, deadlines or dates on anything.

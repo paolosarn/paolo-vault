@@ -16,6 +16,7 @@ updated: 2026-12-05
 - Name the camera move (slow push-in, pullback over shoulder, crane up, orbit) and the light (golden hour, soft studio key).
 - Sound effects only. No music. No rendered text (text goes on in the edit). Exception: the Black Friday reel.
 - Dec 9 2026 (Paolo): NEVER put music in Grok prompts again. Sound effects only; music goes on in the edit. Split-screen in one Grok take came out terrible.
+- Dec 9 2026 (Paolo): NO talking or voices in Grok videos, EVER. Tell the story with body language and physical action (knocks, doors, dogs, crowds). AI voices are not there yet.
 - No nonsense physics.
 
 ## Template

@@ -15,3 +15,4 @@ updated: 2026-12-09
 - TAL builds the FB, IG and TikTok accounts and pays for ads on TAL's card.
 - SOW: client warrants rights to everything they give us (hold harmless). Still verify rights on every video.
 - Dec 9 2026 (Paolo): NO timelines in call recap notes. No weeks, days, deadlines or dates on anything.
+- Dec 9 2026 (Paolo): HvacVids is ADS ONLY with us. No organic social posting and no boosting, even though the SOW lists comprehensive social.

@@ -23,3 +23,4 @@ updated: 2026-12-09
 - Rome: a lightning-struck bronze eagle statue topples onto the roof; the family runs to Jupiter's altar.
 - Edo Japan: the samurai is already on HIS OWN roof fixing it; the typhoon snaps a giant pine that crashes and STAYS lodged (no bouncing objects, they look AI); he falls, then grips the sword and pulls it a few inches out; the roofer stops him and slides it back. No blood, never pointed at himself.
 - Wild West: a mine dynamite blast launches a boulder into the roof.
+- Dec 9 2026 (Paolo): TAL handles ALL the editing and posting for their social. The client side is basically a sales team that works the leads and books calls.

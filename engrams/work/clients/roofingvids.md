@@ -21,5 +21,5 @@ updated: 2026-12-09
 ## Civilization storm series (Dec 9 2026)
 - Format: shaky camcorder from a rooftop, real-time with no slow motion, a landmark in the wide (Colosseum, castle), something HITS the roof (a unique object per civilization, never just wind or rain collapse), the family runs to the WRONG help, and the roofer with an obvious roofing desk (tiles, ladder, tools) reacts "wtf" to camera.
 - Rome: a lightning-struck bronze eagle statue topples onto the roof; the family runs to Jupiter's altar.
-- Edo Japan: typhoon wind hurls a giant sake barrel into the roof; the samurai tries to fix it himself, falls, kneels with a hand on the sheathed sword; the roofer crew saves him. No blood, the sword is never drawn.
+- Edo Japan: the samurai is already on HIS OWN roof fixing it; the typhoon snaps a giant pine that crashes and STAYS lodged (no bouncing objects, they look AI); he falls, then grips the sword and pulls it a few inches out; the roofer stops him and slides it back. No blood, never pointed at himself.
 - Wild West: a mine dynamite blast launches a boulder into the roof.

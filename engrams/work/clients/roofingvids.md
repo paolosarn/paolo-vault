@@ -40,3 +40,11 @@ updated: 2026-12-09
 - Josh handles the first ~100 sales calls and DMs himself. Shannon: backend, landing page, CRM webhook, weekly analytics. Jackie + Spencer: pull roofing contacts from the ~80K database.
 - Paolo's action items: build FB/IG/TikTok; prep Phase 1 statics (carousel "Your Customers Love You. Nobody Can See It.", single "Your 5-star reviews are invisible. Real faces aren't.", angles "Same Roof. They Had Proof." vs "Your Best Sales Tool Is Already Your Customer.") for Basecamp review; start Samurai and Rome for Phase 2; set up weekly analytics.
 - Use "ACTION REQUIRED" for urgent Basecamp messages.
+
+## Brand kit (Basecamp download, Dec 9 2026)
+- Real brand name: rooferVids. (lowercase roofer, blue capital V, period). Site roofervids.com. NOT "RoofingVids".
+- Colors: navy (~#13304A), royal blue (~#2552E8), white. Heavy rounded geometric sans.
+- Their statics: "Customer video testimonials." ("video" in blue box) / "Collected. Edited. Posted to your socials." / "$0 to start." / roofervids.com. Navy and white versions.
+- Logo issues: white wordmark-on-black has AI artifacts (don't use, ask Josh for vector); one rV file is white-on-white.
+- Our creative must match: navy end cards, white heavy captions, "$0 to start." lead offer. Statics built in Canva from their templates, not Grok (text garbles).
+- Current video concepts: Rome (painter paints happy customer's portrait = the proof) and Ring cam (videographer filming happy homeowner, line of neighbors at THE OTHER GUYS).

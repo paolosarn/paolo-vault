@@ -1,5 +1,5 @@
 ---
-title: HvacVids
+title: RoofingVids (formerly scoped as HvacVids)
 bubble: work
 tags: [client, b2b, meta, tiktok, social]
 sources: [HvacVids_Social_Media_Lead_Gen_Scope_JM.pdf (Jacquelyn Moore, Dec 3 2026)]
@@ -16,3 +16,4 @@ updated: 2026-12-09
 - SOW: client warrants rights to everything they give us (hold harmless). Still verify rights on every video.
 - Dec 9 2026 (Paolo): NO timelines in call recap notes. No weeks, days, deadlines or dates on anything.
 - Dec 9 2026 (Paolo): HvacVids is ADS ONLY with us. No organic social posting and no boosting, even though the SOW lists comprehensive social.
+- Dec 9 2026 (Paolo): the client is now RoofingVids. Target ROOFING company owners, not HVAC. No website yet. Launch creative: 2 statics (1 carousel), 2 reels, 2 ads, fear-based, no pricing or numbers.

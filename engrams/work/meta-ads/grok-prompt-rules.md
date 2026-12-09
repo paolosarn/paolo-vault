@@ -50,3 +50,8 @@ Re-cut the client library, Grok atmosphere, pure Canva design. Arcads.ai for AI 
 - The tells in that test: a model-handsome actor, HDR-perfect light, logo blobs on the shirt, a phone screen with a perfect couple, a clipboard handoff with melty hands, and posed eye contact.
 - Fixes: ONE subject, ONE simple action per clip. No hand-to-hand object passes, no phone screens, no readable paper or logos. Average-looking, imperfect people. Name the device ("shot on an older iPhone, auto exposure, slight overexposure, compression"). A messy, real environment. No posing or smiling at the camera. Don't write "cinematic" or "photorealistic" for UGC realism.
 - Best fix overall: image-to-video starting from a REAL photo, or use real stock footage or Arcads for UGC.
+
+## Overstuffing kills it (Dec 9 2026)
+- Paolo: "why did both these suck all of a sudden." Cause: 3-4 beats per scene, 8+ people, frame-layout rules for overlays. Grok melts it.
+- Rule: ONE joke/action per scene, max 3-4 people, short prompts. Captions, logo bubble and end cards happen in the edit, never in the prompt.
+- Logo for rooferVids: semi-transparent navy bubble over the action in the last ~4s (NOT a plain end screen, NOT after 15s). Whole ad = 15s.

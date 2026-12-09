@@ -32,3 +32,11 @@ updated: 2026-12-09
 - Market: no clear done-for-you video testimonial service built for roofers showed up in search. Adjacent players: Testimonial Hero, Vocal Video, Widewail Invite Video (incentives engine), Scorpion, Hook Agency.
 - Dec 9 2026: the cinematic Japan samurai version came out terrible per Paolo. Swapped to a cowboy high-noon duel version (the 'extreme measure' is calling out the rival, not self-harm).
 - Dec 9 2026: Oscar liked the civilization concepts, but SHANNON did not. They want something MORE SIMPLE. Oscar's sample lines: "You say you're the best roofing company in town. So does your competition. Let your customers prove it." / "You fix roofs. We turn your happy customers into your most powerful sales tool." / "Two roofing companies. Similar prices. Similar services. One has real customer video testimonials. Who would you hire?" Direction now: modern day, real, simple, one take.
+
+## Thomas's kickoff recap (Dec 9 2026), the official record
+- Client contact: Josh. Pricing: $0 setup, $0 retainer, roofers pay per posted testimonial. The goal is to validate roofing, then expand to 15-20 home-service niches.
+- $5,000 initial ad budget CONFIRMED. Meta first, then TikTok. Statics + audiences first for at least 5 days, then video/UGC. One variable at a time. Judge on booked calls with qualified roofers.
+- Min qualified lead: roofers doing ~15-20 jobs/month (~$3M company).
+- Josh handles the first ~100 sales calls and DMs himself. Shannon: backend, landing page, CRM webhook, weekly analytics. Jackie + Spencer: pull roofing contacts from the ~80K database.
+- Paolo's action items: build FB/IG/TikTok; prep Phase 1 statics (carousel "Your Customers Love You. Nobody Can See It.", single "Your 5-star reviews are invisible. Real faces aren't.", angles "Same Roof. They Had Proof." vs "Your Best Sales Tool Is Already Your Customer.") for Basecamp review; start Samurai and Rome for Phase 2; set up weekly analytics.
+- Use "ACTION REQUIRED" for urgent Basecamp messages.

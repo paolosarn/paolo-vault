@@ -15,7 +15,7 @@ updated: 2026-12-09
 - TAL builds the FB, IG and TikTok accounts and pays for ads on TAL's card.
 - SOW: client warrants rights to everything they give us (hold harmless). Still verify rights on every video.
 - Dec 9 2026 (Paolo): NO timelines in call recap notes. No weeks, days, deadlines or dates on anything.
-- Dec 9 2026 (Paolo): HvacVids is ADS ONLY with us. No organic social posting and no boosting, even though the SOW lists comprehensive social.
+- Dec 9 2026 (Paolo, corrected later same day): they DO get comprehensive organic social (FB, IG, TikTok, 4 posts a week per the SOW) PLUS lead gen ads.
 - Dec 9 2026 (Paolo): the client is now RoofingVids. Target ROOFING company owners, not HVAC. No website yet. Launch creative: 2 statics (1 carousel), 2 reels, 2 ads, fear-based, no pricing or numbers.
 
 ## Civilization storm series (Dec 9 2026)

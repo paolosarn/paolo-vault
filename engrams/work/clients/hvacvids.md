@@ -1,0 +1,16 @@
+---
+title: HvacVids
+bubble: work
+tags: [client, b2b, meta, tiktok, social]
+sources: [HvacVids_Social_Media_Lead_Gen_Scope_JM.pdf (Jacquelyn Moore, Dec 3 2026)]
+updated: 2026-12-09
+---
+# HvacVids
+> B2B. NOT targeting homeowners. Done-for-you video testimonial service FOR HVAC companies (collect customer testimonials, edit, post to Google, FB, IG, TikTok). Roofing companies may be a second vertical (Paolo heard roofing, Dec 9; not in the SOW).
+
+- Kickoff Dec 2026. Contact has a marketing background. Super important account for TAL.
+- SOW: social on FB, IG and TikTok, 4 posts/week, plus lead gen ads on Meta + TikTok aimed at HVAC owners, marketing decision makers and multi-brand HVAC groups. Goal = booked sales calls.
+- Retainer $2,000/mo, 6-month term. SOW recommends $1,500-2,500/mo ads across Meta + TikTok; Paolo was told $5K. Confirm the number.
+- hvacvids.com (checked Dec 9) is a one-line placeholder: "Fully managed video testimonials for HVAC companies." No real site, so native lead forms first; SOW allows a TAL landing page.
+- TAL builds the FB, IG and TikTok accounts and pays for ads on TAL's card.
+- SOW: client warrants rights to everything they give us (hold harmless). Still verify rights on every video.

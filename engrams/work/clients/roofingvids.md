@@ -24,3 +24,9 @@ updated: 2026-12-09
 - Edo Japan: the samurai is already on HIS OWN roof fixing it; the typhoon snaps a giant pine that crashes and STAYS lodged (no bouncing objects, they look AI); he falls, then grips the sword and pulls it a few inches out; the roofer stops him and slides it back. No blood, never pointed at himself.
 - Wild West: a mine dynamite blast launches a boulder into the roof.
 - Dec 9 2026 (Paolo): TAL handles ALL the editing and posting for their social. The client side is basically a sales team that works the leads and books calls.
+
+## Dec 9 2026 pivot (Oscar + Paolo)
+- Both had it wrong: the client is NOT a roofing company. They sell video reviews TO roofing companies (they get the roofer's happy customers on camera, possibly paying them, and produce the testimonial). Creative must center the VIDEO REVIEW, not fixing roofs.
+- Oscar wants it more serious, cinematic and dramatic, with dark humor only from the unexpected ending (his samurai idea: lightning hits, samurai grabs sword, cut to black, "Roofing problems don't have to drive you to extremes").
+- Compliance research: the FTC Consumer Reviews and Testimonials Rule (effective Oct 21 2024) bans incentives conditioned on positive sentiment; paying is allowed if not conditioned. Google bans incentivized reviews on Maps and Business Profiles. Paid video testimonials go on social, sites and ads, never as Google reviews. Disclose incentives to be safe.
+- Market: no clear done-for-you video testimonial service built for roofers showed up in search. Adjacent players: Testimonial Hero, Vocal Video, Widewail Invite Video (incentives engine), Scorpion, Hook Agency.

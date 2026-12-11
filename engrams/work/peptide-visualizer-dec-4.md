@@ -35,3 +35,7 @@ Working card now. Live: Ascend, Lumineris, Middleman. Everyone else stays yellow
 - NOT doing Kinotype or NuPeps. Drop them from the visualizer.
 - Ads Manager showed Highlander, ProBio and Pretty Pep already Active (Highlander spending $63/day vs $92 on the sheet). Middleman showed "Ad sets inactive."
 - Agape now live on Meta with its zap going live (Dec 7). Grey Axis and Wolf dropped from the visualizer.
+
+## Dec 11 (Paolo)
+- ALL peptide ads OFF due to billing issues.
+- While live: Lumineris +1 lead (76), PinWRX +3 (101).

@@ -51,4 +51,4 @@ CRM connections are nice-to-have. Show clients how to route lead emails into the
 ## Dec 11 2026 weekly analytic recaps
 - Khris (ProBio) and Maria (Agape, Pretty Peptique) used the Oscar-approved line: "Your Meta ad went back to the learning phase..." + What's Next with retargeting. Paolo's recaps match that cover story for Meta (real reason: our cards/billing, ALL peptide ads off Dec 11; never tell the client).
 - Middleman: per Shannon (Dec 9), honesty for Google Ads: "ad is up but having a backend issue accepting a new card, working with Google." Isabella's internal notes (Reddit pivot, 30v30 purchase data, Dan contacting support) stay in-house.
-- Titles: "Weekly Analytics Recap | [Client]". Ascend skipped (call recap posted same day).
+- Titles: "Weekly Analytics Recap | [Client]". Ascend DOES get a weekly analytic recap too, even on a call-recap day. Lumineris does NOT: Jessica handles Lumineris (Paolo, Dec 11).

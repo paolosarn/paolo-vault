@@ -17,3 +17,11 @@ Audience = roofing company OWNERS (B2B), not homeowners. Qualified = ~15-20 jobs
 - Lead form: Higher Intent form + qualifiers (role, jobs per month, customers served per month using Shorties ranges, company name, website). Sends to CRM webhook (Shannon); later optimize for conversion leads.
 - Retargeting phase: 50%+ video viewers, FB/IG engagers, form openers not submitted.
 - Timing: International Roofing Expo Feb 16-18 2027, Las Vegas (the next one). Roofers do planning and marketing in the winter slow season, so Dec through Feb is a good window.
+
+## Round 2 (Dec 11 2026)
+- Conversion Leads optimization needs ~200 leads/mo + daily CRM sync + Instant Forms (agency blogs citing Meta). With $5K and B2B CPL ~$65-145, that's ~35-75 leads/mo, so DON'T plan on it early. Run Leads + Higher Intent form and still send CRM stages back to build data.
+- B2B Meta CPL benchmarks: Metadata ~$145 (prospecting $166, retargeting $120); vendor qualified-lead avg ~$67.50; all-industry ~$27.39 (WordStream 2026). Set expectations at $65-145.
+- Housing Special Ad Category covers ads promoting housing opportunities incl. "housing repairs." Shorties sells to contractors (B2B), not housing, so don't declare it. Keep homeowner-facing words out of copy so Meta's classifier doesn't flag it; if flagged, appeal.
+- Geo: Texas #1 hail claims 2025 ($1.4B State Farm, 902 major hail events), then MO, IL, WI, OK; Kansas had 51.8% of roofs hit by hail (Verisk). Storm-belt = high-volume replacement roofers = our 15-20 jobs/mo buyer.
+- Seasonality: slow season Nov-Mar Mountain states, Dec-Mar Northeast, Nov-Feb Northwest; TX/FL barely slow. Winter = northern owners have time to take calls; southern owners are still busy and printing jobs.
+- Roofing Insights (Dmitry Lipinskiy) Facebook group ~8.7K owners-only, no marketing allowed. Roofing & Solar Community 25K+, Roofing Masters Network 10K+. Groups can't be targeted; test "Roofing Insights" as an interest.

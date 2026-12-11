@@ -45,3 +45,8 @@ Base for all: US, 25-65+, all genders. Who-layer (OR): Small business owners, Fa
 - B Ecommerce: Shopify, Etsy, WooCommerce, Amazon Seller Central, E-commerce, Dropshipping.
 - C Client services/agencies: Digital marketing, Social media marketing, Canva, Hootsuite, Later, Buffer, Meta Business Suite, HubSpot.
 Verify every interest exists in Ads Manager; skip any that don't.
+
+## Dec 11 2026 launch reality (Oscar)
+- Client renamed "Shorties"; now an agency for ANY company wanting client testimonials. Ad account act=717831251378634 (business TAL V). Jackie's card, $300 total, so $10/day LEADS campaign, Florida only (not whole US). Use the client's own approved creative (Paolo picked 1 of his 3). Paolo built the FB + IG pages Dec 11.
+- Must be live before 5 PM, then recap to Josh: ad is on and running, we're warming up the account, full A/B tests running Monday.
+- Highlander: Oscar was told to PAUSE their ads; Highlander analytics recap stays a DRAFT, not posted. Other Dec 11 recaps approved by Oscar ("good").

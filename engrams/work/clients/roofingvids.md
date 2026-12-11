@@ -48,3 +48,11 @@ updated: 2026-12-09
 - Logo issues: white wordmark-on-black has AI artifacts (don't use, ask Josh for vector); one rV file is white-on-white.
 - Our creative must match: navy end cards, white heavy captions, "$0 to start." lead offer. Statics built in Canva from their templates, not Grok (text garbles).
 - Current video concepts: Rome (painter paints happy customer's portrait = the proof) and Ring cam (videographer filming happy homeowner, line of neighbors at THE OTHER GUYS).
+
+## Dec 11 2026: REBRAND to Shorties (shorties.agency)
+- Paolo: everything made for rooferVids now goes to this agency; they changed their name. Same client (Josh).
+- Site (rendered Dec 11): "DONE-FOR-YOU VIDEO TESTIMONIALS" / "Video Testimonials have been solved." / "We communicate with your customers, guide them as they share their experience on camera, then edit and post their testimonial to your social media accounts." Steps: COLLECT / EDIT / POST ("We collect. We edit. We post."). Posts to Facebook, Instagram, TikTok.
+- Pricing: "You only pay if we post a happy customer testimonial." FAQ: no monthly fee, no charge for outreach, **$99 only when a finished testimonial is posted.**
+- Not roofer-only anymore: "If customers can talk about an experience with your business..." (homeowner after a remodel, shopper after a delivery, client after a project). Roofing still the first vertical per kickoff.
+- Lead form asks "Customers served per month" (<100, 100-250, 251-500, 501-1,000, 1,000+). CTA "Book a call".
+- Brand: SHORTIES bold italic caps wordmark with a white 4-point star/spark logo. Hero = aurora borealis (green) over dark pine treeline, night sky. Colors: near-black navy #07131B / #122331, blue CTA #315BE8 (hover #244BD1), white, aurora green. Font Inter (tight, large headlines), monospace caps eyebrow labels. Tone: calm, confident, minimal, a little cheeky ("Wanna see the big, scary price we charge per month?").

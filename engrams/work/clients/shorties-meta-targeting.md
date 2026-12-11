@@ -32,3 +32,16 @@ Audience = roofing company OWNERS (B2B), not homeowners. Qualified = ~15-20 jobs
 - Meta: "Small business owners" behavior and "Business page admins" reported still available (single blog, UK sizes). Use as Advantage+ suggestions, not hard limits.
 - Best-fit niches (lots of in-person happy customers, high ticket, trust-driven): home services (roofing, HVAC, plumbing, solar, remodel, pest, pools, landscaping), med spa / dental / chiro, auto (detailing, body shops, tint), gyms/studios, salons, wedding/event vendors. Avoid real estate, mortgage, lending, hiring in copy (Housing/Credit/Employment special ad categories).
 - Qualifier stays: Shorties form "customers served per month" ranges.
+
+## Site details I missed first pass (re-read Dec 11)
+- Meta description: "$0 monthly. Pay $99 per posted video." OG title/tagline: "Your customers. On camera."
+- The 3 buyer types the site names: homeowner after a remodel (home improvement), shopper after a delivery (ecommerce/retail), client after a project (agencies/pro services). Build saved audiences around those 3 lanes.
+- They post to the client's Facebook, Instagram, TikTok, so the buyer already runs social (social-tool interests = signal). Lead form: name, WORK email, company, phone, customers served per month.
+- Site built on Base44. No other pages (privacy empty).
+
+## Saved audiences (Paolo building Dec 11)
+Base for all: US, 25-65+, all genders. Who-layer (OR): Small business owners, Facebook Page admins, job titles Owner/Business Owner/Founder/Co-Founder/CEO/President/General Manager/Marketing Manager/Social Media Manager/Office Manager. Narrow (AND) per lane:
+- A Home improvement: Home improvement, Remodeling, General contractor, Roofing, HVAC, Angi, HomeAdvisor, Thumbtack, Houzz, JobNimbus, AccuLynx, CompanyCam.
+- B Ecommerce: Shopify, Etsy, WooCommerce, Amazon Seller Central, E-commerce, Dropshipping.
+- C Client services/agencies: Digital marketing, Social media marketing, Canva, Hootsuite, Later, Buffer, Meta Business Suite, HubSpot.
+Verify every interest exists in Ads Manager; skip any that don't.

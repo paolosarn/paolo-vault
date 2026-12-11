@@ -7,7 +7,7 @@ Paolo gave this Dec 7 2026. Use it word for word on every work email. Title stay
 
 Best Regards,
 Paolo Sarnataro, he/him
-Social Media Specialist, Cornerstone Marketing Operations Division
+Social Media Assistant Team Lead, Cornerstone Marketing Operations Division
 Studio Las Vegas
 o: 321-255-0900 x 764
 e: paolo.sarnataro@theadleaf.com

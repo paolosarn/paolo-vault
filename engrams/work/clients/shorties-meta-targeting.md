@@ -50,3 +50,5 @@ Verify every interest exists in Ads Manager; skip any that don't.
 - Client renamed "Shorties"; now an agency for ANY company wanting client testimonials. Ad account act=717831251378634 (business TAL V). Jackie's card, $300 total, so $10/day LEADS campaign, Florida only (not whole US). Use the client's own approved creative (Paolo picked 1 of his 3). Paolo built the FB + IG pages Dec 11.
 - Must be live before 5 PM, then recap to Josh: ad is on and running, we're warming up the account, full A/B tests running Monday.
 - Highlander: Oscar was told to PAUSE their ads; Highlander analytics recap stays a DRAFT, not posted. Other Dec 11 recaps approved by Oscar ("good").
+- FINAL saved audience follows the TAL launch guide: ONE box OR logic, Narrow audience OFF, original audience options, FL, 25-65+, Audience Network off, More volume form. Name: "Shorties | FL Business Owners". Campaign "Shorties - Leads - Dec 26 - PS". Full setup copy given to Paolo Dec 11.
+- Flag: shorties.agency/privacy is EMPTY. Meta lead form needs a real privacy policy link; ask Josh/Shannon.

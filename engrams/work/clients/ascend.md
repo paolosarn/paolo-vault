@@ -47,3 +47,10 @@ Visual ad, landing page with form, GoHighLevel CRM. GitHub repo shared (TAL can 
 - [[peptide-recaps]]
 - [[meta-ads/peptide-account-structure]]
 - [[clients/_index]]
+
+## Dec 11 2026 call
+- Oscar led; Paolo didn't want to talk. Paolo posted the recap (separate from the analytics recap, per Jessica).
+- Social: we navigate Meta's strict rules for them; 2 new video creatives with a compliant QR-code landing page (only link = clickable QR) to run a traffic campaign without risking the lead campaign. Collaborate so their GoHighLevel emails line up with our plan. Never mention ad spend.
+- Daniel: 271 active users last 7 days; 2 Direct sales $174.72 (internal/F&F?); SEO ramping, posted for review before Git PR.
+- Emilio: 7 web content pieces weekly for approval (more creative, specific compound names, research angle); weekly lead emails, sent the Tuesday after approval; new email layouts coming.
+- Lumineris high-level recap: +1 lead before billing issue, 76 lifetime. All peptide ads off for billing (Dec 11).

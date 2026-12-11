@@ -56,3 +56,4 @@ Verify every interest exists in Ads Manager; skip any that don't.
 - Lead form: Higher Intent (junk fight), 3 dropdowns + 1 short-answer junk filter "What does your business do?" (not "website": text fields that look personal get shoved into contact info).
 - Client-facing (Basecamp): NEVER say Florida only. Just "focused audience".
 - Shorties recap rule (Paolo, Dec 11): do NOT mention A/B tests or "Monday", location, Florida, or saved audience. Give a glimpse of the sauce (we reach owners and decision makers, form qualifies and filters junk) so the client knows we know what we're doing.
+- Glimpse = ONE light sentence of who (owners + decision makers already investing in growing their business). Listing behaviors/interests/job titles = too much sauce (Paolo, Dec 11).

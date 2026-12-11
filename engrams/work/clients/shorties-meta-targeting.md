@@ -52,3 +52,6 @@ Verify every interest exists in Ads Manager; skip any that don't.
 - Highlander: Oscar was told to PAUSE their ads; Highlander analytics recap stays a DRAFT, not posted. Other Dec 11 recaps approved by Oscar ("good").
 - FINAL saved audience follows the TAL launch guide: ONE box OR logic, Narrow audience OFF, original audience options, FL, 25-65+, Audience Network off, More volume form. Name: "Shorties | FL Business Owners". Campaign "Shorties - Leads - Dec 26 - PS". Full setup copy given to Paolo Dec 11.
 - Flag: shorties.agency/privacy is EMPTY. Meta lead form needs a real privacy policy link; ask Josh/Shannon.
+- Dec 11 round 3: "Small business owners" and "Facebook Page admins" live under Detailed Targeting > Behaviors > Digital activities. Interests that recur in guides: Entrepreneurship, Small business, Startups, Business development, Business software. Local audience size 100K-500K is fine.
+- Lead form: Higher Intent (junk fight), 3 dropdowns + 1 short-answer junk filter "What does your business do?" (not "website": text fields that look personal get shoved into contact info).
+- Client-facing (Basecamp): NEVER say Florida only. Just "focused audience".

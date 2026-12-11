@@ -25,3 +25,10 @@ Audience = roofing company OWNERS (B2B), not homeowners. Qualified = ~15-20 jobs
 - Geo: Texas #1 hail claims 2025 ($1.4B State Farm, 902 major hail events), then MO, IL, WI, OK; Kansas had 51.8% of roofs hit by hail (Verisk). Storm-belt = high-volume replacement roofers = our 15-20 jobs/mo buyer.
 - Seasonality: slow season Nov-Mar Mountain states, Dec-Mar Northeast, Nov-Feb Northwest; TX/FL barely slow. Winter = northern owners have time to take calls; southern owners are still busy and printing jobs.
 - Roofing Insights Facebook group ~8.7K owners-only, no marketing allowed. Roofing & Solar Community 25K+, Roofing Masters Network 10K+. Groups can't be targeted; test "Roofing Insights" as an interest.
+
+## Dec 11 2026 PIVOT (Paolo): target ALL business owners + their affiliates, not just roofing
+- Affiliates = the people around the owner who buy marketing: marketing managers, GMs, office/practice managers, plus agencies/consultants serving SMBs (possible referral partners).
+- Universe: 36.2M US small businesses (SBA Advocacy, 2025), ~6.4M employer firms. CA 4.34M, TX 3.52M, FL 3.49M.
+- Meta: "Small business owners" behavior and "Business page admins" reported still available (single blog, UK sizes). Use as Advantage+ suggestions, not hard limits.
+- Best-fit niches (lots of in-person happy customers, high ticket, trust-driven): home services (roofing, HVAC, plumbing, solar, remodel, pest, pools, landscaping), med spa / dental / chiro, auto (detailing, body shops, tint), gyms/studios, salons, wedding/event vendors. Avoid real estate, mortgage, lending, hiring in copy (Housing/Credit/Employment special ad categories).
+- Qualifier stays: Shorties form "customers served per month" ranges.

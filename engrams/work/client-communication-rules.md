@@ -41,3 +41,8 @@ Don't talk about changes or optimizations; Neil treats them as things the team s
 - [[caption-rules]]
 - [[peptide-recaps]]
 - [[clients/_index]]
+
+## Call recap format (Paolo, Dec 11 2026, said angrily: never forget)
+- ALWAYS end every call recap with Paolo's signature (engrams/work/email-signature.md).
+- Follow Jessica's format: "Hello [names]," / thank-you + what was covered / Your Next Call / Your Action Items / Our Action Items / topic sections with plain headings / warm closing paragraph / signature.
+- NEVER label sections by teammate ("Media Buying (Daniel)", "SEO (Daniel)", "Content & Email (Emilio)"). Fold their updates into topic sections in one voice.

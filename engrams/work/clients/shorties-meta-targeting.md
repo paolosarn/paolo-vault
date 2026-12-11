@@ -55,3 +55,4 @@ Verify every interest exists in Ads Manager; skip any that don't.
 - Dec 11 round 3: "Small business owners" and "Facebook Page admins" live under Detailed Targeting > Behaviors > Digital activities. Interests that recur in guides: Entrepreneurship, Small business, Startups, Business development, Business software. Local audience size 100K-500K is fine.
 - Lead form: Higher Intent (junk fight), 3 dropdowns + 1 short-answer junk filter "What does your business do?" (not "website": text fields that look personal get shoved into contact info).
 - Client-facing (Basecamp): NEVER say Florida only. Just "focused audience".
+- Shorties recap rule (Paolo, Dec 11): do NOT mention A/B tests or "Monday", location, Florida, or saved audience. Give a glimpse of the sauce (we reach owners and decision makers, form qualifies and filters junk) so the client knows we know what we're doing.

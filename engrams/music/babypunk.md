@@ -39,3 +39,4 @@ Keeps a SoundCloud playlist of top 500 artists. Favorite artist right now: "Summ
 - [[music/live-shows]]
 - [[music/goals]]
 - Dec 13 2026 (Paolo): loves YhapoJJ's Triller-style video run: just chilling in grills, singing along to his lyrics, holding a gun, nothing else. Super simple, and that's why it hit. Visual reference for Babypunk videos.
+- Dec 13 2026 (Paolo): Playboi Carti's I AM MUSIC = "the greatest comeback of all time."

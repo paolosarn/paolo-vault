@@ -38,4 +38,4 @@ Keeps a SoundCloud playlist of top 500 artists. Favorite artist right now: "Summ
 - [[music/collaborators]]
 - [[music/live-shows]]
 - [[music/goals]]
-- Dec 13 2026 (Paolo): "[the] Triller style video run was legendary" (part of the ~30M views era).
+- Dec 13 2026 (Paolo): loves YhapoJJ's Triller-style video run: just chilling in grills, singing along to his lyrics, holding a gun, nothing else. Super simple, and that's why it hit. Visual reference for Babypunk videos.

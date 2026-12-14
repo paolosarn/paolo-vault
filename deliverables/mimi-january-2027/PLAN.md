@@ -5,3 +5,4 @@ Verified facts: Lagoon watershed ~2,100 plant + 2,200 animal species incl. ~310 
 Instagram scanned Dec 14 (style guide in engrams/work/content-clients-social-audit-dec-2026.md).
 Dec 14: Grok renders all on-image text; Mimi photo goes on Jan 1 static + video end.
 Dec 14: Mimi's photo also on Jan 26 Why We Love It Here (cutout right, list left).
+Dec 14: Mimi video = ONE 15s continuous Grok prompt (no 3 shots). Riverfront dawn to launch tower to sky. Mimi photo as end overlay in edit.

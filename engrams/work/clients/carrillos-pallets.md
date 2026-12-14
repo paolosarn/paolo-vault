@@ -2,7 +2,7 @@
 title: Carrillos Pallets
 bubble: work
 tags: [client, b2b, pallets, kent-wa, content]
-sources: [Paolo upload Dec 11 2026 (14 statics + captions), carrillopallets.com home + about (fetched Dec 11 2026)]
+sources: [Paolo upload Dec 11 2026 (14 existing statics + captions, brand reference only), carrillopallets.com home + about (fetched Dec 11 2026)]
 updated: 2026-12-11
 ---
 # Carrillos Pallets

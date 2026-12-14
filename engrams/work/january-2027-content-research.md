@@ -32,4 +32,4 @@ Angles: Own Your Own Home Day Jan 21 (best hook); Intel reality check; renovatio
 Compliment Day Jan 24 (best), Get to Know Your Customers Day Jan 21, Handwriting Day Jan 23, Data Privacy Day Jan 28 (release forms), Quitter's Day Jan 8, post-CES "AI fakes everything, real customer faces don't."
 
 ## Lumineris
-Paolo has ready-made posts + captions from a chat that exploded; NOT in vault yet. Waiting on Paolo to paste.
+Paolo has ready-made Lumineris posts + captions that never posted because the CampaignLeaf Meta account blew up (NOT a chat). Not in vault; likely in Agorapulse/Basecamp. Waiting on Paolo to paste.

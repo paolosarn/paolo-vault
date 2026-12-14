@@ -32,3 +32,4 @@ updated: 2026-12-11
 - CAPTIONS: 1-3 short lines, one emoji line (🛠 📦 ♻️ 💬 📞), DM/message CTA, 3-5 hashtags incl. #CarrillosPallets (e.g. #PalletRepairs #WAWarehouses #RecycledPallets).
 - Earlier "blue/navy" notes came from the website/uploads; the FB feed is mauve + tan. Match the FB feed.
 - Dec 14 2026 Paolo: hates that their old FB posts all look the same (blob template). January = NO template. Each post a different real-looking iPhone photo where the text lives IN the scene (stencil paint on wood, marker on cardboard, whiteboard, chalk on dock door). Mauve/tan only as paint/tape accents. Must not look AI.
+- Logo (Dec 14): triangle of mauve wood planks + gold ring, CARRILLOS PALLETS serif, greige bg. Saved deliverables/carrillos-january-2027/carrillos-logo.webp. Every Grok post: upload logo, small badge bottom-right on rounded greige (#C9BFB5) card.

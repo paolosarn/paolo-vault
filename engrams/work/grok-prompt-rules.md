@@ -5,3 +5,4 @@
 - Grok Imagine aspect options (Dec 14 2026): Auto, 2:3, 3:2, 4:3, 1:1, 9:16, 16:9, 21:9, 5:2. NO 4:5. Instagram statics = 2:3, keep text away from top/bottom edges (IG feed crops to 4:5).
 - Paolo (Dec 14 2026): videos are ONE 15-second continuous prompt, never multi-shot.
 - Paolo (Dec 14 2026): Grok videos also get the on-screen text IN the prompt (he adds nothing in edit). Client photo in video = Step 1 Grok image of client in the scene, Step 2 animate that image.
+- Dec 14 2026: Grok MERGED the KW logo into 'DiscoverWhyAaron.com' when both sat on the same card. Rule: logo goes ALONE in the top-left corner of the whole image on its own pill, far from any text; say 'nothing else inside or touching its pill, never merge the logo with text'.

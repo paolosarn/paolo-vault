@@ -45,3 +45,4 @@ Old (campaignleaf, "exploded") lifetime: Middleman 49 leads $359.54; Lumineris 8
 New Dec campaigns: all "Payment error" (PexRit Off). PinWRX 3 leads @ $2.44, Lumineris 1 @ $36.90, rest 0. Daily: PinWRX 124, Lumineris 108, PexRit 98, Highlander 63, Middleman 50, Agape 35, Pure Aminos 27, ProBio 16.13, Vitas 9, Pretty Pep ad-set budget.
 Combined (no Kinotype): 777 leads, $3,379.38 spent, $4.35 CPL. With Kinotype: 816 leads, $3,587.15.
 - RULE (Paolo, Dec 14): the visualizer's tracked lead counts are the truth (Ascend 170, etc.). NEVER replace them with Meta's Results column. Use Meta only for spend. With tracked leads: 778 leads, $3,379.38, $4.34 CPL.
+- Dec 14: Ascend - Dec Leads - PS exists, Payment error, $72/day, $16.54 spent. Ascend lifetime $769.85. New totals: 778 leads, $3,395.92, $4.36 CPL.

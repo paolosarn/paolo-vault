@@ -60,3 +60,9 @@ CRM connections are nice-to-have. Show clients how to route lead emails into the
 - Shannon's framing: outside the original testing phase, spend is the agreed ad budget split into a daily budget for the month.
 - Placement: inside Campaign Update, right after the lead count.
 - Also: Shorties needs content too (Oscar, Dec 14). Arthricare: old client, new services, Ebony on content, Paolo on the ad (their AI video + text, VO, PBS).
+
+## Dec 14 2026 correction + updates
+- CORRECTION: the client Oscar said to pause and keep as DRAFT on Dec 11 was PURE AMINOS (Basecamp bucket 49162336), not Highlander. Paolo's label came after each link; Oscar quoted the pure aminos link. Highlander (bucket 49195771) is active.
+- Highlander new compliant landing page: https://highlanderlabs.shop/welcome/
+- Middleman compliant landing page: https://middlemanresearch.com/al?code=WELCOME
+- PexRit: STOP WORK (Daniel Combs notice Dec 1, per Shannon). No more recaps or ads.

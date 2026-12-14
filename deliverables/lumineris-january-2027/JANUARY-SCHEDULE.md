@@ -24,3 +24,6 @@ Flags: 07 and 11 both say "unreliableproduct" (missing space). 08 uses a black d
 | Thu Jan 28 | Looking for a report (09) | Can't find a specific report? Our team will track it down fast. 📩 |
 | Fri Jan 29 | Spot what's wrong v1 (07) OPTIONAL dupe | Not every result tells the truth. Download the CoA checklist and check for yourself. |
 Date hooks: Jan 8 Quitter's Day (walk away), Jan 11 Clean Off Your Desk Day, Jan 21 Get to Know Your Customers Day, Jan 28 Data Privacy Day.
+
+## FINAL (Dec 14): Agorapulse schedule Dec 15 2026 to Jan 29 2027, 11:00 AM ET, captions unchanged
+Dec 15 Meet | Dec 18 Reel1 | Dec 21 Uncompromising clarity | Dec 23 Reel2 | Dec 28 Evidence Over Hype | Dec 30 Supporting data | Jan 4 Reel3 | Jan 8 Walk away | Jan 11 Documentation | Jan 13 Reel4 | Jan 15 Spot what's wrong (sans) | Jan 19 Sealed | Jan 21 Get to know the document | Jan 25 Reel5 | Jan 27 Looking for a report | Jan 29 Spot what's wrong (serif) or the missing 17th file.

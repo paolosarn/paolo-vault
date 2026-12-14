@@ -53,3 +53,10 @@ CRM connections are nice-to-have. Show clients how to route lead emails into the
 - Middleman: per Shannon (Dec 9), honesty for Google Ads: "ad is up but having a backend issue accepting a new card, working with Google." Isabella's internal notes (Reddit pivot, 30v30 purchase data, Dan contacting support) stay in-house.
 - Titles: "Weekly Analytics Recap | [Client]". Ascend DOES get a weekly analytic recap too, even on a call-recap day. Lumineris does NOT: Jessica handles Lumineris (Paolo, Dec 11).
 - Dec 11 UPDATE (Paolo): the cover line for ALL peptide clients is now "Meta has become increasingly restrictive with advertising in the peptide industry, and your lead ads are currently undergoing a review." (replaces the learning-phase line). Voice: clients PAY us to navigate Meta's restrictions for them and then get them results. Speak like we own that: we handle it, they don't have to, and results are the goal.
+
+## Dec 14 2026: ad spend now goes in recaps (Oscar + Shannon)
+- PinWRX (Jim) asked 3 times for spend; Shannon promised it in the weekly recap "moving forward."
+- Rule: give a rounded number, never exact. Oscar: $382 -> "about $400." Only clients who ask (check Basecamp).
+- Shannon's framing: outside the original testing phase, spend is the agreed ad budget split into a daily budget for the month.
+- Placement: inside Campaign Update, right after the lead count.
+- Also: Shorties needs content too (Oscar, Dec 14). Arthricare: old client, new services, Ebony on content, Paolo on the ad (their AI video + text, VO, PBS).

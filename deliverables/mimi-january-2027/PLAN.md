@@ -3,3 +3,4 @@ Statics: Jan 1 New Year | Jan 5 Bird Day lagoon fact | Jan 8 Did You Know: Melbo
 Video Jan 28: NASA Day of Remembrance, 22s, 4 Grok shots.
 Verified facts: Lagoon watershed ~2,100 plant + 2,200 animal species incl. ~310 bird species (IRL program / FAU). Do NOT say "most biodiverse in North America" (disputed, Turner 2021). Melbourne name: long straw drawn vs Fountainhead / Villa Ridge; Hector first postmaster 1880 (Wikipedia, rootsweb). Apollo 1 Jan 27 1967, Challenger Jan 28 1986, Columbia Feb 1 2003.
 Instagram scanned Dec 14 (style guide in engrams/work/content-clients-social-audit-dec-2026.md).
+Dec 14: Grok renders all on-image text; Mimi photo goes on Jan 1 static + video end.

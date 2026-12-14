@@ -24,3 +24,10 @@ updated: 2026-12-11
 ## Content angles
 - FREE disposal is their strongest hook and barely used in posts. Repair vs replace, overflow after peak, Q1 planning, trailer swaps, custom crates, family-owned.
 - Existing captions read generic/corporate; videos should be more human (Paolo rule: aggressively human).
+
+## REAL Facebook page + style (scanned Dec 14 2026)
+- Correct page: facebook.com/profile.php?id=61575283294524 ("Carrillos-Pallets"). The 61594138900277 page I scanned earlier was the wrong one.
+- Posted Jul 18 to Aug 6 2025 (~3/week, Mon/Wed/Fri), then went quiet. 0-2 likes.
+- STATIC STYLE: mauve/plum brown (#6B5052) + warm tan/khaki (#C8B89A) + white, black banner bars. Big organic blob/swoosh shapes framing REAL pallet photos (wood stacks, warehouse, repair crew). Headlines: tall condensed bold caps (Bebas-style) and heavy geometric sans in mauve/white/tan; tan or black pill labels for subheads; small white bullet lists. Formats: polls ("What type of pallets do you usually order?" + 4 options), tips ("Stack correctly", "3 signs your pallets need repair"), before/after, services list ("We do it all: buy, repair, recycle, build"), why recycled, customer quote. No bronze logo on most posts.
+- CAPTIONS: 1-3 short lines, one emoji line (🛠 📦 ♻️ 💬 📞), DM/message CTA, 3-5 hashtags incl. #CarrillosPallets (e.g. #PalletRepairs #WAWarehouses #RecycledPallets).
+- Earlier "blue/navy" notes came from the website/uploads; the FB feed is mauve + tan. Match the FB feed.

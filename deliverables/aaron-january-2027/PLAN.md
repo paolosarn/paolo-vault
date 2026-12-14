@@ -5,3 +5,4 @@ Research Dec 14: CFP semis Jan 14-15, title Jan 25 2027 Allegiant (Vegas); Ohio 
 FINAL Dec 14: Mon Jan 4 6,851 | Thu Jan 7 Expo (Jan 8-10 CONFIRMED homeshowcenter.com, Kasich Hall, L&L) + Zonda CvV 2025 garage door 268%, steel entry 216%, stone veneer 208% | Mon Jan 11 $332,250 | Thu Jan 14 95.8% | Mon Jan 18 MLK | Thu Jan 21 Own Your Own Home Day | Tue Jan 26 Spouses Day | Thu Jan 28 Licking $312K.
 Dec 14: KW Greater Columbus transparent logo saved; upload with every prompt, on white rounded pill top-left of card.
 Dec 14: Aaron = 2.5 posts/wk -> 11 posts: Fri 1 New Year | Mon 4 inventory | Thu 7 expo | Mon 11 median | Wed 13 35 days | Fri 15 95.8% | Mon 18 MLK | Thu 21 OYOH | Mon 25 2.8 mo | Tue 26 Spouses | Thu 28 Licking.
+Dec 14 recheck: Columbus REALTORS Nov 2026 report NOT out yet; Oct 2026 = newest official (Axios Nov 19 + others agree). Swap numbers when Nov report drops (~mid/late Dec). Ignore lead-gen site's 'Nov' numbers (Columbus city only, conflicting).

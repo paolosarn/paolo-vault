@@ -4,3 +4,4 @@
 - Client photo (e.g., Mimi): upload it and say "keep her face, hair, and outfit exactly as in the uploaded photo, do not alter her features."
 - Grok Imagine aspect options (Dec 14 2026): Auto, 2:3, 3:2, 4:3, 1:1, 9:16, 16:9, 21:9, 5:2. NO 4:5. Instagram statics = 2:3, keep text away from top/bottom edges (IG feed crops to 4:5).
 - Paolo (Dec 14 2026): videos are ONE 15-second continuous prompt, never multi-shot.
+- Paolo (Dec 14 2026): Grok videos also get the on-screen text IN the prompt (he adds nothing in edit). Client photo in video = Step 1 Grok image of client in the scene, Step 2 animate that image.

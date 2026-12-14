@@ -39,3 +39,8 @@ Working card now. Live: Ascend, Lumineris, Middleman. Everyone else stays yellow
 ## Dec 11 (Paolo)
 - ALL peptide ads OFF due to billing issues.
 - While live: Lumineris +1 lead (76), PinWRX +3 (101).
+
+## Dec 14 (Paolo screenshots): combined spend, old campaignleaf + new accounts
+Old (campaignleaf, "exploded") lifetime: Middleman 49 leads $359.54; Lumineris 80 $455.87; Kinotype 39 $207.77; PexRit 81 $398.68; Ascend 155 $753.31; Vitas 33 $148.75; Pretty Peptique 42 $160.50; PinWRX 98 $374.76; Highlander 134 $456.16; Pure Aminos 101 $227.59. (Ascend, Middleman, Pretty Peptique still show "Active" there.)
+New Dec campaigns: all "Payment error" (PexRit Off). PinWRX 3 leads @ $2.44, Lumineris 1 @ $36.90, rest 0. Daily: PinWRX 124, Lumineris 108, PexRit 98, Highlander 63, Middleman 50, Agape 35, Pure Aminos 27, ProBio 16.13, Vitas 9, Pretty Pep ad-set budget.
+Combined (no Kinotype): 777 leads, $3,379.38 spent, $4.35 CPL. With Kinotype: 816 leads, $3,587.15.

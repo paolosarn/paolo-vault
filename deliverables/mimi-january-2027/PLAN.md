@@ -6,3 +6,4 @@ Instagram scanned Dec 14 (style guide in engrams/work/content-clients-social-aud
 Dec 14: Grok renders all on-image text; Mimi photo goes on Jan 1 static + video end.
 Dec 14: Mimi's photo also on Jan 26 Why We Love It Here (cutout right, list left).
 Dec 14: Mimi video = ONE 15s continuous Grok prompt (no 3 shots). Riverfront dawn to launch tower to sky. Mimi photo as end overlay in edit.
+Dec 14 v3 video: text only 'January 28. A Day of Remembrance.' + signature (Grok misspells Apollo). Ending = 17 stars brighten in dawn sky (no ghost rockets: reads like the Challenger plume).

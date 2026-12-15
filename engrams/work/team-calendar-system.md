@@ -110,3 +110,13 @@ Fake blocks (Social Media Research, inbox-for-leads, revisions in analytics week
 - [[team-people]]
 - [[daily-operating-rhythm]]
 - [[peptide-recaps]]
+
+## Week 4 build, Dec 21 to 25 2026 (holiday week)
+- Off: Paolo and Oscar Thu Dec 24 + Fri Dec 25. Maria and Khristopher WFH Thu Dec 24, off Fri Dec 25 (Shannon's email, per Oscar).
+- Friday items move to the last working day (Paolo Wed, specialists Thu). OOO all-day events go in the .ics.
+- Engagement scaled to 4 days for Maria (NVHS 6, JBC 5, Pretty 5, VIA 5, FabC 3, Planter 2, FW 2 = 28, packed, 0 open). Khris full 17. Paolo TAL LV 4 + Aaron 2.
+- Dan Brown is not a client: his recurring engagement blocks on Paolo's calendar get RENAMED (Tue/Wed to Aaron Graves, Thu to TAL Las Vegas), not deleted.
+- Paolo's peptide analytics (Ascend, Lumineris, Middleman, Highlander, Vitas, PinWRX) went Tue/Wed. Pure Aminos paused by Oscar, PexRit stop work.
+- Shorties got "Optimizing New Clients | Shorties Agency" (60, brand-new pages).
+- Flags raised: Agape call Tue 12:30 ET overlaps Maria's NVHS call; Ascend recurring call lands on Christmas; Client Strategy Meeting on Christmas Eve.
+- Files: deliverables/cal-week4-*.png, deliverables/*_Dec21-25_2026.ics, tools in deliverables/calendar-tools-week4/.

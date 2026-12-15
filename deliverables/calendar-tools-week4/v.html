@@ -1,0 +1,24 @@
+<html><head><style>
+body{margin:0;background:#0f1115;font-family:Inter,system-ui,sans-serif;color:#eee;padding:18px;width:1500px}
+h1{margin:0 0 4px;font-size:28px}.sum{color:#aaa;margin-bottom:10px;font-size:16px}
+.g{display:grid;grid-template-columns:50px repeat(5,1fr);gap:6px}.col{position:relative;background:#171a21;border-radius:8px}
+.hd{text-align:center;font-weight:800;padding:6px;font-size:17px}
+.b{position:absolute;border-radius:5px;padding:1px 5px;font-size:11.5px;line-height:1.12;overflow:hidden;color:#111;font-weight:600;box-sizing:border-box}
+.x{background:#c9d1db}.xm{background:#b79cff}.r{background:#8fe0a4}.a{background:#ffc35c}.a2{background:#ff9f43}.e{background:#6fb7ff}.l{background:#ff6b6b}.pa{background:#f7d774}.c{background:#9ad0ff;border:2px solid #1f6feb}.ren{background:#6fb7ff;border:2px dashed #111}.atl{background:#ff8fc8}.rc{background:#ff9f43}.off{background:#2a1d22;color:#ff8a8a;border:2px solid #ff6b6b;display:flex;align-items:center;justify-content:center;font-size:20px;font-weight:800;text-align:center}
+.o{background:transparent;border:2px dashed #ff9b3d;color:#ff9b3d}.t{position:absolute;font-size:12px;color:#777;right:4px}
+.leg span{display:inline-block;padding:2px 8px;border-radius:5px;margin-right:6px;color:#111;font-weight:700;font-size:13px}
+</style></head><body><div id=root></div><script src=data.js></script><script>
+const PX=2.0,toM=t=>{let[h,m]=t.split(':').map(Number);return h*60+m},fmt=x=>((Math.floor(x/60)+11)%12+1)+':'+String(x%60).padStart(2,'0');
+const p=R[location.hash.slice(1)],S=p.S,E=p.E,days=['Mon','Tue','Wed','Thu','Fri'];let open=0;
+const OFFN={Thu:'OFF<br>Christmas Eve',Fri:'OFF<br>Christmas Day'};const cols=days.map(d=>{if(!p.days.includes(d))return `<div><div class=hd>${d}</div><div class=col style="height:${(E-S)*PX}px"><div class="b off" style="top:2px;bottom:2px;left:3px;right:3px">${(p.name=='Paolo'?'OFF':(d=='Fri'?'OFF':'WFH'))}<br>${d=='Thu'?'Christmas Eve':'Christmas Day'}</div></div></div>`;let bs=p.blocks.filter(b=>b[0]==d).map(b=>({a:toM(b[1]),b:toM(b[2]),n:b[3],k:b[4]})).sort((x,y)=>x.a-y.a||y.b-x.b);
+ let lanes=[];bs.forEach(b=>{let i=lanes.findIndex(e=>e<=b.a);if(i<0){i=lanes.length;lanes.push(0)}lanes[i]=b.b;b.l=i});
+ bs.forEach(b=>{b.n2=Math.max(...bs.filter(o=>o.a<b.b&&o.b>b.a).map(o=>o.l))+1});
+ let out='',t=S;for(let x=S;x<E;x+=15){if(!bs.some(b=>b.a<x+15&&b.b>x)){out+=`<div class="b o" style="top:${(x-S)*PX}px;height:${15*PX-1}px;left:3px;right:3px">OPEN</div>`;open+=15}}
+ bs.forEach(b=>{const w=100/b.n2;out+=`<div class="b ${b.k}" style="top:${(b.a-S)*PX+1}px;height:${(b.b-b.a)*PX-2}px;left:calc(${b.l*w}% + 2px);width:calc(${w}% - 4px)">${fmt(b.a)} ${b.n}</div>`});
+ return `<div><div class=hd>${d}</div><div class=col style="height:${(E-S)*PX}px">${out}</div></div>`}).join('');
+let times='';for(let t=S;t<E;t+=60)times+=`<div class=t style="top:${(t-S)*PX+34}px">${fmt(t)}</div>`;
+
+document.getElementById('root').innerHTML=`<h1>${p.name} · Dec 21 to 25 · Week 4: Engagement & Maintenance</h1><div class=sum>${p.zone} · ${fmt(S)} to ${fmt(E)} · ${p.days.join('/')} working · ${p.eng} Engagement blocks · ${p.blocks.filter(b=>b[4]=='pa').length} Peptide Analytics · ${(open/60).toFixed(2)} hrs OPEN${p.un.length?` · <b style=color:#ff6b6b>${p.un.length} engagement blocks DON'T FIT</b>`:''}${p.miss.length?` · <b style=color:#ff6b6b>Didn't fit: ${p.miss.join(', ')}</b>`:''}</div>
+<div class=leg style="margin-bottom:10px"><span class=x>Already on calendar</span><span class=xm>Meetings/calls</span><span class=c>New pre call</span><span class=pa>Peptide Analytics</span><span class=a>New client setup</span><span class=rc>Recaps</span><span class=atl>ATL</span><span class=ren>Renamed (was Dan Brown)</span><span class=e>Engagement</span><span class=r>Routine</span><span class=l>Lunch</span><span class=o style="color:#ff9b3d">OPEN</span></div>
+<div class=g><div style="position:relative">${times}</div>${cols}</div>`;
+</script></body></html>

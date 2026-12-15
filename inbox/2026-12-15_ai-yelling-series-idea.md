@@ -1,0 +1,2 @@
+# Dec 15 2026 idea (Paolo): content series yelling at his AI code to make BOHEMIA better.
+Format pitched by Claude: ~22s, screen-record iPhone voice note to Claude + before/after of the game. Hook = the yell. Payoff = the fix working (or failing hilariously). Recurring title idea: "Day X of yelling at AI until my game is good." Fits Phase 2 (Jan 2027). Paolo solo/devlog content, no Kyra, not Vegas-themed.

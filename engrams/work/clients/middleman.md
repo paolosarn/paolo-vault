@@ -38,3 +38,4 @@ updated: 2026-12-05
 - Telescope/moon club beat the space elevator (Paolo said the first test was shit). 6-sec version: deliverables/middleman-ads/2026-12-15_moon-club-6sec.md
 - v2 6-sec fix (small mascot, hat in hand, real lunar lab, telescope zoom not fly-through): deliverables/middleman-ads/2026-12-15_moon-club-6sec-v2.md
 - 10-sec version (telescope, asteroids, sideways rocket crash near lab, zoom into all-white lab for the second half): deliverables/middleman-ads/2026-12-15_moon-lab-10sec.md
+- Mascot suit WARNING: dark suit + chest strap + belt + tall boots rendered like an SS officer. Always: chunky puffy WHITE retro spacesuit, red scarf, white moon boots, no straps/belts/buckles/insignia. 10-sec v2 (full first-person telescope POV, white-out into lab): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v2.md

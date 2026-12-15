@@ -45,3 +45,4 @@ updated: 2026-12-05
 - v5 (ends inside an ACTIVE white lab, scientists working, 5+ sec): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v5.md
 - v6 (opens on EARTH backyard, zoom up to the moon, ends in active lab): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v6.md
 - Hat must be called out hard or Grok drops it: big TAN cowboy hat raised high in his RIGHT hand, visible every frame, rodeo wave (v6.1).
+- LOCKED MASCOT LOOK (Paolo said perfect, Dec 15): moon-lab-start-frame.png. White puffy NASA-style suit, round clear fishbowl helmet, red scarf, big tan cowboy hat raised in right hand, riding a black and silver retro rocket. 6-sec continuation into the busy lab: deliverables/middleman-ads/2026-12-15_moon-lab-6sec-continue.md

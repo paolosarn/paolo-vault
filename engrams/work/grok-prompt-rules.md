@@ -19,3 +19,4 @@
 - Never write "the telescope view shows the moon" with any moon in the sky: Grok draws TWO moons. Describe the lunar SURFACE already zoomed in, Earth in the sky, and say "only one moon, never two" (Dec 15 2026).
 - If the ending must be inside a place, say "the video ENDS INSIDE" and give it 5+ seconds with named people doing named actions, or Grok stops at the window (Dec 15 2026).
 - Telescope openings: name the PLANET and ground ("on EARTH, grassy backyard, trees, house lights, telescope pointed UP at the moon in the night sky") or Grok puts the telescope on the moon itself (Dec 15 2026).
+- Chain technique (Paolo, Dec 15 2026): when a gen is perfect up to a point, screenshot that frame and write a short image-to-video "continue this exact shot" prompt from it. Restate the locked character details so they don't drift.

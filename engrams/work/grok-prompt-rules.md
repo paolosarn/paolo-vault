@@ -23,3 +23,6 @@
 - Paolo wants the money shot to get the most seconds. Cut any filler beat (landings, hops) before cutting the payoff (Dec 15 2026).
 - Microscope entries: camera takes a seated person's spot, head-on, tilts down into the two eyepieces first-person, blur then focus. Never a sideways angle (Dec 15 2026).
 - Grok runs long when the path has travel (aisles, glides). Put the target right next to the entry point and keep the prompt short (Dec 15 2026).
+
+## QUALITY BAR (Dec 15 2026)
+Minimum quality for ALL content and ads = engrams/work/templates/grok-video-gold-standard.md (Middleman 2027 Ad 4). Before giving Paolo any Grok prompt, check it against that checklist: real grounded opening, one forward direction, real-world objects, centered/symmetrical key shots, clean color story, small readable character, payoff gets the most seconds, clean end frame. Give hook options first.

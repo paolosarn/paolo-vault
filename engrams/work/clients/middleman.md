@@ -49,3 +49,4 @@ updated: 2026-12-05
 - Continuation v2: no landing, lab in 1 sec, 4+ sec inside the busy lab: deliverables/middleman-ads/2026-12-15_moon-lab-6sec-continue-v2.md
 - 10-sec continuation ending in microscope dive, molecule macro, pure white frame: deliverables/middleman-ads/2026-12-15_moon-lab-10sec-continue.md
 - Continuation v3: microscope right inside the window, eyepieces by sec 3: deliverables/middleman-ads/2026-12-15_moon-lab-10sec-continue-v3.md
+- GOLD STANDARD finished ad: deliverables/middleman-ads/middleman_2027_ad_4.mp4. Breakdown + quality checklist: engrams/work/templates/grok-video-gold-standard.md. Flags: 'discount code' line and 'Independently tested. Every batch.' need Oscar/Ross sign-off.

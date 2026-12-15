@@ -6,3 +6,8 @@
 - Paolo (Dec 14 2026): videos are ONE 15-second continuous prompt, never multi-shot.
 - Paolo (Dec 14 2026): Grok videos also get the on-screen text IN the prompt (he adds nothing in edit). Client photo in video = Step 1 Grok image of client in the scene, Step 2 animate that image.
 - Dec 14 2026: Grok MERGED the KW logo into 'DiscoverWhyAaron.com' when both sat on the same card. Rule: logo goes ALONE in the top-left corner of the whole image on its own pill, far from any text; say 'nothing else inside or touching its pill, never merge the logo with text'.
+
+## ADS vs content (Paolo, Dec 15 2026)
+- Peptide ads and ANY ads: text goes on in Canva. Grok ad prompts get NO text, end on a clean empty frame for Canva.
+- Content posts (statics/reels for content clients) still get text rendered by Grok.
+- ALWAYS give hook options before any Grok prompt, then build the picks. Never hand over a single prompt with no hook choices.

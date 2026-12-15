@@ -43,3 +43,4 @@ updated: 2026-12-05
 - v3 (one locked target, lab visible from 2 sec, lab interior last 4 sec): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v3.md
 - v4 (two-moons fix + 2-step image then video option): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v4.md
 - v5 (ends inside an ACTIVE white lab, scientists working, 5+ sec): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v5.md
+- v6 (opens on EARTH backyard, zoom up to the moon, ends in active lab): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v6.md

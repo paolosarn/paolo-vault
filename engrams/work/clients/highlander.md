@@ -19,3 +19,4 @@ updated: 2026-12-05
 ## Related
 - [[peptide-recaps]]
 - [[meta-ads/cinematic-commercial-rubric]]
+- Dec 15 2026 (Oscar): for Highlander we CAN say the ads got rejected and are back up in learning phase. Next: client adds the QR code to the new landing page (highlanderlabs.shop/welcome).

@@ -65,3 +65,4 @@ Verify every interest exists in Ads Manager; skip any that don't.
 - BrightLocal 2026: 97% of consumers read local reviews; 47% of small businesses have under 20 reviews; 37% of US consumers use Instagram and 29% TikTok to find local reviews (exactly where Shorties posts).
 - Build engagement custom audiences on day 1 (IG + FB engagers, video viewers 50%) so retargeting fills while warming. Lookalike at ~100 leads.
 - Warm-up: keep 1 ad set, simple structure; ramp slowly.
+- Dec 15 2026: FIRST Shorties lead came in Dec 14 (owner, retail, 100-250 customers/mo). Live form name is 'Shorties - Business Owners V1' (form id 5159202937694599). Paolo building the lead-alert zap email.

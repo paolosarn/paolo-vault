@@ -42,3 +42,4 @@ updated: 2026-12-05
 - Mascot never falls or tumbles: he leaps off and sticks a pro landing while the empty rocket crashes (v2.1).
 - v3 (one locked target, lab visible from 2 sec, lab interior last 4 sec): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v3.md
 - v4 (two-moons fix + 2-step image then video option): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v4.md
+- v5 (ends inside an ACTIVE white lab, scientists working, 5+ sec): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v5.md

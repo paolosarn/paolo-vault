@@ -14,3 +14,4 @@
 - Combo videos (Grok clip + existing second half): only about 5 to 7 sec survives the transition, so pack ALL action into seconds 0 to 7 (first 2 kick ass), then seconds 7 to 15 a slow calm hold to cut from (Paolo, Dec 15 2026).
 - Paolo now writes 6-SECOND Grok video prompts for combo ads (Dec 15 2026). Every second is action, first 2 kick ass, no hold at the end.
 - Brand mascot = upload the logo as the character reference AND describe the character in detail. Middleman's mascot: deliverables/middleman-ads/middleman-mascot-logo.jpg.
+- Characters/mascots: keep them SMALL in frame, start tiny and grow, never a giant close-up (looks fake). Props stay in hand if they'd clip gear (no cowboy hat over a space helmet). Buildings = real labs/real stations, not sci-fi bunkers (Paolo, Dec 15 2026).

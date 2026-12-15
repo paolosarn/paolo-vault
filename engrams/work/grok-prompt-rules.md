@@ -21,3 +21,4 @@
 - Telescope openings: name the PLANET and ground ("on EARTH, grassy backyard, trees, house lights, telescope pointed UP at the moon in the night sky") or Grok puts the telescope on the moon itself (Dec 15 2026).
 - Chain technique (Paolo, Dec 15 2026): when a gen is perfect up to a point, screenshot that frame and write a short image-to-video "continue this exact shot" prompt from it. Restate the locked character details so they don't drift.
 - Paolo wants the money shot to get the most seconds. Cut any filler beat (landings, hops) before cutting the payoff (Dec 15 2026).
+- Microscope entries: camera takes a seated person's spot, head-on, tilts down into the two eyepieces first-person, blur then focus. Never a sideways angle (Dec 15 2026).

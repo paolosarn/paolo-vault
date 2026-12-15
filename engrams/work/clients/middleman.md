@@ -33,3 +33,4 @@ updated: 2026-12-05
 - No saved Grok prompts for Middleman existed in any export. Built the "Cosmic Dive" ad (nebula to microscope slide): deliverables/middleman-ads/2026-12-15_cosmic-dive-ad.md
 - middlemanresearch.com blocks automated fetches (Cloudflare 403), so pull proof claims from Ross, not the site.
 - Paolo: their landing page looks like a members-only club. Built 6 hooks + 2 full no-text ad options (Rooftop Landing, Black Card Vault): deliverables/middleman-ads/2026-12-15_members-club-ads.md
+- v2 (combo with existing second half, action in first 7 sec): Space Elevator + Telescope to Moon Club: deliverables/middleman-ads/2026-12-15_members-club-v2.md

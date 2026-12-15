@@ -11,3 +11,4 @@
 - Peptide ads and ANY ads: text goes on in Canva. Grok ad prompts get NO text, end on a clean empty frame for Canva.
 - Content posts (statics/reels for content clients) still get text rendered by Grok.
 - ALWAYS give hook options before any Grok prompt, then build the picks. Never hand over a single prompt with no hook choices.
+- Combo videos (Grok clip + existing second half): only about 5 to 7 sec survives the transition, so pack ALL action into seconds 0 to 7 (first 2 kick ass), then seconds 7 to 15 a slow calm hold to cut from (Paolo, Dec 15 2026).

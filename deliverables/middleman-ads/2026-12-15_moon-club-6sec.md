@@ -1,0 +1,12 @@
+# Middleman: Moon Club 6-second (Dec 15 2026)
+Paolo: telescope/moon club was the better one. The guy MUST look like the Middleman mascot logo (middleman-mascot-logo.jpg). Paolo makes 6-second prompts now. Upload the logo in Grok as the character reference.
+Mascot: retro 1950s cartoon astronaut, round clear fishbowl helmet, side-parted hair, big grin, wide eyes, neck scarf, diagonal chest strap, wide belt with square buckle, tall boots, tips a cowboy hat, rides a rocket. In the logo the rocket is a BOTTLE: swapped to a retro silver rocket because of the no-vials/bottles Phase 1 rule.
+
+## Prompt
+A 6-second, vertical 9:16, ultra-premium AAA cinematic commercial for an exclusive members-only scientific research brand. Photorealistic, 4K, shot like a James Cameron space epic on a real cinema camera. The astronaut is the exact character from the uploaded image brought to life: a cheerful retro 1950s astronaut with a round clear fishbowl helmet, side-parted hair, big friendly grin, wide eyes, a scarf around his neck, a diagonal strap across his chest, a wide belt with a square buckle and tall boots, holding a cowboy hat. One continuous shot, no cuts, no fades. 0 to 2 seconds: extreme close-up of a brass telescope eyepiece on a dark rooftop at night, the camera rockets straight through it into space and the astronaut screams past the lens riding a sleek retro silver rocket with a roaring flame, grinning and tipping his cowboy hat at the camera. 2 to 4 seconds: the camera chases him as he dives low over the grey lunar surface toward a sleek black building hidden inside a crater with one glowing gold door, the rocket skids to a stop in a burst of moon dust and he hops off. 4 to 6 seconds: the gold door slides open, rich violet light floods across the moon dust, he flips his cowboy hat onto his head, grins back at the camera and steps inside, Earth hanging in the black sky above. No text, no letters, no logos anywhere. No vials, no bottles. Sound effects only: a sharp lens click, a roaring rocket whoosh, a skid and thud in moon dust, a heavy door slide. No music, no voices.
+
+- Primary: Some doors only open for researchers. Middleman Research is built for labs that ask questions first. 🔬
+- Headline: Built for Researchers
+- Description: For research use only. Not for human consumption.
+- CTA: Learn More
+- Link: middlemanresearch.com/al?code=WELCOME with Ross's UTMs, same link on the lead form thank-you screen (2-in-1).

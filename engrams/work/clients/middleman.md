@@ -34,3 +34,5 @@ updated: 2026-12-05
 - middlemanresearch.com blocks automated fetches (Cloudflare 403), so pull proof claims from Ross, not the site.
 - Paolo: their landing page looks like a members-only club. Built 6 hooks + 2 full no-text ad options (Rooftop Landing, Black Card Vault): deliverables/middleman-ads/2026-12-15_members-club-ads.md
 - v2 (combo with existing second half, action in first 7 sec): Space Elevator + Telescope to Moon Club: deliverables/middleman-ads/2026-12-15_members-club-v2.md
+- MASCOT: retro 1950s cartoon astronaut (fishbowl helmet, scarf, chest strap, square buckle belt, boots, tips a cowboy hat, rides a rocket that is a bottle in the logo). Any ad character must look like him: deliverables/middleman-ads/middleman-mascot-logo.jpg
+- Telescope/moon club beat the space elevator (Paolo said the first test was shit). 6-sec version: deliverables/middleman-ads/2026-12-15_moon-club-6sec.md

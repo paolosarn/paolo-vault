@@ -16,3 +16,4 @@
 - Brand mascot = upload the logo as the character reference AND describe the character in detail. Middleman's mascot: deliverables/middleman-ads/middleman-mascot-logo.jpg.
 - Characters/mascots: keep them SMALL in frame, start tiny and grow, never a giant close-up (looks fake). Props stay in hand if they'd clip gear (no cowboy hat over a space helmet). Buildings = real labs/real stations, not sci-fi bunkers (Paolo, Dec 15 2026).
 - 10-sec Grok can't handle many beats: it jumps around (moon, asteroids, moon again) and drops the key subject. Give ONE locked target from frame one, one zoom direction, max 3 beats, and give the most important thing (e.g. the lab) the most seconds (Paolo, Dec 15 2026).
+- Never write "the telescope view shows the moon" with any moon in the sky: Grok draws TWO moons. Describe the lunar SURFACE already zoomed in, Earth in the sky, and say "only one moon, never two" (Dec 15 2026).

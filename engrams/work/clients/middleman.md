@@ -41,3 +41,4 @@ updated: 2026-12-05
 - Mascot suit WARNING: dark suit + chest strap + belt + tall boots rendered like an SS officer. Always: chunky puffy WHITE retro spacesuit, red scarf, white moon boots, no straps/belts/buckles/insignia. 10-sec v2 (full first-person telescope POV, white-out into lab): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v2.md
 - Mascot never falls or tumbles: he leaps off and sticks a pro landing while the empty rocket crashes (v2.1).
 - v3 (one locked target, lab visible from 2 sec, lab interior last 4 sec): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v3.md
+- v4 (two-moons fix + 2-step image then video option): deliverables/middleman-ads/2026-12-15_moon-lab-10sec-v4.md

@@ -28,3 +28,7 @@ updated: 2026-12-05
 ## Related
 - [[meta-ads/ad-bible]]
 - [[peptide-marketing]]
+
+## Dec 15 2026
+- No saved Grok prompts for Middleman existed in any export. Built the "Cosmic Dive" ad (nebula to microscope slide): deliverables/middleman-ads/2026-12-15_cosmic-dive-ad.md
+- middlemanresearch.com blocks automated fetches (Cloudflare 403), so pull proof claims from Ross, not the site.

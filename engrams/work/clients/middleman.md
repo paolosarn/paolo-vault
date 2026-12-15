@@ -37,3 +37,4 @@ updated: 2026-12-05
 - MASCOT: retro 1950s cartoon astronaut (fishbowl helmet, scarf, chest strap, square buckle belt, boots, tips a cowboy hat, rides a rocket that is a bottle in the logo). Any ad character must look like him: deliverables/middleman-ads/middleman-mascot-logo.jpg
 - Telescope/moon club beat the space elevator (Paolo said the first test was shit). 6-sec version: deliverables/middleman-ads/2026-12-15_moon-club-6sec.md
 - v2 6-sec fix (small mascot, hat in hand, real lunar lab, telescope zoom not fly-through): deliverables/middleman-ads/2026-12-15_moon-club-6sec-v2.md
+- 10-sec version (telescope, asteroids, sideways rocket crash near lab, zoom into all-white lab for the second half): deliverables/middleman-ads/2026-12-15_moon-lab-10sec.md

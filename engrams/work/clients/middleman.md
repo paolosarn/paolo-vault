@@ -48,3 +48,4 @@ updated: 2026-12-05
 - LOCKED MASCOT LOOK (Paolo said perfect, Dec 15): moon-lab-start-frame.png. White puffy NASA-style suit, round clear fishbowl helmet, red scarf, big tan cowboy hat raised in right hand, riding a black and silver retro rocket. 6-sec continuation into the busy lab: deliverables/middleman-ads/2026-12-15_moon-lab-6sec-continue.md
 - Continuation v2: no landing, lab in 1 sec, 4+ sec inside the busy lab: deliverables/middleman-ads/2026-12-15_moon-lab-6sec-continue-v2.md
 - 10-sec continuation ending in microscope dive, molecule macro, pure white frame: deliverables/middleman-ads/2026-12-15_moon-lab-10sec-continue.md
+- Continuation v3: microscope right inside the window, eyepieces by sec 3: deliverables/middleman-ads/2026-12-15_moon-lab-10sec-continue-v3.md

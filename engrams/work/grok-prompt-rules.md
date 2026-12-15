@@ -22,3 +22,4 @@
 - Chain technique (Paolo, Dec 15 2026): when a gen is perfect up to a point, screenshot that frame and write a short image-to-video "continue this exact shot" prompt from it. Restate the locked character details so they don't drift.
 - Paolo wants the money shot to get the most seconds. Cut any filler beat (landings, hops) before cutting the payoff (Dec 15 2026).
 - Microscope entries: camera takes a seated person's spot, head-on, tilts down into the two eyepieces first-person, blur then focus. Never a sideways angle (Dec 15 2026).
+- Grok runs long when the path has travel (aisles, glides). Put the target right next to the entry point and keep the prompt short (Dec 15 2026).

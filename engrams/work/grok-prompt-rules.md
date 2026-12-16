@@ -27,3 +27,13 @@
 ## QUALITY BAR (Dec 15 2026)
 Minimum quality for ALL content and ads = engrams/work/templates/grok-video-gold-standard.md (Middleman 2027 Ad 4). Before giving Paolo any Grok prompt, check it against that checklist: real grounded opening, one forward direction, real-world objects, centered/symmetrical key shots, clean color story, small readable character, payoff gets the most seconds, clean end frame. Give hook options first.
 - Ads for any product: the PRODUCT is the hero in every frame, the hook is the product interaction itself. No props stealing focus (Paolo, Dec 16 2026).
+
+## Dec 16 2026: WHY GROK FADES/MORPHS + the fix (big brain research)
+Paolo killed the Shorties "Christmas Eve Call" (macro > through window > basement > living room): AI fades, missed transitions, not one complete scene, "Home Alone." Never again.
+Research (third-party guides, not official xAI docs: meetkuro.com Grok Imagine 1.5 prompting guide, morphic.com Grok Imagine 1.5 guide, techpresso, mindstudio/cdance transition guides):
+- Shot changes are decided by CONTENT, not the prompt. Changing shot DISTANCE (macro to wide) or LOCATION (outside to basement) makes Grok cut or cross-fade on its own. Banning "dissolve/fade" in text does nothing (Kuro: a brief banning them got a cross-fade at every shot change).
+- Negatives are mostly ignored. Say what HAPPENS. "Framing at 10 seconds is identical to framing at 0 seconds" beats "no camera movement." Hide unwanted text by making it "too small and far to read."
+- One subject, one action, one camera idea. Spend the ending on ONE event. Prompt order = timeline order. Use strong motion words ("slams", "cracks").
+- Pin the shot size and location for a one-take look. Need another location? Render separate clips and hard-cut on motion in the edit, or chain last frame > image-to-video.
+- Biggest lever: make the START FRAME as a Grok image first, then animate it (image-to-video). Frame one = the opening shot.
+- Ask for an end state, not an amount ("ends framed on X"), when the camera moves.

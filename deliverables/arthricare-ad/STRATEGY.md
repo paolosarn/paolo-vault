@@ -1,0 +1,15 @@
+# Arthricare ad strategy + 5 worlds (Dec 16 2026)
+See chat answer of Dec 16 for the full text; summary of the verified research:
+- Pew: 65+ use YouTube 65%, Facebook 59%, Instagram 19% (2025 report). Facebook feed + YouTube first, not IG Reels.
+- Subjective age: adults over 40 feel ~20% younger (Rubin & Berntsen 2006); 60+ feel 13-18% younger (2022, J Psychiatric Research). Cast 10-15 yrs younger than the buyer.
+- Assistive tech gets rejected when it looks stigmatizing or ageist (PMC reviews). Sell it as a beautifully designed tool, not a medical aid (OXO Good Grips: born from Betsey Farber's arthritis, 1990, now in MoMA).
+- DRTV "contrast fluency": grayscale problem, color solution (Nick Kolenda).
+- AI-image pages on Facebook drew hundreds of millions of engagements; older users more likely to believe AI images are human-made (Stanford/Georgetown DiResta & Goldstein 2024; Scientific Reports).
+- Meta personal attributes policy bans asserting the viewer's health condition.
+- AAO-HNSF 2017: no swabs in the ear canal.
+## 5 worlds
+1. Technicolor Kitchen (1950s B&W to color flip)
+2. Golden Garden (gardening, macro, golden hour)
+3. Grandma's Got It (grandkid scrape, steady hands)
+4. The Gallery (device as a museum piece, anti-stigma)
+5. Wonderland (big-swing AI magical realism, the "AI slop" they love)

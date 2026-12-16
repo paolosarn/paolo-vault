@@ -67,3 +67,8 @@ Verify every interest exists in Ads Manager; skip any that don't.
 - Warm-up: keep 1 ad set, simple structure; ramp slowly.
 - Dec 15 2026: FIRST Shorties lead came in Dec 14 (owner, retail, 100-250 customers/mo). Live form name is 'Shorties - Business Owners V1' (form id 5159202937694599). Paolo building the lead-alert zap email.
 - Dec 15 2026: Josh Berry wants Shorties leads sent to Jberry5225@gmail.com (zap To address).
+
+## Dec 16 2026: ORGANIC CONTENT ORDER (Oscar)
+- Shorties is TODAY's priority. All content on Agorapulse today (Agorapulse getting fixed today).
+- 4 posts per week, 2 of them reels (Claude's read: 16 posts = 8 reels + 8 statics). 4 weeks: last 2 weeks of Dec + first 2 of Jan. Paolo drafts, Oscar reviews.
+- Plan file: deliverables/shorties-content/dec-jan-plan.md

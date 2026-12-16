@@ -50,3 +50,7 @@ updated: 2026-12-05
 - 10-sec continuation ending in microscope dive, molecule macro, pure white frame: deliverables/middleman-ads/2026-12-15_moon-lab-10sec-continue.md
 - Continuation v3: microscope right inside the window, eyepieces by sec 3: deliverables/middleman-ads/2026-12-15_moon-lab-10sec-continue-v3.md
 - GOLD STANDARD finished ad: deliverables/middleman-ads/middleman_2027_ad_4.mp4. Breakdown + quality checklist: engrams/work/templates/grok-video-gold-standard.md. Flags: 'discount code' line and 'Independently tested. Every batch.' need Oscar/Ross sign-off.
+
+## Dec 16 2026: MIDDLEMAN CANCELLED
+- Oscar 8:02 AM: "Please make sure Middleman is off. He just cancelled." Ads must be OFF. Ad 4 (gold standard video) stays as our quality bar.
+- Dec 15 context: Ross was already pissed, Oscar wanted new creative same day; Meta lifetime spend ~$360 ($359.54), monthly Meta budget $851.

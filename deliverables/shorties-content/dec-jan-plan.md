@@ -55,7 +55,7 @@ Caption: No retainer. No setup fee. No charge for chasing your customers down. Y
 ### Mon Jan 4 | REEL 5 "Collect. Edit. Post."
 On-screen: "We collect." / "We edit." / "We post." / end card.
 Caption: Three steps, zero homework for you. We talk to your happy customers, cut the best moments, and post it to your socials. Link in bio.
-#donefoyou #videotestimonials #socialmedia #shorties
+#doneforyou #videotestimonials #socialmedia #shorties
 Grok: A 10-second vertical 9:16 cinematic shot, photorealistic, 4K, real cinema camera, one continuous shot, no cuts. 0 to 2 seconds: a fast drone swoop down from a bright blue sky onto a suburban front porch, where a happy homeowner couple in their 40s stand by their freshly finished new front door, smiling. 2 to 5 seconds: the camera lands right behind a videographer in a navy jacket filming them with a phone on a small handheld stabilizer, vertical, and pushes forward over his shoulder straight into the phone screen. 5 to 10 seconds: inside the screen the camera flies through glowing deep blue and aurora green light streaks that ripple like northern lights, and bursts out the other side onto a different scene: a woman on a couch at night scrolling her phone, stopping, and smiling as she watches. The aurora light streaks are blue and green only. Faces consistent, five fingers per hand. No text, no letters, no logos, no app interfaces, no readable screens. Sound effects only: drone whoosh, birds, a soft digital shimmer, a quiet living room ambience. No music, no voices, no dialogue.
 
 ### Tue Jan 5 | STATIC 5 (single)

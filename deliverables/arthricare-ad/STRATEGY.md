@@ -16,3 +16,6 @@ See chat answer of Dec 16 for the full text; summary of the verified research:
 
 ## Dec 16: Paolo picked Technicolor Kitchen. Asked for lots of Cameron-scale hooks.
 12 hooks given in chat (TV Dive, Color Shockwave, Paint Bomb, Dial Click, Light Bulb, Pin Drop Freeze, Record Needle, Kodak Slide, Window Light, Spoon Mirror, Fishbowl Lens, Rocket Pull-Back). Top 3: TV Dive, Color Shockwave, Dial Click.
+
+## Dec 16 v2: Paolo: "the product has to be the hero through and through, the interaction with the product." No props stealing focus (no record players, TVs, etc).
+Product-hero hooks: The Catch, Click Shockwave, The Paintbrush, Macro Orbit, Grip Relax, Launch Tube, Split Wipe, Palm Drop, Rack Focus, Touch Trail. Top 3: Click Shockwave, The Catch, The Paintbrush.

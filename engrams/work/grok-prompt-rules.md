@@ -26,3 +26,4 @@
 
 ## QUALITY BAR (Dec 15 2026)
 Minimum quality for ALL content and ads = engrams/work/templates/grok-video-gold-standard.md (Middleman 2027 Ad 4). Before giving Paolo any Grok prompt, check it against that checklist: real grounded opening, one forward direction, real-world objects, centered/symmetrical key shots, clean color story, small readable character, payoff gets the most seconds, clean end frame. Give hook options first.
+- Ads for any product: the PRODUCT is the hero in every frame, the hook is the product interaction itself. No props stealing focus (Paolo, Dec 16 2026).

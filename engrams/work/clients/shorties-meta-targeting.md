@@ -74,3 +74,4 @@ Verify every interest exists in Ads Manager; skip any that don't.
 - Plan file: deliverables/shorties-content/dec-jan-plan.md
 - Dec 16 2026 (Paolo): every Shorties reel = 13-sec ElevenLabs VO (~31 words) over Grok, then 5-sec Canva end card copying the title card. Plan v2: deliverables/shorties-content/dec-jan-plan-v2.md
 - Dec 16 2026: 7 Grok statics Dec 17 to Jan 1 (replace v2 statics S1-S4): deliverables/shorties-content/statics-dec17-jan1.md. Paolo: Grok renders text + logo, professional Canva-designed look, mix people/objects.
+- Dec 16 2026 (Paolo): Shorties statics are all SQUARE 1:1.

@@ -15,3 +15,12 @@ One unbroken ten-second handheld selfie video filmed on the homeowner's own iPho
 Continuity: the same woman, the same gray hoodie, the same house and the same two roofers in every frame. Looks like a real phone video, not a movie.
 Sound: phone-microphone audio, outdoor air, a loud crash of shingles into the metal dumpster, her surprised laugh, steady nail-gun pops from the roof, a passing car. No music, no dialogue.
 Avoid: cuts, dissolves, fades, zooms, cinematic lighting.
+
+## v6 ONE-PASTE (Dec 16, Paolo: no two-step, Storm version had absurd water)
+A 10-second vertical 9:16 selfie video, filmed by a homeowner on her own iPhone front-facing camera held at arm's length, real and unpolished, the slight natural shake of a real person holding a phone, natural daylight, no cinematic color grading, slight wide-angle selfie lens. The phone camera points at HER face the entire time. She is a woman in her 40s with her hair in a loose ponytail, wearing a gray hoodie, standing in her driveway, her face and shoulders filling the lower half of the frame. Behind her, small in the background: her two-story suburban house with a half-finished new dark gray shingle roof, two roofers in plain navy work shirts on the roof, a ladder against the gutter, a dumpster at the edge of the driveway. One unbroken take; she stays the same size in the frame the whole time; the framing at ten seconds matches the framing at zero seconds.
+0 to 2 seconds: behind her, a roofer drops an armful of old shingles off the roof edge and they land with a loud crash in the dumpster; she flinches, jumps, then bursts out laughing into her phone.
+2 to 6 seconds: still laughing, she glances back over her shoulder and points at the roof, where one roofer looks down and gives her a thumbs-up, then she turns back to her phone.
+6 to 10 seconds: she leans in close to her phone, gives a big genuine smile and an approving nod straight into the lens.
+Continuity: the same woman, the same gray hoodie, the same house and the same two roofers in every frame. Looks like a real customer's phone video, not a movie. Writing on shirts and the dumpster too small and far to read.
+Sound: phone-microphone audio, outdoor air, the crash of shingles into the metal dumpster, her surprised laugh, steady nail-gun pops from the roof, a passing car. No music, no dialogue.
+Avoid: cuts, dissolves, fades, zooms, cinematic lighting, rain, water.

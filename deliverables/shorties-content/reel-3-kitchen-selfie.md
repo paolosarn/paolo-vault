@@ -9,5 +9,5 @@ A 10-second vertical 9:16 selfie video, filmed by a homeowner on his own iPhone 
 2 to 6 seconds: still laughing, he points back over his shoulder at the wrecked wall and shakes his head in disbelief, grinning.
 6 to 10 seconds: the contractor walks up behind him, leans into the selfie over his shoulder, and both men grin at the phone; the homeowner gives one big thumbs-up to the lens.
 Continuity: the same homeowner, the same flannel shirt, the same contractor and the same kitchen in every frame. Looks like a real customer's phone video, not a movie. Writing on the shirt and tools too small and far to read.
-Sound: phone-microphone audio, a loud crack of tile, rattling debris hitting the floor, his surprised laugh, a radio playing faintly in another room, a dog barking outside. No music, no dialogue.
+Sound: phone-microphone audio, a loud crack of tile, rattling debris hitting the floor, his surprised laugh, a drill whirring in another room, a dog barking outside. No music, no dialogue.
 Avoid: cuts, dissolves, fades, zooms, cinematic lighting, water.

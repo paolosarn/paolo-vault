@@ -37,3 +37,5 @@ Research (third-party guides, not official xAI docs: meetkuro.com Grok Imagine 1
 - Pin the shot size and location for a one-take look. Need another location? Render separate clips and hard-cut on motion in the edit, or chain last frame > image-to-video.
 - Biggest lever: make the START FRAME as a Grok image first, then animate it (image-to-video). Frame one = the opening shot.
 - Ask for an end state, not an amount ("ends framed on X"), when the camera moves.
+- Dec 16 2026 (Paolo, furious): NEVER give a two-step (start-frame image + image-to-video). ONE text-to-video paste, always. He hates friction.
+- Dec 16 2026: Grok water/rain/storm physics looked absurd ("like Shamu landed next to it"). Avoid big water and weather effects in realistic content.

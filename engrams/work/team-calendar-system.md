@@ -120,3 +120,4 @@ Fake blocks (Social Media Research, inbox-for-leads, revisions in analytics week
 - Shorties got "Optimizing New Clients | Shorties Agency" (60, brand-new pages).
 - Flags raised: Agape call Tue 12:30 ET overlaps Maria's NVHS call; Ascend recurring call lands on Christmas; Client Strategy Meeting on Christmas Eve.
 - Files: deliverables/cal-week4-*.png, deliverables/*_Dec21-25_2026.ics, tools in deliverables/calendar-tools-week4/.
+- Week 4 visualizer published as an artifact (HTML files sent via SendUserFile show as code on Paolo's phone, so always PUBLISH visualizers as artifacts): https://claude.ai/artifact/Sm4T9pxYenpSK4dcyokinx

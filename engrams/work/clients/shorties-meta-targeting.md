@@ -72,3 +72,4 @@ Verify every interest exists in Ads Manager; skip any that don't.
 - Shorties is TODAY's priority. All content on Agorapulse today (Agorapulse getting fixed today).
 - 4 posts per week, 2 of them reels (Claude's read: 16 posts = 8 reels + 8 statics). 4 weeks: last 2 weeks of Dec + first 2 of Jan. Paolo drafts, Oscar reviews.
 - Plan file: deliverables/shorties-content/dec-jan-plan.md
+- Dec 16 2026 (Paolo): every Shorties reel = 13-sec ElevenLabs VO (~31 words) over Grok, then 5-sec Canva end card copying the title card. Plan v2: deliverables/shorties-content/dec-jan-plan-v2.md

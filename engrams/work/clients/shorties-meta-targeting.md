@@ -75,3 +75,9 @@ Verify every interest exists in Ads Manager; skip any that don't.
 - Dec 16 2026 (Paolo): every Shorties reel = 13-sec ElevenLabs VO (~31 words) over Grok, then 5-sec Canva end card copying the title card. Plan v2: deliverables/shorties-content/dec-jan-plan-v2.md
 - Dec 16 2026: 7 Grok statics Dec 17 to Jan 1 (replace v2 statics S1-S4): deliverables/shorties-content/statics-dec17-jan1.md. Paolo: Grok renders text + logo, professional Canva-designed look, mix people/objects.
 - Dec 16 2026 (Paolo): Shorties statics are all SQUARE 1:1.
+
+## Dec 16 2026: Oscar's VO edit = THE STANDARD for all Shorties voiceovers
+Mine: "Five stars look nice. But nobody remembers a star. They remember a face. A real customer, laughing, telling people why you're the one to call. Shorties gets that on camera for you."
+Oscar's (final): "Five stars get you noticed. Real stories get you hired. A real face. A genuine smile. A happy customer telling the world why you're the one to call. We turn happy customers into your salespeople."
+Rules pulled from it: open with a parallel two-line contrast that ends in a business result (noticed / hired). Short punchy fragments in threes. Talk about the OWNER's outcome (hired, salespeople), not abstract ideas or cute lines. Close on the promise of what we do for them, not a brand-name sign-off. ~35 words.
+## Dec 16 2026 (Paolo): audience is ~80% SERVICE companies (roofing, HVAC, plumbing, remodel, cleaning, landscaping, etc), NOT coffee shops/retail. People in creative = homeowners + uniformed techs/contractors at homes. Not everything gets the aurora; vary backgrounds (solid navy, royal blue, white). Holiday text must be HUGE.

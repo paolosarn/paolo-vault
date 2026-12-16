@@ -40,3 +40,7 @@ A 10-second, vertical 9:16 cinematic commercial, photorealistic, shot on a real 
 Hard rules: Exactly one device, always matching the reference image, never warping, melting, duplicating or changing shape. The cotton swab never goes inside the ear canal. Every hand has exactly five normal fingers. No text, no letters, no numbers, no logos, no labels, no captions, no on-screen graphics anywhere, including on the device, walls and packaging. Color transformation happens only once, black and white before, full color after, never flickering back. No hospital, no doctor, no medical setting, no visible pain. No modern phones or screens in the kitchen. Faces stay consistent and natural, no morphing.
 
 Sound effects only: a soft cotton rustle, a tiny tick as the swab hits the counter, a quiet sigh, a rising magical shimmering whoosh as the ribbon sweeps, warm morning birdsong after. No music, no voices, no dialogue, no singing.
+
+## Dec 16 CORRECTION: earlier "Magic Gust" ointment-on-knee beat is OFF-LABEL (site says not for applying medication). Replaced by "Gravity Drop" below. Facts: site-facts.md
+## "Gravity Drop" (10-sec Grok, real brand kit)
+See chat reply of Dec 16 for full prompt; copied verbatim here:

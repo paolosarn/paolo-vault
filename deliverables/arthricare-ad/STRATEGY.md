@@ -13,3 +13,6 @@ See chat answer of Dec 16 for the full text; summary of the verified research:
 3. Grandma's Got It (grandkid scrape, steady hands)
 4. The Gallery (device as a museum piece, anti-stigma)
 5. Wonderland (big-swing AI magical realism, the "AI slop" they love)
+
+## Dec 16: Paolo picked Technicolor Kitchen. Asked for lots of Cameron-scale hooks.
+12 hooks given in chat (TV Dive, Color Shockwave, Paint Bomb, Dial Click, Light Bulb, Pin Drop Freeze, Record Needle, Kodak Slide, Window Light, Spoon Mirror, Fishbowl Lens, Rocket Pull-Back). Top 3: TV Dive, Color Shockwave, Dial Click.

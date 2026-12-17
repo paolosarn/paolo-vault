@@ -70,4 +70,6 @@ CRM connections are nice-to-have. Show clients how to route lead emails into the
 ## Dec 14-16 2026 (Oscar chat)
 - Ad spend in recaps ONLY for clients asking: PinWRX (~$400 of $382), Ascend ($800, Oscar rounded $775 up), Highlander ($500, from $450). Pexrit paused. Pretty Peptique is Maria's.
 - Line: "Ad Spend: To date, your Meta campaign has spent about $X. Outside of the original testing phase, your spend is simply your agreed ad budget split into a daily budget for the month. We'll include this update in your recap every week moving forward."
-- Dec 16: new clients for the sheet: Cedars Edge, WFH (Oscar adding). Next week = engagement + maintenance week.
+- Dec 16: new clients for the sheet: Cedars Edge, WFH (Oscar adding). NOTE: Cedars Edge and WFH are NOT peptide clients; never put them in the peptide visualizer (Paolo, Dec 17). Next week = engagement + maintenance week.
+
+- Dec 17: DC Chemtech (Bill Klimek) kicked off. Ascend is the only peptide client LIVE.

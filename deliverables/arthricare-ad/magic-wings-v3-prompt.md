@@ -23,3 +23,14 @@ Hard rules: Exactly one device, never warping, melting, bending, duplicating or 
 
 Sound effects only: a faint fingertip tremble rustle, a deep heavy slow-motion thud as the swab hits the sink, a quiet sigh, a rising magical shimmering whoosh as the wings of light sweep, a soft gentle motor hum as the swab spins, warm morning birdsong. No music, no voices, no dialogue, no singing.
 ```
+
+## On-screen copy for v3, timed to the beats (Dec 17 2026)
+For 55+ viewers with arthritis: big, high-contrast text, few words, no pain-relief or independence claims (site compliance).
+Hook options: A "Stiff fingers vs. a tiny cotton swab." (picked) / B "It used to take two seconds." / C "When your fingers won't cooperate."
+- 0-2s: Stiff fingers vs. a tiny cotton swab.
+- 2-5s: Hard to grip. Harder to steady. Every single day.
+- 5-7s: Meet ArthriCare Pro.
+- 7-10s: The motor does the turning. You just guide it.
+- 10-14s: Wide, easy-grip handle. Gentle, steady spin.
+- 14-15s + end card: Join the wait list. 5 free boxes of swabs with eligible orders.
+End card (5s, 9:16): teal #84AEB4, wings logo, JOIN THE WAIT LIST, arthricaredevices.com, swab offer. Waiting on the logo PNG from Paolo.

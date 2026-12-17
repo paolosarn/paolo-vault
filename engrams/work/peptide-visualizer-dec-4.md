@@ -49,3 +49,4 @@ Combined (no Kinotype): 777 leads, $3,379.38 spent, $4.35 CPL. With Kinotype: 81
 
 ## Dec 17 (Paolo): added Bill Klimek
 Visualizer artifact (Dec 17): https://claude.ai/artifact/8SSZPm8PA3R46KiGn8accd (source deliverables/peptide-visualizer-dec17.html). Added Bill Klimek (kickoff Dec 17), Cedars Edge + WFH (added Dec 16), Middleman CANCELLED, PexRit STOP WORK, Pure Aminos DRAFT, spend-in-recaps notes. Ads still off since Dec 11 unless Paolo says otherwise.
+- Dec 17 afternoon: Ascend turned back ON (only live peptide client). Others still paused, more turning on soon. Visualizer updated (version 1797542551-e841).

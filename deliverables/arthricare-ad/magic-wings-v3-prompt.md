@@ -35,3 +35,4 @@ Hook options: A "Stiff fingers vs. a tiny cotton swab." (picked) / B "It used to
 - 14-15s + end card: Order yours today at arthricaredevices.com.
 Dec 17 (Paolo): by the time ads go live the product is ON SALE. CTA = buy now, NOT join the wait list.
 End card built: arthricare-end-card-order.mp4 (5s, 1080x1920, silent track, slow push + fade in), still = arthricare-end-card-order.png, source end-card.html + end-card-icon.png (wings cut from the site logo). Teal #84AEB4, ORDER YOURS TODAY, tagline, white URL pill. Free-swab offer left off until confirmed for launch.
+End card v2 (Dec 17): arthricare-end-card-v2.mp4. Real device cutout (arthricare-device-cutout.png, transparent, from the product photo Paolo sent) slides in and floats with a light glint; staggered text: wings logo blur-in, wordmark slide, headline lines rise, tagline fade, URL pill pop + shine, "5 FREE boxes of swabs with eligible orders" badge. Offer confirmed by Paolo for launch.

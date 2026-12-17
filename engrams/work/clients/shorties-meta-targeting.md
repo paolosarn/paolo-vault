@@ -84,3 +84,10 @@ Rules pulled from it: open with a parallel two-line contrast that ends in a busi
 - Dec 16 2026 (Paolo): Shorties videos must pass as REAL: the CUSTOMER films themselves on their own phone (front camera selfie) with the pro doing the work behind them. No cinematic blockbuster stuff. v5 Selfie: deliverables/shorties-content/reel-2-selfie-v5.md
 - Dec 16 2026 WIN: the one-paste customer selfie (reel-2-selfie-v5.md v6) worked. Paolo dressed it up to look like a LIVE phone video for extra realism. This selfie format is the Shorties video formula now. Vary the trade (roofing, remodel, HVAC, landscaping...).
 - Dec 16 2026: Shorties target persona doc (Claude Docs): https://claude.ai/artifact/98BUL7AxV3Yd29GTc57TxN . Primary: Mike Reyes, 47, roofing owner Tampa, 18-25 jobs/mo. Secondary: Dana Morales, 38, HVAC office manager (gatekeeper). Composite personas.
+
+## Dec 17 2026: reel style mix (Paolo)
+Reel 4 "Lights On" (electrician NYE selfie) used as the CHRISTMAS reel; Paolo added Christmas music. Done so far: 3 selfie-style + 1 cinematic. Plan: one more POV-style, the rest different styles.
+- Reel 5 "Collect. Edit. Post." (Jan 4): POV of the Shorties shooter filming a happy customer on a porch.
+- Reel 6 "The Scary Price" (Jan 7): horror-movie spoof, one room.
+- Reel 7 "Clean Off Your Desk Day" (Jan 11): top-down desk shot, hands sweep away flyers/brochures, leaving one phone with a customer video.
+- Reel 8 "Northern Lights" (Jan 14): cinematic brand piece with the aurora look.

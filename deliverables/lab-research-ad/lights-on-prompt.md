@@ -17,3 +17,7 @@ Look: navy blue shadows, electric blue accents, cool white highlights, deep cont
 
 Audio: sound effects only, no music and no voice. Heavy electrical clunks as each light row slams on, a rising fluorescent hum, the low steady whir of instruments, soft electronic beeps from the screens, a quiet ventilation hiss, then calm room tone on the final hold.
 ```
+
+## Mini doc (Dec 17 2026)
+"Lab ad prompts: theirs vs ours" (Claude Docs): https://claude.ai/artifact/Vd4UVevzPVeP1sN4yAEzvq
+Sections: bottom line, side-by-side table, why shot lists break in Grok, 8-check upgrade list, fill-in template.

@@ -40,3 +40,8 @@ Mon desk reaction · Tue aura + music · Wed desk reaction · Thu Paolo + Kyra �
 ## Devlog lesson (Dec 6 2026)
 Paolo hated: lore jokes, skits about game mechanics, "I added X to my game" bits, cute Kyra/cat bits. All "so bad."
 Paolo said "Fr" to: dark, TRUE, self-referential lines tying his real life to the game (therapist + healthy hobby; put myself in the game so I could die more times than I almost did in real life; building a digital clone of myself while the final boss is a clone of the dead, "it's not fiction it's a rehearsal"). Analog horror look, VHS static, silence then the WW3 beat. Real life > written jokes.
+
+## Dec 17 2026: post every video to ALL platforms at once (Paolo: "lets do that now")
+- Pick: METRICOOL FREE (metricool.com/pricing, checked Dec 17): 1 brand, all networks except LinkedIn and X, 20 scheduled posts/month, 30 days analytics, includes the Metricool MCP. Connect TikTok, Instagram, YouTube, Facebook, Threads to the one brand; upload the video once in the Metricool app, tick every network, post or schedule. (One-account-per-network on Free read from a comparison table, not verbatim.)
+- Over 20 posts/month or need X/LinkedIn: Metricool Starter (~$20/mo) or Buffer ($5/channel/mo Essentials; Buffer Free = 3 channels, 10 queued posts each).
+- Official Metricool Claude connector exists (claude.ai/directory/metricool-social-media-management): schedule posts across networks from chat, works on Free. Video upload through the connector NOT confirmed yet.

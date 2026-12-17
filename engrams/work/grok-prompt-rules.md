@@ -39,3 +39,9 @@ Research (third-party guides, not official xAI docs: meetkuro.com Grok Imagine 1
 - Ask for an end state, not an amount ("ends framed on X"), when the camera moves.
 - Dec 16 2026 (Paolo, furious): NEVER give a two-step (start-frame image + image-to-video). ONE text-to-video paste, always. He hates friction.
 - Dec 16 2026: Grok water/rain/storm physics looked absurd ("like Shamu landed next to it"). Avoid big water and weather effects in realistic content.
+
+## Product reference images (Dec 17 2026, verified on xAI's Jul 31 2026 announcement + reference-to-video docs)
+- Grok Imagine 1.5 "image references" lock a product/face/location WITHOUT making it the first frame (unlike image-to-video). In the app on grok.com/imagine and iOS (US paid tiers first, then all tiers). One attach + one paste, not a two-step.
+- API syntax is <IMAGE_0>, <IMAGE_1>; in the app just say "the device in the attached reference image." Reference-to-video renders max 720p.
+- xAI tip: give each reference one role, keep the cast small, keep props static. So: product stands still when introduced, simple hand moves.
+- Still describe the product part by part in words (shape, finish, bands, tip, size) and say "exactly one device, identical every frame." Ebony (TAL, Dec 17): no AI "multiple prototypes" of an unlaunched product.

@@ -57,3 +57,37 @@ Continuity: the same man, the same shirt, the same unit and backyard in every fr
 
 Sound: the fan humming to life, a slow-motion whoosh, a huge metallic clang and a deep cinematic bass boom as the wrench hits the concrete. No dialogue.
 ```
+
+## RESULT (Dec 17, Paolo): ONLY MAIN CHARACTER WORKED. Hero Walk + Mic Drop = slop.
+Main Character is FROZEN as the cinematic master. Why it likely worked: night, haze, hard backlight, silhouette reveal, ONE person, slow push-in, darkness hides AI tells. Daylight golden-hour + multiple walking people (Hero Walk) and object physics in bright light (Mic Drop) failed.
+v2 of both = Main Character prompt word-for-word skeleton, only the people/action swapped. Untested.
+
+### HERO WALK v2 (Main Character skeleton)
+```
+A 10-second vertical 9:16 cinematic shot, photorealistic, shot on an anamorphic cinema lens, moody high-contrast lighting, light haze hanging in the air. On a dark residential street at night, a low camera angle looks up toward a parked white work truck with a ladder on its roof rack, facing the camera. The camera pushes in very slowly the whole time. One unbroken take in one place.
+
+0 to 3 seconds: total darkness, then the truck's headlights snap on with a hard clunk, two blinding white beams cutting through the haze, revealing the silhouettes of three roofers standing side by side in front of the truck.
+
+3 to 7 seconds: in slow motion, the three of them walk forward out of the light toward the camera, tool belts swaying; in the center a broad-shouldered man in his 40s with a short beard, beside him two younger crew members, all in plain charcoal work jackets, their faces now lit by the warm glow of a streetlight.
+
+7 to 10 seconds: they stop in a line in a low-angle shot, and the man in the center looks straight into the lens and gives one slow, confident nod while the headlights glow behind them.
+
+Continuity: the same three people, the same jackets, the same truck and street in every frame. Five fingers on every hand. Real skin texture, real grit, like the opening scene of a blockbuster. Writing on the truck and jackets too small to read.
+
+Sound: a heavy headlight clunk, an engine idling low, a slow-motion whoosh, boots on asphalt, tool belts jingling, a deep cinematic bass hit on the nod. No dialogue.
+```
+
+### MIC DROP v2 (Main Character skeleton)
+```
+A 10-second vertical 9:16 cinematic shot, photorealistic, shot on an anamorphic cinema lens, moody high-contrast lighting, light haze hanging in the air. Inside a dark, gritty work garage at night, a low camera angle looks up toward a parked white work van facing the camera. The camera pushes in very slowly the whole time. One unbroken take in one place.
+
+0 to 3 seconds: total darkness, then the van's headlights snap on with a hard clunk, two blinding white beams cutting through the haze, revealing the silhouette of an HVAC technician standing in front of the van holding a large chrome wrench.
+
+3 to 7 seconds: in slow motion, he walks forward out of the light toward the camera and holds the chrome wrench out at arm's length; he is a man in his 40s with a shaved head and a short gray beard, wearing a plain gray work jacket, his face now lit by the warm side glow of a hanging work lamp.
+
+7 to 10 seconds: he stares straight into the lens, opens his hand, and the wrench drops out of frame in slow motion with a huge clang on the concrete as he breaks into a slow, cocky half smile.
+
+Continuity: the same man, the same jacket, the same van and garage in every frame. Five fingers on every hand. Real skin texture, real grit, like the opening scene of a blockbuster. Writing on the van and jacket too small to read.
+
+Sound: a heavy headlight clunk, an engine idling low, a slow-motion whoosh, footsteps on concrete, a huge metallic clang and a deep cinematic bass hit on the smile. No dialogue.
+```

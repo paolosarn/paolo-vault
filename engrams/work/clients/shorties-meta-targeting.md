@@ -99,3 +99,4 @@ Reel 4 "Lights On" (electrician NYE selfie) used as the CHRISTMAS reel; Paolo ad
 - Dec 17 2026: Paolo on the kinetic Reel 6: "THATS FIRE... NO MORE OF THOSE" (one-off, don't repeat the kinetic style). He's adding music + VO himself.
 - Dec 17 2026: Next = CINEMATIC SWAG hooks, always with Problem/Benefit/Solution + CTA. 5 pitched: Slow-Mo Handshake, Hero Walk, Main Character Intro, Drone Pull-Back, Mic Drop. Waiting on his pick.
 - Dec 17 2026: Built Grok prompts for Hero Walk, Main Character, Mic Drop: deliverables/shorties-content/cinematic-hooks-dec17.md. Untested.
+- Dec 17 2026: Only Main Character worked; Hero Walk + Mic Drop slop. v2 of both rebuilt on the Main Character skeleton (night garage/headlights). Untested.

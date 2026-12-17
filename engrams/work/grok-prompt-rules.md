@@ -54,3 +54,6 @@ Research (third-party guides, not official xAI docs: meetkuro.com Grok Imagine 1
 
 ## READ FIRST: post-mortem Dec 17 2026 (ArthriCare, 12 rewrites, all worse than the original)
 See engrams/work/grok-postmortem-arthricare-dec17.md. Short version: freeze the winner, one change per round, net length never grows, no mode switches, no anatomy homework, reroll before rewrite, look at the render before fixing, edit fixes first, 3 beats max, say what's untested.
+
+## Dec 17 2026: Shorties cinematic WIN = "Main Character" (deliverables/shorties-content/cinematic-hooks-dec17.md)
+Only one of three cinematic prompts worked. Winner: NIGHT, haze, headlights snap on, silhouette reveal, ONE person walks out of the light, slow push-in, ends on a look into the lens. Losers: bright golden-hour daylight with 3 walking people + dolly (Hero Walk), bright daylight object physics (Mic Drop). Rule: cinematic Grok = dark + haze + backlight + one subject. Build new cinematic ideas on the Main Character skeleton.

@@ -91,3 +91,4 @@ Reel 4 "Lights On" (electrician NYE selfie) used as the CHRISTMAS reel; Paolo ad
 - Reel 6 "The Scary Price" (Jan 7): horror-movie spoof, one room.
 - Reel 7 "Clean Off Your Desk Day" (Jan 11): top-down desk shot, hands sweep away flyers/brochures, leaving one phone with a customer video.
 - Reel 8 "Northern Lights" (Jan 14): cinematic brand piece with the aurora look.
+- Dec 17 2026: Reel 6 "The Scary Price" built: deliverables/shorties-content/reel-6-scary-price.md (kitchen table at night, roofing owner, paper back to camera, lights go warm). Untested.

@@ -62,3 +62,5 @@ Paolo said "Fr" to: dark, TRUE, self-referential lines tying his real life to th
 - Format: Paolo yelling one real AI tip, angry and funny, as a lesson. "Yell the sauce at the top of my lungs for the whole world to use AI tools better." About 22 seconds. Split screen: Paolo's face on top, the AI fail on the bottom.
 - Notes on #3 (the Grok flood): it landed. Next time add a big text hook at the top for the first 2 seconds, crop the bottom half to the clip only (no tiny prompt text), and say "comment VAMILY" out loud at the end.
 - #4 pitched Dec 17: roast Claude for writing the ArthriCare ad without ever opening the site (the site blocked bots). The tip: "Quote me the first line of that page." If it can't, it's guessing.
+
+- Dec 17: Hide likes/views on IG: Buffer has no setting for it (checked the post fields), and IG has no account-wide default for your own posts. Hide it per post after it goes live (three dots > Hide like count). The Settings > Posts toggle only hides counts on other people's posts in your feed.

@@ -1,0 +1,111 @@
+<!DOCTYPE html><html><head><style>
+@font-face{font-family:I;src:url(/usr/share/fonts/opentype/inter/Inter-Bold.otf);font-weight:700}
+@font-face{font-family:I;src:url(/usr/share/fonts/opentype/inter/Inter-Medium.otf);font-weight:500}
+@font-face{font-family:I;src:url(/usr/share/fonts/opentype/inter/Inter-Black.otf);font-weight:900}
+@font-face{font-family:IX;src:url(/usr/share/fonts/opentype/inter/Inter-BlackItalic.otf)}
+@font-face{font-family:M;src:url(/usr/share/fonts/truetype/jetbrains-mono/JetBrainsMono-Bold.ttf)}
+html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#070d18;font-family:I;color:#fff}
+.bg{position:absolute;inset:0;background:radial-gradient(ellipse 70% 45% at 50% 30%,rgba(30,120,80,.55),transparent 70%),radial-gradient(ellipse 50% 40% at 75% 45%,rgba(40,70,170,.35),transparent 70%),linear-gradient(#08111d,#060a12)}
+#stars{position:absolute;inset:0}
+.abs{position:absolute;left:0;right:0;text-align:center}
+#kick{top:200px;font-family:M;font-size:40px;letter-spacing:8px;color:#9fc4ff}
+#receipt{position:absolute;left:120px;width:840px;top:330px;background:#f6f3ea;color:#111;border-radius:8px;padding:56px 60px 70px;box-sizing:border-box;font-family:M;box-shadow:0 40px 80px rgba(0,0,0,.5);transform-origin:50% 0}
+#receipt:after{content:"";position:absolute;left:0;right:0;bottom:-22px;height:24px;background:linear-gradient(-45deg,transparent 16px,#f6f3ea 0) 0 0/32px 24px,linear-gradient(45deg,transparent 16px,#f6f3ea 0) 0 0/32px 24px}
+.rh{font-size:34px;letter-spacing:6px;text-align:center;margin-bottom:10px}
+.rs{font-size:26px;text-align:center;opacity:.6;margin-bottom:40px}
+.row{display:flex;justify-content:space-between;font-size:40px;padding:22px 0;border-bottom:3px dashed #bbb;position:relative}
+.row .x{position:absolute;left:-12px;top:50%;height:8px;background:#e5322d;border-radius:4px;width:0}
+.tot{display:flex;justify-content:space-between;font-size:58px;padding-top:36px;font-weight:700}
+#totv{color:#e5322d}
+#big{top:520px;font-weight:900;font-size:560px;letter-spacing:-30px;line-height:1;color:#fff}
+#big small{font-size:110px;letter-spacing:-2px;font-weight:700;display:block;margin-top:10px;color:#cfe0ff}
+.stamp{position:absolute;left:50%;font-weight:900;font-size:120px;letter-spacing:-3px;white-space:nowrap;padding:18px 44px;border:12px solid #3d63ee;color:#fff;border-radius:22px;background:rgba(61,99,238,.25)}
+#phone{position:absolute;left:290px;top:250px;width:500px;height:1000px;border-radius:70px;background:#000;border:14px solid #1c2433;box-sizing:border-box;overflow:hidden}
+#scr{position:absolute;inset:0;background:radial-gradient(circle at 30% 25%,#f3c98b,transparent 55%),radial-gradient(circle at 80% 80%,#3d63ee,transparent 60%),linear-gradient(160deg,#6b86b8,#2a3550)}#play{position:absolute;left:0;right:0;top:330px;text-align:center}#cap{position:absolute;left:40px;right:40px;bottom:70px;font-size:34px;line-height:1.5}#cap b{font-size:40px}
+.ppl{position:absolute;bottom:0;border-radius:50% 50% 0 0}
+.head{position:absolute;border-radius:50%}
+#live{position:absolute;top:60px;left:40px;background:#e5322d;font-weight:900;font-size:40px;padding:8px 22px;border-radius:10px}
+.heart{position:absolute;font-size:70px}
+#price{top:1330px;font-weight:900;font-size:300px;letter-spacing:-12px;line-height:1}
+#per{top:1640px;line-height:1.25;font-weight:700;font-size:62px;color:#cfe0ff}
+#end .logo{display:flex;align-items:center;justify-content:center;gap:30px}
+#end .logo span{font-family:IX;font-size:170px;letter-spacing:-4px}
+#end h1{font-weight:900;font-size:150px;line-height:1.02;letter-spacing:-5px;margin:90px 0 0}
+#end .btn{display:inline-block;margin-top:90px;background:#3d5fe8;font-weight:700;font-size:66px;padding:36px 70px;border-radius:22px}
+#end .url{font-family:M;font-size:52px;letter-spacing:6px;margin-top:70px}
+.trees{position:absolute;left:0;right:0;bottom:0;height:300px}
+</style></head><body>
+<div class="bg"></div><canvas id="stars" width="1080" height="1920"></canvas>
+<svg class="trees" viewBox="0 0 1080 300" preserveAspectRatio="none"><path id="tp" fill="#04070c"/></svg>
+<div id="s1">
+ <div class="abs" id="kick">WHAT MOST AGENCIES SEND YOU</div>
+ <div id="receipt">
+  <div class="rh">MARKETING INVOICE</div><div class="rs">BILLED MONTHLY · WORKS OR NOT</div>
+  <div class="row"><span>Monthly retainer</span><span>$1,500</span><i class="x"></i></div>
+  <div class="row"><span>Setup fee</span><span>$750</span><i class="x"></i></div>
+  <div class="row"><span>"Content strategy"</span><span>$600</span><i class="x"></i></div>
+  <div class="row"><span>Posts nobody sees</span><span>$400</span><i class="x"></i></div>
+  <div class="tot"><span>TOTAL / MO</span><span id="totv">$3,250</span></div>
+ </div>
+ <div class="abs" id="only" style="top:1330px;font-weight:900;font-size:96px;line-height:1.05;letter-spacing:-2px">We only charge<br><span style="color:#5b8cff">when it's live.</span></div>
+</div>
+<div class="abs" id="big"><span id="bign">$0</span><small>a month.</small></div>
+<div class="stamp" id="st1" style="top:1380px">NO RETAINER.</div>
+<div class="stamp" id="st2" style="top:1600px">NO SETUP FEE.</div>
+<div id="s3">
+ <div id="phone"><div id="scr">
+  <div id="play"><svg width="200" height="200" viewBox="0 0 100 100"><circle cx="50" cy="50" r="48" fill="rgba(255,255,255,.22)"/><path d="M40 30L72 50 40 70Z" fill="#fff"/></svg></div><div id="cap">⭐⭐⭐⭐⭐<br><b>"Best crew we ever hired."</b></div>
+  <div id="live">● LIVE</div>
+  <div class="heart" id="h1" style="right:40px">❤️</div><div class="heart" id="h2" style="right:90px">❤️</div><div class="heart" id="h3" style="right:30px">👍</div>
+ </div></div>
+ <div class="abs" id="price">$99</div>
+ <div class="abs" id="per">per finished video.<br><span style="color:#fff;font-weight:900">Only when it's live.</span></div>
+</div>
+<div class="abs" id="end" style="top:470px">
+ <div class="logo"><svg width="150" height="150" viewBox="-50 -50 100 100"><path d="M0-50C4-12 12-4 50 0 12 4 4 12 0 50-4 12-12 4-50 0-12-4-4-12 0-50Z" fill="#fff"/></svg><span>SHORTIES</span></div>
+ <h1>$0 a month.<br>Seriously.</h1>
+ <div class="btn">Only pay when we post.</div>
+ <div class="url">shorties.agency</div>
+</div>
+<script>
+// stars + trees (seeded)
+let sd=7;const R=()=>(sd=(sd*16807)%2147483647)/2147483647;
+const c=document.getElementById('stars').getContext('2d');for(let i=0;i<260;i++){c.fillStyle=`rgba(255,255,255,${.3+R()*.6})`;c.beginPath();c.arc(R()*1080,R()*1500,R()*2.2+.4,0,7);c.fill()}
+let d='M0 300';for(let x=0;x<=1080;x+=36){d+=` L${x} ${180+R()*60} L${x+18} ${40+R()*150}`}d+=' L1080 300Z';document.getElementById('tp').setAttribute('d',d);
+const $=id=>document.getElementById(id),cl=(v)=>Math.max(0,Math.min(1,v)),eo=t=>1-Math.pow(1-t,3),bo=t=>{const s=1.7;t=t-1;return t*t*((s+1)*t+s)+1};
+const P=(t,a,b)=>cl((t-a)/(b-a));
+function set(el,o,tr){el.style.opacity=o;el.style.transform=tr||''}
+window.f=function(t){
+ // S1 receipt 0-4.6
+ const rin=eo(P(t,0,.6)), rout=P(t,4.2,4.7);
+ set($('kick'),Math.min(P(t,.1,.5),1-rout));
+ set($('receipt'),1-rout,`translateY(${(1-rin)*900+rout*-200}px) rotate(${(1-rin)*6-rout*8}deg) scale(${1-rout*.3})`);
+ // total ticks up 0.6-2.2
+ const tot=Math.round(3250*eo(P(t,.6,2.2)));
+ // strike items 2.6-3.6, total crash 3.6-4.2
+ document.querySelectorAll('.row .x').forEach((x,i)=>{x.style.width=(eo(P(t,2.5+i*.22,2.75+i*.22))*103)+'%'});
+ const drop=P(t,3.4,4.1);$('totv').textContent='$'+Math.round(tot*(1-eo(drop))).toLocaleString();
+ set($('only'),P(t,2.4,2.7)*(1-rout),`translateY(${(1-eo(P(t,2.4,2.8)))*50}px)`);
+ // BIG $0 4.5-7.2
+ const bin=bo(P(t,4.5,5.0)),bout=P(t,8.6,9.0);
+ set($('big'),P(t,4.5,4.7)*(1-bout),`scale(${.4+bin*.6-bout*.2}) translateY(${-bout*120}px)`);
+ // stamps 6.5 / 7.4
+ [['st1',6.5],['st2',7.4]].forEach(([id,a])=>{const k=P(t,a,a+.25);set($(id),(k>0?1:0)*(1-bout),`translateX(-50%) rotate(${id=='st1'?-4:3}deg) scale(${k<1?2.4-1.4*k:1})`)});
+ // S3 phone 9-13
+ const pin=eo(P(t,9.0,9.6)),pout=P(t,12.8,13.2);
+ set($('phone'),pin*(1-pout),`translateY(${(1-pin)*400}px) rotate(${(1-pin)*-8}deg)`);
+ const lv=P(t,9.6,9.8);$('live').style.opacity=lv*(Math.floor(t*2)%2?1:.75);
+ [['h1',10.2],['h2',10.6],['h3',11.0]].forEach(([id,a])=>{const k=P(t,a,a+1.6);$(id).style.opacity=k>0&&k<1?1-k*k:0;$(id).style.bottom=(120+k*500)+'px'});
+ set($('price'),P(t,10.0,10.2)*(1-pout),`scale(${bo(P(t,10,10.45))})`);
+ set($('per'),P(t,10.6,11)*(1-pout),`translateY(${(1-eo(P(t,10.6,11)))*30}px)`);
+ // END 13.2-18
+ const e=document.querySelector('#end');const L=e.children;
+ set(L[0],P(t,13.3,13.7),`scale(${.6+.4*bo(P(t,13.3,13.8))})`);
+ set(L[1],P(t,13.7,14.0),`translateY(${(1-eo(P(t,13.7,14.2)))*60}px)`);
+ set(L[2],P(t,14.3,14.5),`scale(${bo(P(t,14.3,14.75))})`);
+ set(L[3],P(t,14.8,15.2));
+ // subtle push
+ document.body.style.transform='';
+};
+f(0);
+</script></body></html>

@@ -95,3 +95,4 @@ Reel 4 "Lights On" (electrician NYE selfie) used as the CHRISTMAS reel; Paolo ad
 - Dec 17 2026: Paolo on Reel 6 v1: "that was dogshit frfr". Waiting on what broke (render vs concept) before rewriting, per post-mortem rule 7.
 - Dec 17 2026: Horror idea KILLED. Reel 6 v2 = doorbell-cam style: deliverables/shorties-content/reel-6-doorbell-cam.md. Untested.
 - Dec 17 2026: Doorbell cam v2 also rejected ("terrible slop"). Reel 6 v3 = back to the selfie formula (Reel 4 skeleton), HVAC heat pump: deliverables/shorties-content/reel-6-heat-pump-selfie.md. LESSON: new styles invented from scratch keep failing; build every Shorties reel on the selfie skeleton unless Paolo brings a style.
+- Dec 17 2026: Paolo: NO MORE POV/SELFIE for the rest (selfie x3 + POV x1 done). Reel 6 v4 = kinetic typography video Claude built itself (no Grok): deliverables/shorties-content/reel-6-kinetic-type.md + shorties-reel6-scary-price.mp4. Non-Grok built videos are a valid 'different style'.

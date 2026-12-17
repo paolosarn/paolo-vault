@@ -45,3 +45,4 @@ Research (third-party guides, not official xAI docs: meetkuro.com Grok Imagine 1
 - API syntax is <IMAGE_0>, <IMAGE_1>; in the app just say "the device in the attached reference image." Reference-to-video renders max 720p.
 - xAI tip: give each reference one role, keep the cast small, keep props static. So: product stands still when introduced, simple hand moves.
 - Still describe the product part by part in words (shape, finish, bands, tip, size) and say "exactly one device, identical every frame." Ebony (TAL, Dec 17): no AI "multiple prototypes" of an unlaunched product.
+- Dec 17 2026: ArthriCare v2 (reference image + long part-by-part device paragraph + extra rules) came out messy, "way worse" than v1. When a prompt works, change ONLY what feedback asks for; keep device description to 1 to 2 tight sentences. Reference mode caps at 720p, so treat it as a last resort, not the default.

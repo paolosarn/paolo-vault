@@ -45,3 +45,4 @@ End card v2 (Dec 17): arthricare-end-card-v2.mp4. Real device cutout (arthricare
 10-14s: Wide, easy grip. Gentle, steady spin.
 14-20s (end card): Order yours today at arthricaredevices.com, and get five free boxes of swabs with eligible orders.
 On-screen text matches; hook text = "Some mornings, your fingers just won't cooperate."
+Voiceover v2 read at 22s, too long. v3 (39 words, ~17s): "Some mornings, your fingers just won't cooperate. Tiny swabs. Shaky grip. Meet ArthriCare Pro. The motor does the turning. You just guide it. Wide, easy grip. Gentle, steady spin. Order yours today and get five free boxes of swabs." URL + "with eligible orders" stay on the end card, not in the VO.

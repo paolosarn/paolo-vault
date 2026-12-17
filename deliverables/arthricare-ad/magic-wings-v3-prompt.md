@@ -32,5 +32,6 @@ Hook options: A "Stiff fingers vs. a tiny cotton swab." (picked) / B "It used to
 - 5-7s: Meet ArthriCare Pro.
 - 7-10s: The motor does the turning. You just guide it.
 - 10-14s: Wide, easy-grip handle. Gentle, steady spin.
-- 14-15s + end card: Join the wait list. 5 free boxes of swabs with eligible orders.
-End card (5s, 9:16): teal #84AEB4, wings logo, JOIN THE WAIT LIST, arthricaredevices.com, swab offer. Waiting on the logo PNG from Paolo.
+- 14-15s + end card: Order yours today at arthricaredevices.com.
+Dec 17 (Paolo): by the time ads go live the product is ON SALE. CTA = buy now, NOT join the wait list.
+End card built: arthricare-end-card-order.mp4 (5s, 1080x1920, silent track, slow push + fade in), still = arthricare-end-card-order.png, source end-card.html + end-card-icon.png (wings cut from the site logo). Teal #84AEB4, ORDER YOURS TODAY, tagline, white URL pill. Free-swab offer left off until confirmed for launch.

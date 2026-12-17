@@ -13,7 +13,7 @@ Site is bot-gated for Claude's fetch tools. Paolo pasted Home + FAQs + a header 
 - Variable speed, forward and reverse, wider handheld body.
 - Purpose-sized shorter ArthriCare Pro Cotton Swabs (store-bought don't fit). Launch offer: 5 free boxes of swabs with eligible order.
 - Founder is a man who lives with arthritis.
-- NOT on sale yet: CTA is JOIN THE WAIT LIST.
+- NOT on sale yet (Dec 16). BUT Paolo, Dec 17: by the time ads go live it's on sale, so ad CTA = ORDER / BUY NOW, never wait list.
 
 ## Compliance (their own words)
 - Outer ear and ear opening only. Never into the ear canal.

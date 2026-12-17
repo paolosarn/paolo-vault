@@ -74,3 +74,4 @@ Another great job done. And the phone's still dead. Your work is real. Your cust
 End card: "Turn happy customers into ringing phones."
 Caption: Great work and a silent phone is the worst feeling in this business. Your happy customers are the fix. We film them, edit it and post it for you. $0 a month, $99 a video. Link in bio.
 #roofing #contractors #homeservices #shorties
+VO v3 (Paolo: v2 ran 16s, need 12s; 36 words): Another great job. And the phone's still dead. Your customers love you, but nobody sees it. So we film them, edit it, and post it. Then the phone starts ringing. Zero a month. Ninety-nine a video.

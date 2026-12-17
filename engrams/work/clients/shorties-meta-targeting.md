@@ -98,3 +98,4 @@ Reel 4 "Lights On" (electrician NYE selfie) used as the CHRISTMAS reel; Paolo ad
 - Dec 17 2026: Paolo: NO MORE POV/SELFIE for the rest (selfie x3 + POV x1 done). Reel 6 v4 = kinetic typography video Claude built itself (no Grok): deliverables/shorties-content/reel-6-kinetic-type.md + shorties-reel6-scary-price.mp4. Non-Grok built videos are a valid 'different style'.
 - Dec 17 2026: Paolo on the kinetic Reel 6: "THATS FIRE... NO MORE OF THOSE" (one-off, don't repeat the kinetic style). He's adding music + VO himself.
 - Dec 17 2026: Next = CINEMATIC SWAG hooks, always with Problem/Benefit/Solution + CTA. 5 pitched: Slow-Mo Handshake, Hero Walk, Main Character Intro, Drone Pull-Back, Mic Drop. Waiting on his pick.
+- Dec 17 2026: Built Grok prompts for Hero Walk, Main Character, Mic Drop: deliverables/shorties-content/cinematic-hooks-dec17.md. Untested.

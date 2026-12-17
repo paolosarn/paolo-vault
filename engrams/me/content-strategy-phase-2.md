@@ -56,3 +56,8 @@ Paolo said "Fr" to: dark, TRUE, self-referential lines tying his real life to th
 - Dec 17 2026, 1:15 PM PT: "rage against the machine 2" (TikTok, YouTube Short, IG reel). Scheduled by Paolo.
 - Dec 18 2026, 1:15 PM PT: "rage against the machine 3" (TikTok, YouTube Short, IG reel). Scheduled by Claude via Buffer MCP. Caption: same as #2 with "3", plus COMMENT "VAMILY" FOR THE FREE 2027 SOCIAL MEDIA AUTOMATION PLAYBOOK. YouTube category set to People & Blogs (Paolo's #2 defaulted to Autos & Vehicles).
 - Each channel has 2 of its 10 free queue slots used (Dec 17).
+
+## "Rage Against the Machine" series (Paolo's personal, Dec 17 2026)
+- Format: Paolo yelling one real AI tip, angry and funny, as a lesson. "Yell the sauce at the top of my lungs for the whole world to use AI tools better." About 22 seconds. Split screen: Paolo's face on top, the AI fail on the bottom.
+- Notes on #3 (the Grok flood): it landed. Next time add a big text hook at the top for the first 2 seconds, crop the bottom half to the clip only (no tiny prompt text), and say "comment VAMILY" out loud at the end.
+- #4 pitched Dec 17: roast Claude for writing the ArthriCare ad without ever opening the site (the site blocked bots). The tip: "Quote me the first line of that page." If it can't, it's guessing.

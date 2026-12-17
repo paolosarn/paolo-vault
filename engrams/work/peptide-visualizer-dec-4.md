@@ -46,3 +46,6 @@ New Dec campaigns: all "Payment error" (PexRit Off). PinWRX 3 leads @ $2.44, Lum
 Combined (no Kinotype): 777 leads, $3,379.38 spent, $4.35 CPL. With Kinotype: 816 leads, $3,587.15.
 - RULE (Paolo, Dec 14): the visualizer's tracked lead counts are the truth (Ascend 170, etc.). NEVER replace them with Meta's Results column. Use Meta only for spend. With tracked leads: 778 leads, $3,379.38, $4.34 CPL.
 - Dec 14: Ascend - Dec Leads - PS exists, Payment error, $72/day, $16.54 spent. Ascend lifetime $769.85. New totals: 778 leads, $3,395.92, $4.36 CPL.
+
+## Dec 17 (Paolo): added Bill Klimek
+Visualizer artifact (Dec 17): https://claude.ai/artifact/8SSZPm8PA3R46KiGn8accd (source deliverables/peptide-visualizer-dec17.html). Added Bill Klimek (kickoff Dec 17), Cedars Edge + WFH (added Dec 16), Middleman CANCELLED, PexRit STOP WORK, Pure Aminos DRAFT, spend-in-recaps notes. Ads still off since Dec 11 unless Paolo says otherwise.

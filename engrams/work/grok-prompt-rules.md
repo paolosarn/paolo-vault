@@ -51,3 +51,6 @@ Research (third-party guides, not official xAI docs: meetkuro.com Grok Imagine 1
 - ArthriCare opening (Dec 17 2026): show the swab clearly HELD (whole stick visible, thumb pad vs side of bent index). Hand ABOVE the ear, swab angled DOWN onto the top rim, so the tip can't drift to the ear opening.
 - Dec 17 2026 (Paolo, furious): every rewrite after a winning prompt got sloppier. When a prompt works, SWAP PHRASES ONLY for the exact feedback. No new paragraphs, no new rule blocks, no beat rewrites. Show the swap list.
 - Dec 17 2026: ArthriCare 15s single clip failed 7 times (too many beats + hands + device). Split long stories into 2 one-paste clips (max 3 beats each), hard cut on a sound hit. Each clip is still one paste; that is NOT a two-step.
+
+## READ FIRST: post-mortem Dec 17 2026 (ArthriCare, 12 rewrites, all worse than the original)
+See engrams/work/grok-postmortem-arthricare-dec17.md. Short version: freeze the winner, one change per round, net length never grows, no mode switches, no anatomy homework, reroll before rewrite, look at the render before fixing, edit fixes first, 3 beats max, say what's untested.

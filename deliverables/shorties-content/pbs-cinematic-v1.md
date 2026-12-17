@@ -67,3 +67,10 @@ Continuity: the same man, the same jacket, the same truck cab in every frame. Fi
 
 Sound: crickets and silence, a long tired exhale, then a phone vibrating again and again on the dashboard, and a deep cinematic bass hit when he answers. No dialogue.
 ```
+
+## DEAD PHONE v2 = WINNER (Paolo Dec 17: "this was fire"). FROZEN.
+VO v2 (46 words, ~12s, follows the story beat by beat; Paolo: VOs have been landing ~8s, make them 12):
+Another great job done. And the phone's still dead. Your work is real. Your customers love you. But nobody's seeing it. So we film your happiest customers, edit it tight, and post it everywhere. Then the phone starts ringing. Zero dollars a month. Ninety-nine a video.
+End card: "Turn happy customers into ringing phones."
+Caption: Great work and a silent phone is the worst feeling in this business. Your happy customers are the fix. We film them, edit it and post it for you. $0 a month, $99 a video. Link in bio.
+#roofing #contractors #homeservices #shorties

@@ -51,3 +51,8 @@ Paolo said "Fr" to: dark, TRUE, self-referential lines tying his real life to th
 - Dec 17 2026: Buffer Claude connector is free on every plan (buffer.com/mcp). Claude can draft, schedule, edit the queue, save ideas, list channels, read insights. Everything lands in the Buffer queue for review, nothing goes live straight from Claude. Video/image attaching through the connector NOT documented. Connect: claude.ai Customize > Connectors > Browse > Buffer > Connect. Test: 'List my Buffer channels.'
 - Dec 17 2026: Paolo connected Buffer on claude.ai. Connectors load at session START, so Buffer tools show up in the NEXT new session, not the one where he connected it.
 - Dec 17 2026: BUFFER CONNECTED AND WORKING in Claude. Org "My organization" (6b23395d490fa626e7cc46ff), Free: 3 channels, 10 scheduled posts, timezone America/Los_Angeles. Channels: TikTok punk4prez (6b233a47b77058c040f1f99c), YouTube BABYPUNK (6b2339eab77058c040f1f5da), Instagram punk4prez business (6b2339cab77058c040f1f4d0). IG is a business account, so posts auto-publish (no reminder needed). Claude can upload video (upload_asset from a file or public URL) and schedule to all 3. YouTube posts need a title + type short + categoryId.
+
+## Buffer post log
+- Dec 17 2026, 1:15 PM PT: "rage against the machine 2" (TikTok, YouTube Short, IG reel). Scheduled by Paolo.
+- Dec 18 2026, 1:15 PM PT: "rage against the machine 3" (TikTok, YouTube Short, IG reel). Scheduled by Claude via Buffer MCP. Caption: same as #2 with "3", plus COMMENT "VAMILY" FOR THE FREE 2027 SOCIAL MEDIA AUTOMATION PLAYBOOK. YouTube category set to People & Blogs (Paolo's #2 defaulted to Autos & Vehicles).
+- Each channel has 2 of its 10 free queue slots used (Dec 17).

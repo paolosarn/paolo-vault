@@ -46,3 +46,8 @@ End card v2 (Dec 17): arthricare-end-card-v2.mp4. Real device cutout (arthricare
 14-20s (end card): Order yours today at arthricaredevices.com, and get five free boxes of swabs with eligible orders.
 On-screen text matches; hook text = "Some mornings, your fingers just won't cooperate."
 Voiceover v2 read at 22s, too long. v3 (39 words, ~17s): "Some mornings, your fingers just won't cooperate. Tiny swabs. Shaky grip. Meet ArthriCare Pro. The motor does the turning. You just guide it. Wide, easy grip. Gentle, steady spin. Order yours today and get five free boxes of swabs." URL + "with eligible orders" stay on the end card, not in the VO.
+
+## Music (Dec 17 2026): oldies in B&W, modern swing at the color switch (5s)
+Source: Pixabay (terms updated Oct 20 2026: commercial use OK, no credit needed, no standalone resale; Pixabay doesn't warrant third-party clearances). Canva's own library music: Canva's learn page says Free/Pro can't use it in paid ads (search snippet; Canva pages 403'd for direct read). So download from Pixabay and upload to Canva.
+- 0-5s old: "Stay Until the Ice Melts" by mcanden https://pixabay.com/music/traditional-jazz-stay-until-the-ice-melts-608521/ ; alt "Leave It To Me" by WelbornWorks https://pixabay.com/music/traditional-jazz-leave-it-to-me-416824/ ; vocal option "Shelter in the Hay" by kaazoom https://pixabay.com/music/vocal-shelter-in-the-hay-1940x27s-style-crooning-song-male-vocals-511337/
+- 5s+ modern: "Electro Swing Party" by alex-morgan https://pixabay.com/music/modern-jazz-electro-swing-party-537456/ ; alt "Cheerful Electro Swing" by Music-for-Videos https://pixabay.com/music/acid-jazz-cheerful-electro-swing-152580/

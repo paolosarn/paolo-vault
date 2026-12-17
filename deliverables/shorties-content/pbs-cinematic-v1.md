@@ -51,3 +51,19 @@ Continuity: the same two people, the same clothes, the same van and garage in ev
 
 Sound: a heavy headlight clunk, an engine idling low, her warm laugh, a phone buzzing on metal, a deep cinematic bass hit at the end. No dialogue.
 ```
+
+## DEAD PHONE v2 (Dec 17): ONE fix only, the phone angle
+Paolo: render showed the phone with "double screens back and forth" (camera sat on the opposite side of the phone from the driver, so Grok drew a screen on both sides). Fix: camera only ever sees the plain black BACK of the phone; the screen faces him and we only see its glow on his face. Removed the on-screen homeowner video (camera can't see it now; VO carries it). Everything else word for word.
+```
+A 10-second vertical 9:16 cinematic shot, photorealistic, shot on an anamorphic cinema lens, moody high-contrast lighting, light haze. Inside the cab of a work truck parked at night, the camera sits on the passenger seat looking at the driver, a roofer in his 40s with a short beard and a plain charcoal work jacket, lit only by a dim streetlight through the windshield. His phone sits in a dashboard mount with its screen facing him; the camera only ever sees the plain black back of the phone, and all of the screen's light falls on his face. The camera pushes in very slowly the whole time. One unbroken take in one place.
+
+0 to 3 seconds: total silence; he stares at the dark phone, rubs his tired face with both hands and lets his head fall back against the seat.
+
+3 to 6 seconds: the phone lights up and its glow washes over his face; he leans in, surprised, watching something on the screen.
+
+6 to 10 seconds: the phone starts buzzing over and over with incoming calls, its light flashing on his face, and he breaks into a huge grin, grabs it and answers.
+
+Continuity: the same man, the same jacket, the same truck cab in every frame. Five fingers on every hand. Real skin texture, like a scene from a movie.
+
+Sound: crickets and silence, a long tired exhale, then a phone vibrating again and again on the dashboard, and a deep cinematic bass hit when he answers. No dialogue.
+```

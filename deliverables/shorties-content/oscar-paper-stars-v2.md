@@ -54,3 +54,12 @@ A 10-second vertical 9:16 cinematic shot, photorealistic, 4K, real cinema camera
 ```
 A 10-second vertical 9:16 cinematic shot, photorealistic, 4K, real cinema camera, natural light, one continuous shot, no cuts. The front office of a small roofing company on a windy afternoon. Room layout: the front door is on the LEFT side of the room, and it is the only door; a cork board hangs on the wall right beside it, crowded with everyday office clutter held by pushpins (a paper wall calendar, business cards, sticky notes, printed job photos of houses, a shingle color sample), with five small gold paper stars loosely taped in a row in the middle. On the RIGHT side of the room, across from the door, a wooden front desk where the owner, a roofer in his 40s in a plain navy work shirt, sits working, facing the door; behind him is a plain white wall with a window. 0 to 2 seconds: extreme macro on the five gold paper stars, then the front door swings open and a strong gust of wind blows in, ripping the five loosely taped stars off the board while the pinned clutter only flutters; the camera whips back as the stars spin past the lens in slow motion. 2 to 4 seconds: back to normal speed, the camera follows the stars as the wind carries them across the office to the right and they land scattered on his desk; the owner looks up from his work. 4 to 10 seconds: a happy customer in her 30s in a casual jacket walks in from the open door on the left across to his desk, smiling big; the owner stands up and she shakes his hand, then she looks back at the camera, laughs and points her thumb at him like she is recommending him to a friend, warm golden window light, shallow depth of field, her face sharp. Exactly five stars, all flat paper, they never turn into birds or confetti. The same office, the same owner and the same customer throughout, five fingers per hand. Any writing on the board too small to read, no logos. Sound effects only: door chime, a rush of wind, paper flutter, soft office ambience. No music, no voices, no dialogue.
 ```
+
+## Meta ad copy (Dec 18)
+Primary: Five stars don't book jobs. People do.
+Your customers already love you. They just never say it on camera, so nobody new ever sees it.
+Shorties fixes that. We reach out to your happy customers, guide them through a quick video, edit it and post it to your Facebook, Instagram and TikTok.
+$0 a month. $99 only when a video goes live.
+Headline: Turn happy customers into your salespeople
+Description: $0/month. Pay only when we post.
+CTA: Learn More

@@ -17,3 +17,4 @@ Exactly five stars, all flat gold paper; they stay paper the whole time, never b
 
 Sound: the door bursting open, a rush of wind, paper fluttering in slow motion, her warm laugh, birds and a truck door closing far away. No music, no dialogue.
 ```
+VO v2 (Paolo: add Shorties + "turn your customers into your salespeople"; 36 words, ~12s): Five stars? Nobody remembers stars. They remember people. A real customer on camera, telling the world why you're the one to call. Shorties turns your happy customers into your salespeople. Zero a month. Ninety-nine a video.

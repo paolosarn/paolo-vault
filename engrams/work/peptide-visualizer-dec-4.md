@@ -67,3 +67,4 @@ Fix (Dec 17): Cedars Edge and WFH are NOT peptide clients, removed from the visu
 - Agape = Troy: info@ question unanswered since Dec 12; email revisions due 12/22 1 PM.
 - Vitas = Jose: missed Dec 15 call; landing page + GA tag needed.
 - DC Chemtech kickoff recap posted Dec 18; strategy call Dec 28 2:30 PM ET.
+- Dec 18 2026: Paolo: the visualizer's #1 job = ONE screenshot to send people, no scrolling. Top = compact 'Peptide Clients' board (fits one phone screen at 390px), details below. Old artifact 8SSZPm8PA3R46KiGn8accd is PUBLIC (anyone with link) and its live version has internal notes (cards, cancellations); auto mode blocked updating a public page with that. New private copy: https://claude.ai/artifact/HwnPNmZJbZj295gRU5vEjc (slug 89385a24-9f7d-4ce4-ac90-9c42bc657263).

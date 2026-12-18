@@ -53,3 +53,4 @@ Visualizer artifact (Dec 17): https://claude.ai/artifact/8SSZPm8PA3R46KiGn8accd 
 
 
 Fix (Dec 17): Cedars Edge and WFH are NOT peptide clients, removed from the visualizer. Bill Klimek row renamed DC Chemtech. Ascend is the only LIVE client as of Dec 17. Artifact version 1797542725-44a3.
+- Dec 18 2026 Ascend combined (Oct + Dec campaigns): 170 tracked leads, $778.55 spent ($753.31 + $25.24), 8,803 impressions (8,683 + 120), reach ~6,392 (6,286 + 106, may overlap), CPL $4.58. Dec campaign still Payment error. Clicks not in Paolo's screenshot.

@@ -61,3 +61,4 @@ Only one of three cinematic prompts worked. Winner: NIGHT, haze, headlights snap
 - Dec 18 2026 LESSON: when Paolo/Oscar bring a prompt they like, FREEZE it and only swap words. I rewrote Oscar's paper-stars into a static door shot and killed the best part (moving camera following the stars).
 - Dec 18 2026: Before sending ANY prompt, run a logic check: why is this person here, who/what are they pointing or reacting to (it must be IN the scene), does every prop make real-world sense, what does the camera see at the end. Paolo: 'write physically possible and logical shit.'
 - Dec 18 2026 checklist add: wind/gravity DIRECTION (things blow away from the source), why one object moves and others don't, slow-mo scope, 'in every frame' vs late entrances, hands holding props during handshakes.
+- Dec 18 2026: Grok scrambles room geometry. Pin layouts with LEFT/RIGHT, say 'the only door', and say what is BEHIND the main person.

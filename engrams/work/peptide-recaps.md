@@ -73,3 +73,5 @@ CRM connections are nice-to-have. Show clients how to route lead emails into the
 - Dec 16: new clients for the sheet: Cedars Edge, WFH (Oscar adding). NOTE: Cedars Edge and WFH are NOT peptide clients; never put them in the peptide visualizer (Paolo, Dec 17). Next week = engagement + maintenance week.
 
 - Dec 17: DC Chemtech (Bill Klimek) kicked off. Ascend is the only peptide client LIVE.
+- Dec 17-18 2026 (Oscar chat): Mastercard 0328 on Ascend = SPENCER's card (confirmed). Shannon's new card ends 9478. Spend tracker needs both added. Ascend Dec ad only ran ~$6 on Spencer's card, then went off. A client cancelled Dec 17, partly over late posting; Oscar: post everything to the original dates on IG + TikTok, NOT Facebook (FB posts were getting removed). Shannon "on fire".
+- Dec 18 2026: Lumineris = NO more Facebook content. Instagram + X (Twitter) only. Agorapulse plan has only 2 X seats: disconnect Babita, keep NVHS, add Lumineris.

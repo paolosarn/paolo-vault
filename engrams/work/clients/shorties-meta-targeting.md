@@ -105,3 +105,6 @@ Reel 4 "Lights On" (electrician NYE selfie) used as the CHRISTMAS reel; Paolo ad
 - Dec 17 2026 WIN: Dead Phone v2 (truck cab at night, one roofer, phone back to camera, glow on face, calls roll in) = "fire". Frozen in deliverables/shorties-content/pbs-cinematic-v1.md. One person + one simple PBS arc inside one location WORKS.
 - Dec 17 2026 RULE (Paolo): Shorties VOs must run ~12 SECONDS. Mine were landing ~8s. CALIBRATED: Paolo's ElevenLabs voice reads ~2.9 words/sec (46 words = 16s). 12s = ~35 words.
 - Dec 18 2026: AD 2 (live on Meta, $10/day) torn down + recut plan: deliverables/shorties-content/ad2-teardown-recut.md. Waiting on the Dead Phone render file to build it.
+## Dec 18 2026 (Oscar chat)
+- AD 2 ($10/day, FL only) ran ~1 week: 1 lead, still in learning. Oscar: new campaign, same budget, different target ("try another city"), shorter video (15s is an ad, more than 20 is a movie), use the paper STARS video.
+- Claude's pick: Texas, DFW + Houston (TX #1 hail claims 2025 + 3.52M small businesses), Lane A home improvement only (matches the roofing-office stars ad). Reality check: Meta exits learning at ~50 results/7 days; $70/week at a $65-145 B2B CPL = ~1 lead/week, so 1 lead is ON benchmark, not broken.

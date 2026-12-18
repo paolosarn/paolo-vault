@@ -54,3 +54,16 @@ Visualizer artifact (Dec 17): https://claude.ai/artifact/8SSZPm8PA3R46KiGn8accd 
 
 Fix (Dec 17): Cedars Edge and WFH are NOT peptide clients, removed from the visualizer. Bill Klimek row renamed DC Chemtech. Ascend is the only LIVE client as of Dec 17. Artifact version 1797542725-44a3.
 - Dec 18 2026 Ascend combined (Oct + Dec campaigns): 170 tracked leads, $778.55 spent ($753.31 + $25.24), 8,803 impressions (8,683 + 120), reach ~6,392 (6,286 + 106, may overlap), CPL $4.58. Dec campaign still Payment error. Clicks not in Paolo's screenshot.
+
+## Dec 18 2026 update (from Paolo's Basecamp paste) -> deliverables/peptide-visualizer-dec18.html, artifact version 1797619719-4d72
+- NO peptide ads live. Ascend off again (Spencer card ~$6).
+- Highlander CANCELLING (Kevin Dec 18: stop spend, refund unspent, per-platform breakdown in 7 business days, certified mail). Shannon owns it.
+- Middleman CANCELLED Dec 16 "material breach"; items due Dec 23; wants receipts + platform run dates.
+- Lumineris pivot to wholesale, telehealth (James) main focus, may end engagement; Meta on hold until payment processor; IG + X only. Call Dec 29 1:30 PM ET.
+- PinWRX landing page = pinwrx.com/research (add logo). Call Dec 29 12 PM ET. 1,500-contact email Dec 17.
+- Pure Aminos = Danny Sidebottom: cancel after Jan 6, last payment Feb 6, $518 charge question.
+- Pretty Peptique = Summer/Crissi/Carrie/Bobby: frustrated, owe ad-spend summary sheet, call Dec 30.
+- ProBio = Michelle: "not sure I'm moving forward", card failed.
+- Agape = Troy: info@ question unanswered since Dec 12; email revisions due 12/22 1 PM.
+- Vitas = Jose: missed Dec 15 call; landing page + GA tag needed.
+- DC Chemtech kickoff recap posted Dec 18; strategy call Dec 28 2:30 PM ET.
